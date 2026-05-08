@@ -12,8 +12,7 @@ const userLabel = document.getElementById("userLabel");
 const questionImage = document.getElementById("questionImage");
 const questionTextJa = document.getElementById("questionTextJa");
 const questionTextEn = document.getElementById("questionTextEn");
-const questionTextNe = document.getElementById("questionTextNe");
-const questionTextHi = document.getElementById("questionTextHi");
+const questionTextIna = document.getElementById("questionTextIna");
 const trueBtn = document.getElementById("trueBtn");
 const falseBtn = document.getElementById("falseBtn");
 
@@ -51,49 +50,49 @@ function getTestConfig(mode) {
       questionCount: 10,
       passingScore: 9,
       random: true,
-      label: "Random 10 Questions"
+      label: "10 Pertanyaan Acak"
     },
     random50: {
       file: "./data/allquestion.json",
       questionCount: 50,
       passingScore: 45,
       random: true,
-      label: "Random 50 Questions"
+      label: "50 Pertanyaan Acak"
     },
     test1: {
       file: "./data/50q_1.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "50 Questions Test 1"
+      label: "Tes 1. 50 Pertanyaan."
     },
     test2: {
       file: "./data/50q_2.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "50 Questions Test 2"
+      label: "Tes 2. 50 Pertanyaan."
     },
     test3: {
       file: "./data/50q_3.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "50 Questions Test 3"
+      label: "Tes 3. 50 Pertanyaan."
     },
     test4: {
       file: "./data/50q_4.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "50 Questions Test 4"
+      label: "Tes 4. 50 Pertanyaan."
     },
     test5: {
       file: "./data/50q_5.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "50 Questions Test 5"
+      label: "Tes 5. 50 Pertanyaan."
     }
   };
 
@@ -113,7 +112,7 @@ async function startQuiz() {
   userName = userNameInput.value.trim();
 
   if (!userName) {
-    alert("Please enter your name first.");
+    alert("Isi dulu nama anda.");
     return;
   }
 
@@ -126,14 +125,14 @@ async function startQuiz() {
     const config = getTestConfig(selectedTestMode);
 
     if (!config) {
-      alert("Invalid test mode selected.");
+      alert("Terdapat kesalahan saat pilih mode.");
       return;
     }
 
     currentQuestionSource = await loadJsonFile(config.file);
 
     if (currentQuestionSource.length < config.questionCount) {
-      alert(`The database must contain at least ${config.questionCount} questions.`);
+      alert(`Database harus berisi minimal ${config.questionCount} pertanyaan.`);
       return;
     }
 
@@ -149,7 +148,7 @@ async function startQuiz() {
 
     renderQuestion();
   } catch (error) {
-    alert("Failed to load test data.");
+    alert("Gagal mengambil data.");
     console.error(error);
   }
 }
@@ -157,8 +156,8 @@ async function startQuiz() {
 function renderQuestion() {
   const q = selectedQuestions[currentIndex];
 
-  progressText.textContent = `Question ${currentIndex + 1} / ${selectedQuestions.length}`;
-  userLabel.textContent = `Name: ${userName}`;
+  progressText.textContent = `Pertanyaan ${currentIndex + 1} / ${selectedQuestions.length}`;
+  userLabel.textContent = `Nama: ${userName}`;
 
   if (q.image && q.image !== "assets/signs/nopict.png") {
     questionImage.src = q.image;
@@ -169,8 +168,7 @@ function renderQuestion() {
   
   questionTextJa.textContent = q.question_ja || "";
   questionTextEn.textContent = q.question_en || "";
-  questionTextNe.textContent = q.question_ne || "";
-  questionTextHi.textContent = q.question_hi || "";
+  questionTextIna.textContent = q.question_ina || "";
 }
 
 function handleAnswer(userAnswer) {
@@ -183,14 +181,12 @@ function handleAnswer(userAnswer) {
       questionId: currentQuestion.id,
       questionJa: currentQuestion.question_ja,
       questionEn: currentQuestion.question_en,
-      questionNe: currentQuestion.question_ne,
-      questionHi: currentQuestion.question_hi,
+      questionIna: currentQuestion.question_ina,
       image: currentQuestion.image,
       correctAnswer: currentQuestion.answer,
       correctExplanationJa: currentQuestion.correct_explanation_ja,
       correctExplanationEn: currentQuestion.correct_explanation_en,
-      correctExplanationNe: currentQuestion.correct_explanation_ne,
-      correctExplanationHi: currentQuestion.correct_explanation_hi,
+      correctExplanationIna: currentQuestion.correct_explanation_ina,
       userAnswer: userAnswer,
       isCorrect: isCorrect
     });
@@ -225,7 +221,7 @@ async function sendResultToGoogleSheet() {
   };
 
   try {
-    submitStatus.textContent = "Saving result...";
+    submitStatus.textContent = "Sedang menyimpan...";
     submitStatus.className = "text-center text-sm mb-4 text-slate-500";
 
     const response = await fetch(SCRIPT_URL, {
@@ -239,14 +235,14 @@ async function sendResultToGoogleSheet() {
     const result = await response.json();
 
     if (result.success) {
-      submitStatus.textContent = "Result saved successfully to Google Sheet.";
+      submitStatus.textContent = "Berhasil disimpan.";
       submitStatus.className = "text-center text-sm mb-4 text-green-600";
     } else {
-      submitStatus.textContent = "Failed to save result: " + result.message;
+      submitStatus.textContent = "Gagal disimpan: " + result.message;
       submitStatus.className = "text-center text-sm mb-4 text-red-600";
     }
   } catch (error) {
-    submitStatus.textContent = "An error occurred while sending the result.";
+    submitStatus.textContent = "Terdapat error.";
     submitStatus.className = "text-center text-sm mb-4 text-red-600";
     console.error(error);
   }
@@ -256,29 +252,29 @@ function showResult() {
   quizScreen.classList.add("hidden");
   resultScreen.classList.remove("hidden");
 
-  resultName.textContent = `Name: ${userName}`;
+  resultName.textContent = `Nama: ${userName}`;
   scoreText.textContent = `${score} / ${selectedQuestions.length}`;
 
   const passingScore = getPassingScoreByMode(selectedTestMode);
   const currentConfig = getTestConfig(selectedTestMode);
 
   if (score >= passingScore) {
-    passStatus.textContent = `合格 (Passed) - ${currentConfig.label} - Passing score: ${passingScore}/${selectedQuestions.length}`;
+    passStatus.textContent = `合格 (Lulus) || Skor Minimal: ${passingScore}/${selectedQuestions.length}`;
     passStatus.className = "text-center text-2xl font-bold mb-6 text-green-600";
   } else {
-    passStatus.textContent = `不合格 (Failed) - ${currentConfig.label} - Passing score: ${passingScore}/${selectedQuestions.length}`;
+    passStatus.textContent = `不合格 (Gagal) || Skor Minimal: ${passingScore}/${selectedQuestions.length}`;
     passStatus.className = "text-center text-2xl font-bold mb-6 text-red-600";
   }
 
   resultDetail.innerHTML = userAnswers.map((item, index) => {
   return `
     <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
-      <p class="font-semibold text-slate-800 mb-3">Question ${index + 1}</p>
+      <p class="font-semibold text-slate-800 mb-3">Pertanyaan ${index + 1}</p>
 
       ${item.image && item.image !== "assets/signs/nopict.png" ? `
         <img
           src="${item.image}"
-          alt="Traffic Sign ${index + 1}"
+          alt="Gambar ${index + 1}"
           class="w-full max-h-56 object-contain bg-white rounded-xl border border-slate-200 mb-4"
         />
       ` : ""}
@@ -286,23 +282,21 @@ function showResult() {
       <div class="space-y-2 mb-3">
         <p class="text-slate-800 font-semibold">${item.questionJa || ""}</p>
         <p class="text-slate-600">${item.questionEn || ""}</p>
-        <p class="text-slate-700 devanagari-font">${item.questionNe || ""}</p>
-        <p class="text-slate-700 devanagari-font">${item.questionHi || ""}</p>
+        <p class="text-slate-700">${item.questionIna || ""}</p>
       </div>
 
       <p class="${item.isCorrect ? 'text-green-600' : 'text-red-600'} font-medium mb-1">
-        Your answer: ${item.userAnswer ? "True" : "False"}
+        Jawaban Anda: ${item.userAnswer ? "True" : "False"}
       </p>
 
       <p class="text-slate-700 font-medium mb-3">
-        Correct answer: ${item.correctAnswer ? "True" : "False"}
+        Jawaban Benar: ${item.correctAnswer ? "True" : "False"}
       </p>
 
       <div class="bg-white border border-slate-200 rounded-xl p-3 space-y-2">
         <p class="text-slate-800 font-medium">${item.correctExplanationJa || ""}</p>
         <p class="text-slate-600 text-sm">${item.correctExplanationEn || ""}</p>
-        <p class="text-slate-700 text-sm devanagari-font">${item.correctExplanationNe || ""}</p>
-        <p class="text-slate-700 text-sm devanagari-font">${item.correctExplanationHi || ""}</p>
+        <p class="text-slate-700 text-sm">${item.correctExplanationIna || ""}</p>
       </div>
     </div>
   `;

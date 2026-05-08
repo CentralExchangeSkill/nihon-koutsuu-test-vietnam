@@ -4,649 +4,549 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "道路標示とは、路面にペイントなどで示された線、記号、文字のことで、規制標示と指示標示の2種類がある。",
     "question_en": "Road marking refers to lines, symbols and letters shown on the road by paint or something like that. There are two types of road markings: Regulatory markings and Indication markings.",
-    "question_ne": "सडक मार्किङ भनेको सडकमा रंग आदि द्वारा देखाइएका रेखा, चिन्ह र अक्षरहरू हुन्। यसको दुई प्रकार हुन्छ: नियामक मार्किङ र निर्देशन मार्किङ।",
-    "question_hi": "सड़क मार्किंग सड़क पर पेंट आदि से दिखाए गए रेखा, चिह्न और अक्षर होते हैं। इसके दो प्रकार होते हैं: नियामक मार्किंग और निर्देश मार्किंग।",
+    "question_ina": "Marka jalan adalah garis, simbol, dan huruf yang ditunjukkan di permukaan jalan dengan cat dan sejenisnya. Ada dua jenis marka jalan: marka peraturan dan marka petunjuk.",
     "answer": true,
     "correct_explanation_ja": "道路標示には、交通規制を示す規制標示と、交通上必要な場所などを示す指示標示がある。",
     "correct_explanation_en": "Road markings are divided into regulatory markings and indication markings.",
-    "correct_explanation_ne": "सडक मार्किङ नियामक मार्किङ र निर्देशन मार्किङमा विभाजित हुन्छ।",
-    "correct_explanation_hi": "सड़क मार्किंग नियामक मार्किंग और निर्देश मार्किंग में विभाजित होती है।"
+    "correct_explanation_ina": "Marka jalan dibagi menjadi marka peraturan dan marka petunjuk."
   },
   {
     "id": 2,
     "image": "assets/signs/nopict.png",
     "question_ja": "進行方向別通行区分に従って走行中に緊急自動車が近づいてきた場合は、その指定された区間を通過してから進路を譲ればよい。",
     "question_en": "If an emergency vehicle approaches while you are driving within the lane direction designation, you should yield / give way to it after the designated section.",
-    "question_ne": "लेन दिशा指定 भएको भागमा चलिरहेको बेला आपतकालीन सवारी आएमा, तोकिएको भाग पार गरेपछि मात्र बाटो दिनुपर्छ।",
-    "question_hi": "लेन दिशा指定 वाले भाग में चलते समय आपातकालीन वाहन आए तो निर्धारित भाग पार करने के बाद ही रास्ता देना चाहिए।",
+    "question_ina": "Jika kendaraan darurat mendekat saat Anda sedang berkendara mengikuti pembagian lajur berdasarkan arah, Anda cukup memberi jalan setelah melewati bagian yang ditentukan tersebut.",
     "answer": false,
     "correct_explanation_ja": "緊急自動車に進路を譲るためにやむを得ない場合は、進行方向別通行区分に従わないことも認められる。指定区間を通過してからでよいとは限らない。",
     "correct_explanation_en": "If necessary to yield to an emergency vehicle, a driver may temporarily disregard lane direction designations. It is not always correct to wait until after the designated section.",
-    "correct_explanation_ne": "आपतकालीन सवारीलाई बाटो दिन आवश्यक भएमा, लेन दिशा指定लाई अस्थायी रूपमा नमान्न सकिन्छ। तोकिएको भाग पार गरेपछि मात्र बाटो दिनुपर्छ भन्ने होइन।",
-    "correct_explanation_hi": "आपातकालीन वाहन को रास्ता देने के लिए आवश्यकता होने पर, लेन दिशा指定 को अस्थायी रूप से न मान सकते हैं। हमेशा निर्धारित भाग पार करने के बाद ही रास्ता देना सही नहीं है।"
+    "correct_explanation_ina": "Jika diperlukan untuk memberi jalan kepada kendaraan darurat, pengemudi boleh sementara tidak mengikuti pembagian lajur berdasarkan arah. Tidak selalu benar menunggu sampai bagian yang ditentukan selesai dilewati."
   },
   {
     "id": 3,
     "image": "assets/signs/nopict.png",
     "question_ja": "二輪車でカーブを走行するとき、クラッチを切ったりギアをニュートラルにしたりするのは危険である。",
     "question_en": "When driving a two wheels vehicle such as motorcycle at a bend, it is dangerous to disengage the clutch or shift to neutral.",
-    "question_ne": "मोटरसाइकल जस्ता दुई पाङ्ग्रे सवारीले मोडमा चल्दा क्लच छुट्याउनु वा न्यूट्रलमा राख्नु खतरनाक हुन्छ।",
-    "question_hi": "मोटरसाइकिल जैसे दोपहिया वाहन को मोड़ पर चलाते समय क्लच छोड़ना या न्यूट्रल में करना खतरनाक है।",
+    "question_ina": "Saat mengendarai kendaraan roda dua seperti sepeda motor di tikungan, memutus kopling atau memindahkan gigi ke netral adalah berbahaya.",
     "answer": true,
     "correct_explanation_ja": "カーブではエンジンブレーキが効かなくなったり安定性を失ったりするため、クラッチを切ったりニュートラルにしたりして走行してはならない。",
     "correct_explanation_en": "At a bend, disengaging the clutch or shifting to neutral can reduce control and stability.",
-    "correct_explanation_ne": "मोडमा क्लच छुट्याउँदा वा न्यूट्रलमा राख्दा नियन्त्रण र स्थिरता घट्न सक्छ।",
-    "correct_explanation_hi": "मोड़ पर क्लच छोड़ने या न्यूट्रल में करने से नियंत्रण और स्थिरता घट सकती है।"
+    "correct_explanation_ina": "Di tikungan, memutus kopling atau memindahkan gigi ke netral dapat mengurangi kendali dan kestabilan kendaraan."
   },
   {
     "id": 4,
     "image": "assets/signs/nopict.png",
     "question_ja": "二輪車を運転するときは、右足の土踏まずをステップにのせ、つま先をブレーキペダルの下に置き、左足のつま先をギアシフトの下に置く。",
     "question_en": "When driving a two wheels vehicle, put the arch of your right foot on the step and the toe should be under the brake pedal, the toe of your left feet should be under the gear-shaft.",
-    "question_ne": "दुई पाङ्ग्रे सवारी चलाउँदा दायाँ खुट्टाको बीच भाग स्टेपमा राखी औँला ब्रेक पेडलको मुनि, र बायाँ खुट्टाको औँला गियर सिफ्टको मुनि राख्नुपर्छ।",
-    "question_hi": "दोपहिया वाहन चलाते समय दाएँ पैर का मध्य भाग स्टेप पर, पैर की उंगली ब्रेक पेडल के नीचे और बाएँ पैर की उंगली गियर शिफ्ट के नीचे रखनी चाहिए।",
+    "question_ina": "Saat mengendarai kendaraan roda dua, letakkan lengkungan telapak kaki kanan di pijakan, ujung kaki di bawah pedal rem, dan ujung kaki kiri di bawah tuas persneling.",
     "answer": false,
     "correct_explanation_ja": "二輪車では、ブレーキペダルやチェンジペダルをすぐ操作できるように足を置く。つま先を常にペダルの下に置くという説明は適切ではない。",
     "correct_explanation_en": "On a motorcycle, the feet should be positioned so that the brake and gear pedals can be operated quickly. Keeping the toes under the pedals is not the proper general explanation.",
-    "correct_explanation_ne": "मोटरसाइकलमा ब्रेक र गियर पेडल छिटो चलाउन मिल्ने गरी खुट्टा राख्नुपर्छ। औँला सधैं पेडलको मुनि राख्ने説明 सही होइन।",
-    "correct_explanation_hi": "मोटरसाइकिल पर ब्रेक और गियर पेडल तुरंत चलाने योग्य स्थिति में पैर रखना चाहिए। उंगलियों को हमेशा पेडल के नीचे रखना सही説明 नहीं है।"
+    "correct_explanation_ina": "Pada sepeda motor, posisi kaki harus memungkinkan pedal rem dan pedal gigi dioperasikan dengan cepat. Penjelasan bahwa ujung kaki selalu diletakkan di bawah pedal bukanlah penjelasan umum yang tepat."
   },
   {
     "id": 5,
     "image": "assets/signs/nopict.png",
     "question_ja": "同じような幅の道路が交わる交通整理の行われていない交差点では、左方から来る車の進行を妨げてはならない。",
     "question_en": "You must not obstruct a vehicle coming from your left at an uncontrolled intersection if the width of both roads is similar.",
-    "question_ne": "दुवै सडकको चौडाइ समान भएको ट्राफिक नियन्त्रण नभएको चोकमा, बायाँबाट आउने सवारीलाई बाधा दिनु हुँदैन।",
-    "question_hi": "दोनों सड़कों की चौड़ाई समान हो और ट्रैफिक नियंत्रण न हो, ऐसे चौराहे पर बाईं ओर से आने वाले वाहन को बाधा नहीं देनी चाहिए।",
+    "question_ina": "Di persimpangan tanpa pengaturan lalu lintas yang mempertemukan jalan dengan lebar hampir sama, Anda tidak boleh menghalangi kendaraan yang datang dari kiri.",
     "answer": true,
     "correct_explanation_ja": "同じような幅の道路が交わる交差点では、左方から来る車が優先される。",
     "correct_explanation_en": "At an uncontrolled intersection with roads of similar width, vehicles coming from the left have priority.",
-    "correct_explanation_ne": "समान चौडाइका सडक भएको चोकमा बायाँबाट आउने सवारीलाई प्राथमिकता हुन्छ।",
-    "correct_explanation_hi": "समान चौड़ाई वाली सड़कों के चौराहे पर बाईं ओर से आने वाले वाहन को प्राथमिकता होती है।"
+    "correct_explanation_ina": "Di persimpangan dengan jalan yang lebarnya hampir sama, kendaraan yang datang dari kiri mendapat prioritas."
   },
   {
     "id": 6,
     "image": "assets/signs/nopict.png",
     "question_ja": "信号が青であったので、自分に向かって警察官が両腕を水平に伸ばしていたが交差点で左折した。",
     "question_en": "When the traffic signal ahead was green, I turned left at the intersection because the police officer facing me extended his/her arms horizontally.",
-    "question_ne": "अगाडिको सिग्नल हरियो भएकाले, मसँग सामुन्ने भएको प्रहरीले दुवै हात तेर्सो फैलाए पनि म चोकमा बायाँ मोडेँ।",
-    "question_hi": "आगे की बत्ती हरी थी, इसलिए सामने खड़े पुलिस अधिकारी ने दोनों हाथ क्षैतिज फैलाए होने पर भी मैंने चौराहे पर बाएँ मोड़ा।",
+    "question_ina": "Karena lampu lalu lintas hijau, saya belok kiri di persimpangan meskipun polisi yang menghadap saya merentangkan kedua tangannya secara horizontal.",
     "answer": false,
     "correct_explanation_ja": "警察官が両腕を水平に伸ばしているとき、警察官の身体に対面する交通は赤信号と同じ意味である。信号機より警察官の手信号に従う。",
     "correct_explanation_en": "When a police officer stretches both arms horizontally, traffic facing the officer's body must treat it as a red light. The officer's hand signal has priority over the traffic light.",
-    "correct_explanation_ne": "प्रहरीले दुवै हात तेर्सो फैलाउँदा, प्रहरीको शरीरतर्फ आउने ट्राफिकका लागि यो रातो बत्तीसरह हुन्छ। प्रहरीको संकेत ट्राफिक बत्तीभन्दा प्राथमिक हुन्छ।",
-    "correct_explanation_hi": "पुलिस अधिकारी दोनों हाथ क्षैतिज फैलाए तो उसके शरीर की ओर आने वाले यातायात के लिए यह लाल बत्ती के समान होता है। पुलिस का हाथ संकेत ट्रैफिक लाइट से प्राथमिक होता है।"
+    "correct_explanation_ina": "Ketika polisi merentangkan kedua tangan secara horizontal, lalu lintas yang menghadap tubuh polisi harus memperlakukannya seperti lampu merah. Isyarat tangan polisi harus diikuti lebih dahulu daripada lampu lalu lintas."
   },
   {
     "id": 7,
     "image": "assets/signs/nopict.png",
     "question_ja": "初心運転者標識や高齢運転者標識を付けている自動車に対して、幅寄せや割り込みをしてはならない。",
     "question_en": "You must not squeeze or cut in ahead of the motor vehicle with a beginner or senior driver's sign.",
-    "question_ne": "नयाँ चालक वा वरिष्ठ चालक चिन्ह भएको सवारीलाई साइडबाट च्याप्नु वा अगाडि कट गर्नु हुँदैन।",
-    "question_hi": "नए चालक या वरिष्ठ चालक चिह्न वाले वाहन को साइड से दबाना या आगे कट करना नहीं चाहिए।",
+    "question_ina": "Anda tidak boleh memepet atau memotong masuk di depan kendaraan yang memasang tanda pengemudi pemula atau tanda pengemudi lansia.",
     "answer": true,
     "correct_explanation_ja": "初心運転者標識や高齢運転者標識などを付けた車に対して、危険な幅寄せや割り込みは禁止されている。",
     "correct_explanation_en": "Dangerous squeezing or cutting in against vehicles with beginner or senior driver signs is prohibited.",
-    "correct_explanation_ne": "नयाँ चालक वा वरिष्ठ चालक चिन्ह भएको सवारीलाई खतरनाक रूपमा च्याप्नु वा कट गर्नु निषेध छ।",
-    "correct_explanation_hi": "नए चालक या वरिष्ठ चालक चिह्न वाले वाहन को खतरनाक तरीके से दबाना या कट करना निषेध है।"
+    "correct_explanation_ina": "Memepet secara berbahaya atau memotong masuk terhadap kendaraan yang memasang tanda pengemudi pemula atau lansia dilarang."
   },
   {
     "id": 8,
     "image": "assets/signs/nopict.png",
     "question_ja": "高速自動車国道の本線車道とは、加速車線、減速車線、登坂車線、路側帯、路肩を除いた、自動車が通常走行する部分をいう。",
     "question_en": "The main traffic lane means the part of the road for cars to drive generally on expressway excluding the acceleration lane, deceleration lane, slower traffic lane, side strip and hard shoulder.",
-    "question_ne": "एक्सप्रेसवेमा मुख्य सडक भाग भन्नाले एक्सेलेरेशन लेन, डिसेलेरेशन लेन, ढिलो सवारी लेन, साइड स्ट्रिप र हार्ड शोल्डर बाहेक सामान्यतया सवारी चल्ने भाग हो।",
-    "question_hi": "एक्सप्रेसवे पर मुख्य यातायात लेन वह भाग है जहाँ वाहन सामान्यतः चलते हैं, जिसमें acceleration lane, deceleration lane, धीमी लेन, side strip और hard shoulder शामिल नहीं होते।",
+    "question_ina": "Lajur utama jalan tol nasional adalah bagian jalan yang biasanya digunakan kendaraan untuk berjalan, tidak termasuk lajur percepatan, lajur perlambatan, lajur pendakian, jalur tepi, dan bahu jalan.",
     "answer": true,
     "correct_explanation_ja": "本線車道とは、高速自動車国道で自動車が通常走行する部分をいう。",
     "correct_explanation_en": "The main carriageway is the part of an expressway where vehicles normally travel.",
-    "correct_explanation_ne": "मुख्य सडक भाग एक्सप्रेसवेमा सवारी सामान्यतया चल्ने भाग हो।",
-    "correct_explanation_hi": "मुख्य यातायात भाग एक्सप्रेसवे का वह हिस्सा है जहाँ वाहन सामान्यतः चलते हैं।"
+    "correct_explanation_ina": "Lajur utama adalah bagian jalan tol nasional yang biasanya digunakan kendaraan untuk melaju."
   },
   {
     "id": 9,
     "image": "assets/signs/nopict.png",
     "question_ja": "高速自動車国道では、危険を避ける場合でも最低速度を下回って運転してはならない。",
     "question_en": "On national expressway, you must not drive below the minimum speed limit even when you avoid danger.",
-    "question_ne": "राष्ट्रिय एक्सप्रेसवेमा खतरा避ける अवस्थामा पनि न्यूनतम गतिभन्दा कम चलाउनु हुँदैन।",
-    "question_hi": "राष्ट्रीय एक्सप्रेसवे पर खतरे से बचने की स्थिति में भी न्यूनतम गति से कम नहीं चलना चाहिए।",
+    "question_ina": "Di jalan tol nasional, Anda tidak boleh berkendara di bawah kecepatan minimum meskipun untuk menghindari bahaya.",
     "answer": false,
     "correct_explanation_ja": "危険を防止するためやむを得ない場合などは、最低速度を下回って走行することが認められる。",
     "correct_explanation_en": "Driving below the minimum speed is allowed when unavoidable to prevent danger.",
-    "correct_explanation_ne": "खतरा रोक्न अपरिहार्य अवस्थामा न्यूनतम गतिभन्दा कम चलाउन सकिन्छ।",
-    "correct_explanation_hi": "खतरे को रोकने के लिए अपरिहार्य स्थिति में न्यूनतम गति से कम चलना अनुमति है।"
+    "correct_explanation_ina": "Berkendara di bawah kecepatan minimum diperbolehkan jika tidak dapat dihindari untuk mencegah bahaya."
   },
   {
     "id": 10,
     "image": "assets/signs/50q_4/figure1.png",
     "question_ja": "図1の標識は、前方の信号が赤または黄であっても、周囲の交通に注意しながら左折できることを示している。",
     "question_en": "The road sign in Figure 1 indicates that a vehicle may turn left while paying attention to the surrounding traffic, even when the traffic signal ahead is red or amber.",
-    "question_ne": "चित्र १ को संकेतले अगाडिको सिग्नल रातो वा पहेँलो भए पनि वरपरको ट्राफिकमा ध्यान दिँदै बायाँ मोड्न सकिने जनाउँछ।",
-    "question_hi": "चित्र 1 का संकेत बताता है कि आगे की बत्ती लाल या पीली होने पर भी आसपास के यातायात पर ध्यान देते हुए बाएँ मुड़ा जा सकता है।",
+    "question_ina": "Rambu pada Gambar 1 menunjukkan bahwa kendaraan boleh belok kiri sambil memperhatikan lalu lintas sekitar, meskipun lampu di depan berwarna merah atau kuning.",
     "answer": false,
     "correct_explanation_ja": "図1の標識は「一方通行（326-A）」を示している。これは矢印の方向にだけ通行できることを示す標識であり、赤信号や黄信号でも左折できることを示す「左折可」ではない。",
     "correct_explanation_en": "The sign in Figure 1 indicates “One-way” (326-A). It means vehicles may proceed only in the direction of the arrow. It is not a “Left Turn Permitted” sign, so it does not mean that vehicles may turn left at a red or amber light.",
-    "correct_explanation_ne": "चित्र १ को संकेत “एकतर्फी सडक” (326-A) हो। यसको अर्थ सवारी साधन तीरको दिशामा मात्र जान सक्छन्। यो “बायाँ मोड्न अनुमति” संकेत होइन, त्यसैले रातो वा पहेँलो बत्तीमा बायाँ मोड्न पाइन्छ भन्ने अर्थ हुँदैन।",
-    "correct_explanation_hi": "चित्र 1 का संकेत “वन-वे” (326-A) है। इसका अर्थ है कि वाहन केवल तीर की दिशा में जा सकते हैं। यह “बाएँ मुड़ना अनुमत” संकेत नहीं है, इसलिए लाल या पीली बत्ती पर बाएँ मुड़ सकते हैं ऐसा अर्थ नहीं है।"
+    "correct_explanation_ina": "Rambu pada Gambar 1 menunjukkan 'satu arah' (326-A). Artinya kendaraan hanya boleh berjalan ke arah panah. Ini bukan rambu 'boleh belok kiri', sehingga tidak berarti kendaraan boleh belok kiri saat lampu merah atau kuning."
   },
   {
     "id": 11,
     "image": "assets/signs/nopict.png",
     "question_ja": "原則として、指定された車両、小型特殊自動車、軽車両を除き、車両はバス専用通行帯を通行できない。",
     "question_en": "In principle, vehicles except for designated vehicles, special light equipment and light vehicles cannot drive on the exclusive lane for buses.",
-    "question_ne": "सिद्धान्ततः, तोकिएका सवारी, साना विशेष सवारी र हलुका सवारी बाहेक अन्य सवारी बस専用 लेनमा चल्न सक्दैनन्।",
-    "question_hi": "सिद्धांततः, निर्धारित वाहन, छोटे विशेष वाहन और हल्के वाहन को छोड़कर अन्य वाहन बस専用 लेन में नहीं चल सकते।",
+    "question_ina": "Pada prinsipnya, selain kendaraan yang ditentukan, kendaraan khusus kecil, dan kendaraan ringan, kendaraan tidak boleh berjalan di lajur khusus bus.",
     "answer": true,
     "correct_explanation_ja": "専用通行帯では、指定された車両や小型特殊自動車、軽車両などを除き、原則として通行できない。",
     "correct_explanation_en": "In an exclusive lane, vehicles other than designated vehicles, small special vehicles, and light vehicles generally may not drive there.",
-    "correct_explanation_ne": "専用 लेनमा तोकिएका सवारी, साना विशेष सवारी र हलुका सवारी बाहेक सामान्यतया चल्न पाइँदैन।",
-    "correct_explanation_hi": "専用 लेन में निर्धारित वाहन, छोटे विशेष वाहन और हल्के वाहन को छोड़कर सामान्यतः चलना अनुमति नहीं है।"
+    "correct_explanation_ina": "Di lajur khusus, selain kendaraan yang ditentukan, kendaraan khusus kecil, kendaraan ringan, dan sejenisnya, pada prinsipnya kendaraan tidak boleh melintas."
   },
   {
     "id": 12,
     "image": "assets/signs/nopict.png",
     "question_ja": "左側部分の幅が6メートル以上ある道路でも、他の交通を妨げなければ中央線を越えて追い越すことができる。",
     "question_en": "Even if the width of the lane on the left is 6m or more, drivers can cross over the centerline to overtake another vehicle ahead if you don't obstruct other drivers.",
-    "question_ne": "बायाँ भागको चौडाइ 6 मिटर वा बढी भए पनि, अरूलाई बाधा नदिए केन्द्र रेखा काटेर अगाडिको सवारीलाई ओभरटेक गर्न सकिन्छ।",
-    "question_hi": "बाईं ओर की चौड़ाई 6 मीटर या अधिक होने पर भी, अन्य वाहनों को बाधा न हो तो केंद्र रेखा पार करके आगे वाले वाहन को ओवरटेक कर सकते हैं।",
+    "question_ina": "Meskipun lebar bagian kiri jalan 6 meter atau lebih, pengemudi boleh melewati garis tengah untuk menyalip kendaraan di depan selama tidak menghalangi lalu lintas lain.",
     "answer": false,
     "correct_explanation_ja": "左側部分の幅が6メートル以上ある道路では、原則として右側部分にはみ出して追い越してはならない。",
     "correct_explanation_en": "On a road where the left side is 6 meters or more wide, drivers generally must not cross into the right side of the road to overtake.",
-    "correct_explanation_ne": "बायाँ भाग 6 मिटर वा बढी चौडा भएको सडकमा सामान्यतया दायाँ भागमा निस्केर ओभरटेक गर्नु हुँदैन।",
-    "correct_explanation_hi": "बाईं ओर का भाग 6 मीटर या अधिक चौड़ा हो तो सामान्यतः दाईं ओर निकलकर ओवरटेक नहीं करना चाहिए।"
+    "correct_explanation_ina": "Di jalan yang bagian kirinya memiliki lebar 6 meter atau lebih, pada prinsipnya pengemudi tidak boleh menyalip dengan keluar ke bagian kanan jalan."
   },
   {
     "id": 13,
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しをするときは、合図をしてから周囲の交通の安全を確認すればよい。",
     "question_en": "When overtaking, you should signal and then check safety of the traffic around.",
-    "question_ne": "ओभरटेक गर्दा पहिले संकेत दिएपछि मात्र वरपरको ट्राफिक सुरक्षा確認 गर्नुपर्छ।",
-    "question_hi": "ओवरटेक करते समय पहले संकेत देकर फिर आसपास के यातायात की सुरक्षा確認 करनी चाहिए।",
+    "question_ina": "Saat menyalip, cukup memberi isyarat lalu memastikan keselamatan lalu lintas di sekitar.",
     "answer": false,
     "correct_explanation_ja": "追い越しをするときは、まず後方や前方の安全を確認し、合図を出し、さらに安全を確認してから進路を変える。",
     "correct_explanation_en": "When overtaking, you should first check safety ahead and behind, give a signal, then check safety again before changing course.",
-    "correct_explanation_ne": "ओभरटेक गर्दा पहिले अगाडि/पछाडिको सुरक्षा確認 गरी, संकेत दिएर, फेरि सुरक्षा確認 गरेपछि मात्र進路変更 गर्नुपर्छ।",
-    "correct_explanation_hi": "ओवरटेक करते समय पहले आगे और पीछे की सुरक्षा確認 करें, संकेत दें, फिर दोबारा सुरक्षा確認 करके ही進路変更 करें।"
+    "correct_explanation_ina": "Saat menyalip, pertama-tama pastikan keselamatan di depan dan belakang, berikan isyarat, lalu pastikan keselamatan sekali lagi sebelum mengubah arah/lajur."
   },
   {
     "id": 14,
     "image": "assets/signs/nopict.png",
     "question_ja": "幅の広い路側帯で駐停車するときは、道路の左側に0.75メートル以上の余地をあけなければならない。",
     "question_en": "When stopping or parking on a wide side strip, at least 0.75 meters must be left open on the left hand side of the road.",
-    "question_ne": "चौडा路側帯मा रोक्दा वा पार्क गर्दा, सडकको बायाँतर्फ कम्तीमा 0.75 मिटर खाली ठाउँ छोड्नुपर्छ।",
-    "question_hi": "चौड़ी side strip पर रुकने या पार्क करने पर सड़क के बाईं ओर कम से कम 0.75 मीटर जगह छोड़नी चाहिए।",
+    "question_ina": "Saat berhenti atau parkir di jalur tepi yang lebar, harus disisakan ruang 0,75 meter atau lebih di sisi kiri jalan.",
     "answer": true,
     "correct_explanation_ja": "幅の広い路側帯に駐停車するときは、歩行者の通行のため、車の左側に0.75メートル以上の余地をあける。",
     "correct_explanation_en": "When stopping or parking in a wide side strip, leave at least 0.75 meters on the left side for pedestrians.",
-    "correct_explanation_ne": "चौडा路側帯मा रोक्दा/पार्क गर्दा पैदल यात्रीका लागि बायाँतर्फ कम्तीमा 0.75 मिटर खाली छोड्नुपर्छ।",
-    "correct_explanation_hi": "चौड़ी side strip में रुकने/पार्क करने पर पैदल यात्रियों के लिए बाईं ओर कम से कम 0.75 मीटर जगह छोड़नी चाहिए।"
+    "correct_explanation_ina": "Saat berhenti atau parkir di jalur tepi yang lebar, sisakan ruang 0,75 meter atau lebih di sisi kiri kendaraan untuk lalu lintas pejalan kaki."
   },
   {
     "id": 15,
     "image": "assets/signs/nopict.png",
     "question_ja": "荷台に荷物の積み下ろしのため必要最小限の人を乗せてトラックを運転した。",
     "question_en": "I drove a truck with the minimum number of people required to load/unload on the load-carrying platform.",
-    "question_ne": "सामान लोड/अनलोड गर्न आवश्यक न्यूनतम मानिसलाई ट्रकको सामान बोक्ने भागमा राखेर चलाएँ।",
-    "question_hi": "सामान चढ़ाने/उतारने के लिए आवश्यक न्यूनतम लोगों को ट्रक के माल ढोने वाले हिस्से में बैठाकर चलाया।",
+    "question_ina": "Saya mengemudikan truk dengan menaikkan orang dalam jumlah minimum yang diperlukan untuk bongkar muat di bak muatan.",
     "answer": false,
     "correct_explanation_ja": "貨物自動車の荷台に人を乗せて運転してはならない。荷物の見張りのために必要最小限の人を乗せる場合は、出発地を管轄する警察署長の許可が必要である。荷物の積み下ろしのためという理由だけでは認められない。",
     "correct_explanation_en": "People must not be carried on the cargo bed of a truck. If the minimum number of people is needed to watch over the load, permission from the police chief with jurisdiction over the starting point is required. Simply carrying people for loading or unloading is not allowed.",
-    "correct_explanation_ne": "ट्रकको सामान बोक्ने भागमा मानिस राखेर चलाउनु हुँदैन। सामानको निगरानीका लागि आवश्यक न्यूनतम मानिस राख्ने場合मा, प्रस्थान स्थानको क्षेत्राधिकार भएको प्रहरी प्रमुखको अनुमति आवश्यक हुन्छ। सामान लोड/अनलोड गर्ने कारण मात्रले अनुमति हुँदैन।",
-    "correct_explanation_hi": "ट्रक के माल ढोने वाले हिस्से में लोगों को बैठाकर चलाना नहीं चाहिए। यदि सामान की निगरानी के लिए न्यूनतम लोगों को बैठाना आवश्यक हो, तो प्रस्थान स्थान के क्षेत्राधिकार वाले पुलिस प्रमुख की अनुमति जरूरी है। केवल सामान चढ़ाने/उतारने के लिए लोगों को बैठाना अनुमति नहीं है।"
+    "correct_explanation_ina": "Orang tidak boleh dinaikkan di bak muatan truk. Jika perlu menaikkan orang dalam jumlah minimum untuk menjaga muatan, diperlukan izin kepala kepolisian yang berwenang atas lokasi keberangkatan. Alasan untuk bongkar muat saja tidak diperbolehkan."
   },
   {
     "id": 16,
     "image": "assets/signs/nopict.png",
     "question_ja": "交通事故が起きたときは、負傷者を救護し、続発事故を防ぐ措置をとらなければならない。",
     "question_en": "When a traffic accident occurs, stop and help the injured, and take measures to prevent farther accident.",
-    "question_ne": "ट्राफिक दुर्घटना हुँदा रोकेर घाइतेलाई सहयोग गर्नुपर्छ र थप दुर्घटना रोक्न उपाय लिनुपर्छ।",
-    "question_hi": "ट्रैफिक दुर्घटना होने पर रुककर घायल की मदद करनी चाहिए और आगे की दुर्घटना रोकने के उपाय करने चाहिए।",
+    "question_ina": "Ketika terjadi kecelakaan lalu lintas, kita harus menolong korban luka dan mengambil tindakan untuk mencegah kecelakaan susulan.",
     "answer": true,
     "correct_explanation_ja": "事故を起こしたときは、直ちに停止し、負傷者の救護、危険防止、警察への報告などを行わなければならない。",
     "correct_explanation_en": "When an accident occurs, the driver must stop immediately, help the injured, prevent further danger, and report to the police.",
-    "correct_explanation_ne": "दुर्घटना हुँदा चालकले तुरुन्त रोक्ने, घाइतेलाई सहयोग गर्ने, थप खतरा रोक्ने र प्रहरीलाई रिपोर्ट गर्ने काम गर्नुपर्छ।",
-    "correct_explanation_hi": "दुर्घटना होने पर चालक को तुरंत रुकना, घायल की मदद करना, आगे का खतरा रोकना और पुलिस को रिपोर्ट करना चाहिए।"
+    "correct_explanation_ina": "Ketika menyebabkan kecelakaan, pengemudi harus segera berhenti, menolong korban luka, mencegah bahaya, dan melapor kepada polisi."
   },
   {
     "id": 17,
     "image": "assets/signs/nopict.png",
     "question_ja": "ブレーキペダルやクラッチペダルには、ある程度の遊びが必要である。",
     "question_en": "Some degree of \"play\" is essential in the brake and clutch pedals.",
-    "question_ne": "ब्रेक र क्लच पेडलमा केही मात्रामा “play” आवश्यक हुन्छ।",
-    "question_hi": "ब्रेक और क्लच पेडल में कुछ मात्रा में “play” आवश्यक होता है।",
+    "question_ina": "Pedal rem dan pedal kopling memerlukan sedikit jarak bebas atau 'play'.",
     "answer": true,
     "correct_explanation_ja": "ブレーキやクラッチのペダルには、適切な遊びが必要である。遊びが多すぎても少なすぎても危険である。",
     "correct_explanation_en": "Brake and clutch pedals need proper play. Too much or too little play can be dangerous.",
-    "correct_explanation_ne": "ब्रेक र क्लच पेडलमा उचित play आवश्यक हुन्छ। धेरै वा कम play खतरनाक हुन सक्छ।",
-    "correct_explanation_hi": "ब्रेक और क्लच पेडल में उचित play आवश्यक है। बहुत ज्यादा या बहुत कम play खतरनाक हो सकता है।"
+    "correct_explanation_ina": "Pedal rem dan kopling memerlukan jarak bebas yang tepat. Terlalu banyak atau terlalu sedikit jarak bebas dapat berbahaya."
   },
   {
     "id": 18,
     "image": "assets/signs/nopict.png",
     "question_ja": "歩道や路側帯のない道路で駐停車するときは、歩行者が通行できるように車の左側に0.75メートル以上の余地をあけなければならない。",
     "question_en": "When parking or stopping on a road without a sidewalk or side strip, at least 0.75 meters must be left open on the left hand side of the car to allow pedestrians to proceed.",
-    "question_ne": "फुटपाथ वा路側帯 नभएको सडकमा रोक्दा वा पार्क गर्दा, पैदल यात्री जान सकून् भनेर कारको बायाँतर्फ कम्तीमा 0.75 मिटर खाली ठाउँ छोड्नुपर्छ।",
-    "question_hi": "फुटपाथ या side strip न होने वाली सड़क पर रुकने या पार्क करने पर पैदल यात्रियों के लिए वाहन की बाईं ओर कम से कम 0.75 मीटर जगह छोड़नी चाहिए।",
+    "question_ina": "Saat berhenti atau parkir di jalan tanpa trotoar atau jalur tepi, harus disisakan ruang 0,75 meter atau lebih di sisi kiri kendaraan agar pejalan kaki dapat lewat.",
     "answer": false,
     "correct_explanation_ja": "歩道や路側帯のない道路で駐停車するときは、道路の左端に沿って駐停車する。0.75メートルの余地をあけるのは、幅の広い路側帯に入って駐停車する場合である。",
     "correct_explanation_en": "On a road without a sidewalk or side strip, vehicles should stop or park along the left edge of the road. Leaving 0.75 meters applies when stopping or parking in a wide side strip.",
-    "correct_explanation_ne": "फुटपाथ वा路側帯 नभएको सडकमा बायाँ किनारासँगै रोक्न/पार्क गर्नुपर्छ। 0.75 मिटर खाली छोड्ने नियम चौडा路側帯मा लागू हुन्छ।",
-    "correct_explanation_hi": "फुटपाथ या side strip न होने वाली सड़क पर वाहन को बाएँ किनारे के साथ रोकना/पार्क करना चाहिए। 0.75 मीटर जगह छोड़ने का नियम चौड़ी side strip में लागू होता है।"
+    "correct_explanation_ina": "Di jalan tanpa trotoar atau jalur tepi, kendaraan harus berhenti atau parkir di sepanjang tepi kiri jalan. Aturan menyisakan 0,75 meter berlaku saat berhenti atau parkir di jalur tepi yang lebar."
   },
   {
     "id": 19,
     "image": "assets/signs/nopict.png",
     "question_ja": "高速自動車国道での普通自動二輪車の法定最高速度は80km/h、大型自動二輪車は100km/hである。",
     "question_en": "The maximum legal speed of regular motorcycles on a national expressway is 80km/h, and 100km/h for large motorcycles.",
-    "question_ne": "राष्ट्रिय एक्सप्रेसवेमा साधारण मोटरसाइकलको कानुनी अधिकतम गति 80km/h र ठूलो मोटरसाइकलको 100km/h हो।",
-    "question_hi": "राष्ट्रीय एक्सप्रेसवे पर सामान्य मोटरसाइकिल की कानूनी अधिकतम गति 80km/h और बड़ी मोटरसाइकिल की 100km/h है।",
+    "question_ina": "Kecepatan maksimum legal sepeda motor biasa di jalan tol nasional adalah 80 km/jam, sedangkan sepeda motor besar 100 km/jam.",
     "answer": false,
     "correct_explanation_ja": "高速自動車国道での大型自動二輪車と普通自動二輪車の法定最高速度は、どちらも100km/hである。",
     "correct_explanation_en": "On national expressways, the legal maximum speed for both large and regular motorcycles is 100 km/h.",
-    "correct_explanation_ne": "राष्ट्रिय एक्सप्रेसवेमा ठूलो र साधारण मोटरसाइकल दुवैको कानुनी अधिकतम गति 100km/h हो।",
-    "correct_explanation_hi": "राष्ट्रीय एक्सप्रेसवे पर बड़ी और सामान्य मोटरसाइकिल दोनों की कानूनी अधिकतम गति 100km/h है।"
+    "correct_explanation_ina": "Di jalan tol nasional, kecepatan maksimum legal untuk sepeda motor besar dan sepeda motor biasa sama-sama 100 km/jam."
   },
   {
     "id": 20,
     "image": "assets/signs/nopict.png",
     "question_ja": "ハンドルを改造した二輪車は危険なので、そのような改造をしてはならない。",
     "question_en": "As two-wheeled vehicles with modified handlebars are dangerous to drive, such remodeling must not be conducted.",
-    "question_ne": "ह्यान्डल改造 गरिएको दुईपाङ्ग्रे सवारी चलाउन खतरनाक हुने भएकाले यस्तो改造 गर्नु हुँदैन।",
-    "question_hi": "हैंडल改造 किए गए दोपहिया वाहन चलाने में खतरनाक होते हैं, इसलिए ऐसा改造 नहीं करना चाहिए।",
+    "question_ina": "Sepeda motor dengan setang yang dimodifikasi berbahaya untuk dikendarai, sehingga modifikasi seperti itu tidak boleh dilakukan.",
     "answer": true,
     "correct_explanation_ja": "二輪車のハンドルなどを不適切に改造すると、安全な運転に支障が出るため、してはならない。",
     "correct_explanation_en": "Improper modification of motorcycle handlebars can interfere with safe driving and must not be done.",
-    "correct_explanation_ne": "मोटरसाइकलको ह्यान्डल आदिको अनुचित改造ले सुरक्षित चलाउन बाधा पुर्‍याउन सक्छ, त्यसैले गर्नु हुँदैन।",
-    "correct_explanation_hi": "मोटरसाइकिल के हैंडल आदि का अनुचित改造 सुरक्षित ड्राइविंग में बाधा बन सकता है, इसलिए नहीं करना चाहिए।"
+    "correct_explanation_ina": "Modifikasi yang tidak tepat pada setang sepeda motor dan bagian sejenisnya dapat mengganggu keselamatan berkendara, sehingga tidak boleh dilakukan."
   },
   {
     "id": 21,
     "image": "assets/signs/nopict.png",
     "question_ja": "普通自動二輪車や大型自動二輪車を運転するときは、前の車を左側または右側のどちらからでも追い越すことができる。",
     "question_en": "When driving regular or large motorcycle, you can overtake another vehicle on either the left or right.",
-    "question_ne": "साधारण वा ठूलो मोटरसाइकल चलाउँदा, अगाडिको सवारीलाई बायाँ वा दायाँ जुनसुकै तर्फबाट ओभरटेक गर्न सकिन्छ।",
-    "question_hi": "सामान्य या बड़ी मोटरसाइकिल चलाते समय आगे वाले वाहन को बाईं या दाईं किसी भी ओर से ओवरटेक कर सकते हैं।",
+    "question_ina": "Saat mengendarai sepeda motor biasa atau besar, Anda boleh menyalip kendaraan di depan dari sisi kiri maupun kanan.",
     "answer": false,
     "correct_explanation_ja": "追い越しは、原則として前の車の右側を通行して行う。",
     "correct_explanation_en": "Overtaking should generally be done by passing on the right side of the vehicle ahead.",
-    "correct_explanation_ne": "ओभरटेक सामान्यतया अगाडिको सवारीको दायाँतर्फबाट गरिन्छ।",
-    "correct_explanation_hi": "ओवरटेक सामान्यतः आगे वाले वाहन के दाईं ओर से किया जाता है।"
+    "correct_explanation_ina": "Pada prinsipnya, menyalip dilakukan dengan melewati sisi kanan kendaraan di depan."
   },
   {
     "id": 22,
     "image": "assets/signs/nopict.png",
     "question_ja": "普通自動二輪免許で、小型特殊自動車と一般原動機付自転車を運転できる。",
     "question_en": "Special light equipment and general motorized bicycle can be driven with a regular motorcycle license.",
-    "question_ne": "साधारण मोटरसाइकल लाइसेन्सले साना विशेष सवारी र सामान्य मोपेड चलाउन सकिन्छ।",
-    "question_hi": "सामान्य मोटरसाइकिल लाइसेंस से छोटा विशेष वाहन और सामान्य मोपेड चलाया जा सकता है।",
+    "question_ina": "Dengan SIM sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor berpenggerak mesin umum.",
     "answer": true,
     "correct_explanation_ja": "普通自動二輪免許では、普通自動二輪車のほか、小型特殊自動車と一般原動機付自転車を運転できる。",
     "correct_explanation_en": "With a regular motorcycle license, you may drive regular motorcycles, small special vehicles, and general motorized bicycles.",
-    "correct_explanation_ne": "साधारण मोटरसाइकल लाइसेन्सले साधारण मोटरसाइकल, साना विशेष सवारी र सामान्य मोपेड चलाउन सकिन्छ।",
-    "correct_explanation_hi": "सामान्य मोटरसाइकिल लाइसेंस से सामान्य मोटरसाइकिल, छोटे विशेष वाहन और सामान्य मोपेड चला सकते हैं।"
+    "correct_explanation_ina": "Dengan SIM sepeda motor biasa, selain sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor berpenggerak mesin umum."
   },
   {
     "id": 23,
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の積載重量制限は30kg以下で、大型自動二輪車と普通自動二輪車は60kg以下である。",
     "question_en": "The load weight restriction of a moped is 30kg or less, and 60kg or less for a large and regular motorcycle.",
-    "question_ne": "सामान्य मोपेडको सामान वजन सीमा 30kg वा कम हो, र ठूलो/साधारण मोटरसाइकलको 60kg वा कम हो।",
-    "question_hi": "सामान्य मोपेड की लदान सीमा 30kg या कम है, और बड़ी/सामान्य मोटरसाइकिल के लिए 60kg या कम है।",
+    "question_ina": "Batas berat muatan untuk sepeda motor berpenggerak mesin umum adalah 30 kg atau kurang, sedangkan untuk sepeda motor besar dan biasa adalah 60 kg atau kurang.",
     "answer": true,
     "correct_explanation_ja": "一般原動機付自転車の積載制限は30kg以下、大型・普通自動二輪車は60kg以下である。",
     "correct_explanation_en": "The load limit is 30 kg or less for a general motorized bicycle and 60 kg or less for large and regular motorcycles.",
-    "correct_explanation_ne": "सामान्य मोपेडको सामान सीमा 30kg वा कम, र ठूलो/साधारण मोटरसाइकलको 60kg वा कम हो।",
-    "correct_explanation_hi": "सामान्य मोपेड की लदान सीमा 30kg या कम, और बड़ी/सामान्य मोटरसाइकिल की 60kg या कम है।"
+    "correct_explanation_ina": "Batas muatan adalah 30 kg atau kurang untuk sepeda motor berpenggerak mesin umum, dan 60 kg atau kurang untuk sepeda motor besar serta sepeda motor biasa."
   },
   {
     "id": 24,
     "image": "assets/signs/nopict.png",
     "question_ja": "任意保険に加入していれば、自動車損害賠償責任保険に加入する必要はない。",
     "question_en": "If a driver purchases an optional insurance, the driver does not need to purchase a third party liability automobile insurance.",
-    "question_ne": "यदि चालकले वैकल्पिक बीमा गरेको छ भने अनिवार्य जिम्मेवारी बीमा लिन आवश्यक छैन।",
-    "question_hi": "यदि चालक ने optional insurance लिया है, तो compulsory liability insurance लेना आवश्यक नहीं है।",
+    "question_ina": "Jika sudah memiliki asuransi sukarela, tidak perlu masuk asuransi wajib pertanggungjawaban kerugian kendaraan bermotor.",
     "answer": false,
     "correct_explanation_ja": "任意保険に加入していても、自賠責保険には必ず加入しなければならない。",
     "correct_explanation_en": "Even if you have optional insurance, compulsory automobile liability insurance is still required.",
-    "correct_explanation_ne": "वैकल्पिक बीमा भए पनि अनिवार्य सवारी जिम्मेवारी बीमा आवश्यक हुन्छ।",
-    "correct_explanation_hi": "optional insurance होने पर भी compulsory automobile liability insurance आवश्यक है।"
+    "correct_explanation_ina": "Meskipun memiliki asuransi sukarela, asuransi wajib pertanggungjawaban kendaraan bermotor tetap harus dimiliki."
   },
   {
     "id": 25,
     "image": "assets/signs/nopict.png",
     "question_ja": "エンジンを切って大型自動二輪車や普通自動二輪車を押して歩いているときは、歩行者とみなされ、歩道や路側帯を通行できる。",
     "question_en": "When pushing a large or regular motorcycle with the engine off, you are considered to be a pedestrian and you can proceed on the sidewalk or side strip.",
-    "question_ne": "इन्जिन बन्द गरेर ठूलो वा साधारण मोटरसाइकल धकेल्दा, तपाईं पैदल यात्री मानिनुहुन्छ र फुटपाथ वा路側帯मा जान सक्नुहुन्छ।",
-    "question_hi": "इंजन बंद करके बड़ी या सामान्य मोटरसाइकिल धकेलते समय आपको पैदल यात्री माना जाता है और फुटपाथ या side strip पर जा सकते हैं।",
+    "question_ina": "Saat mendorong sepeda motor besar atau biasa dengan mesin dimatikan, Anda dianggap sebagai pejalan kaki dan dapat melewati trotoar atau jalur tepi.",
     "answer": true,
     "correct_explanation_ja": "エンジンを切って二輪車を押して歩く場合は、歩行者として扱われる。ただし、側車付きや他の車をけん引している場合などは除く。",
     "correct_explanation_en": "A person pushing a motorcycle with the engine off is treated as a pedestrian, except in cases such as motorcycles with sidecars or towing another vehicle.",
-    "correct_explanation_ne": "इन्जिन बन्द गरी मोटरसाइकल धकेल्दा पैदल यात्री मानिन्छ। तर sidecar भएको वा अर्को सवारी तानिरहेको अवस्थामा अपवाद हुन्छ।",
-    "correct_explanation_hi": "इंजन बंद करके मोटरसाइकिल धकेलने वाला व्यक्ति पैदल यात्री माना जाता है। लेकिन sidecar या दूसरा वाहन खींचने जैसे मामलों में अपवाद है।"
+    "correct_explanation_ina": "Orang yang mendorong sepeda motor dengan mesin dimatikan diperlakukan sebagai pejalan kaki. Namun, pengecualian berlaku untuk sepeda motor dengan sespan atau saat menarik kendaraan lain."
   },
   {
     "id": 26,
     "image": "assets/signs/nopict.png",
     "question_ja": "つえをついて歩く高齢者など、歩行が困難な人のそばを通るときは、一時停止または徐行して安全に通行できるようにしなければならない。",
     "question_en": "When driving around senior citizen who has difficulty in walking such as walking with cane, a driver must stop or slow down to allow him/her to pass safely.",
-    "question_ne": "लाठी प्रयोग गर्ने वा हिँड्न गाह्रो हुने वृद्ध व्यक्तिको नजिक चलाउँदा, चालकले रोक्नु वा बिस्तारै चल्नु पर्छ ताकि व्यक्ति सुरक्षित रूपमा जान सकून्।",
-    "question_hi": "छड़ी लेकर चलने वाले या चलने में कठिनाई वाले बुजुर्ग के पास से गुजरते समय चालक को रुकना या धीमा होना चाहिए ताकि वे सुरक्षित जा सकें।",
+    "question_ina": "Saat melewati dekat orang yang sulit berjalan, seperti lansia yang memakai tongkat, pengemudi harus berhenti sementara atau melambat agar orang tersebut dapat lewat dengan aman.",
     "answer": true,
     "correct_explanation_ja": "歩行が困難な人のそばを通るときは、一時停止または徐行して安全を確保する。",
     "correct_explanation_en": "When passing near a person who has difficulty walking, drivers must stop or slow down to ensure safety.",
-    "correct_explanation_ne": "हिँड्न गाह्रो हुने व्यक्तिको नजिकबाट जाँदा चालकले रोकिनु वा बिस्तारै चल्नु पर्छ।",
-    "correct_explanation_hi": "चलने में कठिनाई वाले व्यक्ति के पास से गुजरते समय चालक को रुकना या धीमा होना चाहिए।"
+    "correct_explanation_ina": "Saat melewati dekat orang yang sulit berjalan, pengemudi harus berhenti sementara atau melambat untuk memastikan keselamatan."
   },
   {
     "id": 27,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点で右折するときは、一方通行の道路でもあらかじめ中央線に寄り、徐行し、交差点の中心のすぐ外側を通行しなければならない。",
     "question_en": "When making a right turn at an intersection, drivers must move over close to the centerline even on one way road, slow down and pass immediately outside the center of the intersection.",
-    "question_ne": "चोकमा दायाँ मोड्दा, एकतर्फी सडक भए पनि केन्द्र रेखा नजिक सरी, बिस्तारै चल्दै चोकको केन्द्रको ठीक बाहिरबाट जानुपर्छ।",
-    "question_hi": "चौराहे पर दाएँ मुड़ते समय, वन-वे सड़क पर भी केंद्र रेखा के पास जाकर, धीमा होकर चौराहे के केंद्र के तुरंत बाहर से गुजरना चाहिए।",
+    "question_ina": "Saat belok kanan di persimpangan, bahkan di jalan satu arah, pengemudi harus mendekati garis tengah terlebih dahulu, melambat, dan melewati tepat di luar pusat persimpangan.",
     "answer": false,
     "correct_explanation_ja": "右折するときは、交差点の中心の直近の内側を徐行して通行する。一方通行の道路では、あらかじめ道路の右端に寄る。",
     "correct_explanation_en": "When turning right, drivers should pass slowly near the inside of the center of the intersection. On a one-way road, they should move close to the right edge in advance.",
-    "correct_explanation_ne": "दायाँ मोड्दा चोकको केन्द्रको भित्रपट्टि नजिकबाट बिस्तारै जानुपर्छ। एकतर्फी सडकमा पहिले दायाँ किनारातर्फ सर्नुपर्छ।",
-    "correct_explanation_hi": "दाएँ मुड़ते समय चौराहे के केंद्र के अंदरूनी पास से धीमे गुजरना चाहिए। वन-वे सड़क पर पहले दाहिने किनारे के पास जाना चाहिए।"
+    "correct_explanation_ina": "Saat belok kanan, pengemudi harus berjalan pelan di dekat sisi dalam pusat persimpangan. Di jalan satu arah, pengemudi harus terlebih dahulu mendekati tepi kanan jalan."
   },
   {
     "id": 28,
     "image": "assets/signs/nopict.png",
     "question_ja": "他の交通や道路状況にかかわらず、円滑な交通のためには指定最高速度で走行したほうがよい。",
     "question_en": "Regardless of the other traffic or road conditions, it is better to driver at the designated maximum speed for smooth traffic flow.",
-    "question_ne": "अन्य ट्राफिक वा सडक अवस्थालाई बेवास्ता गरी, ट्राफिक सहज बनाउन तोकिएको अधिकतम गतिमा चल्नु राम्रो हुन्छ।",
-    "question_hi": "अन्य यातायात या सड़क स्थिति की परवाह किए बिना, यातायात सुचारु रखने के लिए निर्धारित अधिकतम गति से चलना बेहतर है।",
+    "question_ina": "Demi kelancaran lalu lintas, sebaiknya berkendara pada kecepatan maksimum yang ditentukan tanpa mempertimbangkan kondisi lalu lintas atau jalan.",
     "answer": false,
     "correct_explanation_ja": "指定最高速度は上限であり、交通や道路状況に応じて安全な速度で運転しなければならない。",
     "correct_explanation_en": "The designated maximum speed is an upper limit. Drivers must choose a safe speed according to traffic and road conditions.",
-    "correct_explanation_ne": "तोकिएको अधिकतम गति सीमा मात्र हो। चालकले ट्राफिक र सडक अवस्थाअनुसार सुरक्षित गति रोज्नुपर्छ।",
-    "correct_explanation_hi": "निर्धारित अधिकतम गति ऊपरी सीमा है। चालक को यातायात और सड़क स्थिति के अनुसार सुरक्षित गति चुननी चाहिए।"
+    "correct_explanation_ina": "Kecepatan maksimum yang ditentukan adalah batas atas. Pengemudi harus memilih kecepatan yang aman sesuai kondisi lalu lintas dan jalan."
   },
   {
     "id": 29,
     "image": "assets/signs/nopict.png",
     "question_ja": "左右の見通しがきかない交差点を通行するときは、徐行しなければならない。",
     "question_en": "Drivers must slow down to pass through any intersection where it is hard to see on the right or left.",
-    "question_ne": "दायाँ वा बायाँ देख्न गाह्रो हुने कुनै पनि चोक पार गर्दा बिस्तारै चल्नुपर्छ।",
-    "question_hi": "दाएँ या बाएँ देखना कठिन हो ऐसे किसी भी चौराहे से गुजरते समय धीमा चलना चाहिए।",
+    "question_ina": "Saat melewati persimpangan mana pun yang sulit melihat ke kiri dan kanan, pengemudi harus melambat.",
     "answer": false,
     "correct_explanation_ja": "左右の見通しがきかない交差点では、原則として徐行しなければならない。ただし、優先道路を通行している場合などは徐行義務の例外となるため、すべての交差点で必ず徐行しなければならないわけではない。",
     "correct_explanation_en": "At intersections where visibility to the left and right is poor, drivers must generally slow down. However, there are exceptions, such as when driving on a priority road, so it is not always mandatory at every such intersection.",
-    "correct_explanation_ne": "दायाँ र बायाँतर्फ राम्रोसँग देख्न नसकिने चोकमा सामान्यतया बिस्तारै चल्नुपर्छ। तर priority road मा चलिरहेको अवस्था जस्ता अपवाद छन्, त्यसैले त्यस्ता सबै चोकमा सधैं बिस्तारै चल्नुपर्छ भन्ने होइन।",
-    "correct_explanation_hi": "दाएँ और बाएँ की दृश्यता खराब चौराहों पर सामान्यतः धीमा चलना चाहिए। लेकिन priority road पर चलने जैसी कुछ exceptions हैं, इसलिए ऐसे हर चौराहे पर हमेशा धीमा चलना अनिवार्य नहीं है।"
+    "correct_explanation_ina": "Di persimpangan dengan jarak pandang kiri dan kanan yang buruk, pengemudi pada prinsipnya harus melambat. Namun, ada pengecualian seperti saat melaju di jalan prioritas, sehingga tidak selalu wajib melambat di semua persimpangan seperti itu."
   },
   {
     "id": 30,
     "image": "assets/signs/nopict.png",
     "question_ja": "駐車禁止の場所でも、人の乗り降りや荷物の積み下ろしのための5分以内の停止は認められる。",
     "question_en": "Stopping for less than 5 minutes for loading/unloading or picking up/dropping off passengers are allowed even on No parking area.",
-    "question_ne": "पार्किङ निषेध क्षेत्रमा पनि यात्रु चढाउने/झार्ने वा सामान लोड/अनलोड गर्न ५ मिनेटभन्दा कम रोक्न पाइन्छ।",
-    "question_hi": "नो-पार्किंग क्षेत्र में भी यात्रियों को चढ़ाने/उतारने या सामान लोड/अनलोड करने के लिए 5 मिनट से कम रुकना अनुमत है।",
+    "question_ina": "Di tempat dilarang parkir pun, berhenti dalam waktu 5 menit untuk menaikkan/menurunkan orang atau bongkar muat barang diperbolehkan.",
     "answer": true,
     "correct_explanation_ja": "駐車禁止場所でも、人の乗り降りや5分以内の荷物の積み下ろしのための停止は、駐車に当たらない。",
     "correct_explanation_en": "In a no-parking area, stopping to pick up or drop off passengers or to load/unload goods within 5 minutes is not considered parking.",
-    "correct_explanation_ne": "पार्किङ निषेध क्षेत्रमा यात्रु चढाउने/झार्ने वा ५ मिनेटभित्र सामान लोड/अनलोड गर्न रोक्नु पार्किङ मानिँदैन।",
-    "correct_explanation_hi": "नो-पार्किंग क्षेत्र में यात्रियों को चढ़ाने/उतारने या 5 मिनट के भीतर सामान लोड/अनलोड करने के लिए रुकना पार्किंग नहीं माना जाता।"
+    "correct_explanation_ina": "Di area dilarang parkir, berhenti untuk menaikkan/menurunkan orang atau bongkar muat barang dalam waktu 5 menit tidak dianggap sebagai parkir."
   },
   {
     "id": 31,
     "image": "assets/signs/nopict.png",
     "question_ja": "黄色の中央線は「追い越し禁止」を示している。",
     "question_en": "Yellow centerline indicates \"Overtaking is prohibited\".",
-    "question_ne": "पहेंलो केन्द्र रेखाले “ओभरटेक निषेध” जनाउँछ।",
-    "question_hi": "पीली केंद्र रेखा “ओवरटेक निषेध” दर्शाती है।",
+    "question_ina": "Garis tengah berwarna kuning menunjukkan 'dilarang menyalip'.",
     "answer": false,
     "correct_explanation_ja": "黄色の中央線は、右側部分にはみ出して追い越すことが禁止されていることを示す。追い越しそのものがすべて禁止されるという意味ではない。",
     "correct_explanation_en": "A yellow centerline means overtaking by crossing into the right side of the road is prohibited. It does not mean all overtaking itself is prohibited.",
-    "correct_explanation_ne": "पहेंलो केन्द्र रेखाले दायाँ भागमा निस्केर ओभरटेक निषेध भएको जनाउँछ। सबै प्रकारको ओभरटेक नै निषेध भन्ने होइन।",
-    "correct_explanation_hi": "पीली केंद्र रेखा का मतलब सड़क के दाईं ओर निकलकर ओवरटेक करना निषेध है। इसका अर्थ यह नहीं कि हर प्रकार का ओवरटेक निषेध है।"
+    "correct_explanation_ina": "Garis tengah kuning berarti dilarang menyalip dengan keluar ke bagian kanan jalan. Ini tidak berarti semua jenis menyalip itu sendiri dilarang."
   },
   {
     "id": 32,
     "image": "assets/signs/nopict.png",
     "question_ja": "中央線は、必ず道路の中央にあるとは限らない。",
     "question_en": "The centerline is not always located in the center of the road.",
-    "question_ne": "केन्द्र रेखा सधैं सडकको ठीक बीचमा हुन्छ भन्ने छैन।",
-    "question_hi": "केंद्र रेखा हमेशा सड़क के ठीक बीच में हो ऐसा जरूरी नहीं है।",
+    "question_ina": "Garis tengah tidak selalu berada tepat di tengah jalan.",
     "answer": true,
     "correct_explanation_ja": "中央線は道路の中央にあるとは限らず、道路の状況により中央からずれている場合もある。",
     "correct_explanation_en": "The centerline is not always exactly in the center of the road; it may be offset depending on road conditions.",
-    "correct_explanation_ne": "केन्द्र रेखा सधैं सडकको ठीक बीचमा हुँदैन; सडक अवस्थाअनुसार सरेको हुन सक्छ।",
-    "correct_explanation_hi": "केंद्र रेखा हमेशा सड़क के ठीक बीच में नहीं होती; सड़क की स्थिति के अनुसार हटकर हो सकती है।"
+    "correct_explanation_ina": "Garis tengah tidak selalu berada tepat di tengah jalan; posisinya dapat bergeser dari tengah tergantung kondisi jalan."
   },
   {
     "id": 33,
     "image": "assets/signs/nopict.png",
     "question_ja": "エンジンオイルの量はオイルレベルゲージで点検し、Lより下は不足、Fより上は適量である。",
     "question_en": "The level of engine oil should be inspected by using the oil level gauge. Below L is not enough but above F is appropriate.",
-    "question_ne": "इन्जिन तेलको मात्रा oil level gauge बाट जाँच गर्नुपर्छ। L भन्दा तल कम हो तर F भन्दा माथि उपयुक्त हुन्छ।",
-    "question_hi": "इंजन ऑयल का स्तर oil level gauge से जांचना चाहिए। L से नीचे कम है लेकिन F से ऊपर उचित है।",
+    "question_ina": "Jumlah oli mesin diperiksa dengan pengukur level oli. Di bawah L berarti kurang, sedangkan di atas F berarti sesuai.",
     "answer": false,
     "correct_explanation_ja": "エンジンオイルはLとFの間にあるのが適量である。Lより下は不足、Fより上は入れすぎである。",
     "correct_explanation_en": "The proper engine oil level is between L and F. Below L is too low, and above F is too much.",
-    "correct_explanation_ne": "इन्जिन तेलको सही मात्रा L र F बीचमा हुन्छ। L भन्दा तल कम र F भन्दा माथि धेरै हुन्छ।",
-    "correct_explanation_hi": "इंजन ऑयल का सही स्तर L और F के बीच होता है। L से नीचे कम और F से ऊपर ज्यादा है।"
+    "correct_explanation_ina": "Jumlah oli mesin yang tepat berada di antara L dan F. Di bawah L berarti kurang, dan di atas F berarti terlalu banyak."
   },
   {
     "id": 34,
     "image": "assets/signs/nopict.png",
     "question_ja": "夜間に故障のため高速道路の路側帯で停止するときは、非常点滅表示灯をつけ、停止表示器材を車の後方に置かなければならない。",
     "question_en": "When stopping a vehicle on the side strip on expressway at night because of break down, you must turn on the hazard light and put emergency reflector behind the vehicle.",
-    "question_ne": "राति एक्सप्रेसवेमा बिग्रिएर路側帯मा रोक्दा, hazard light बालेर गाडीको पछाडि emergency reflector राख्नुपर्छ।",
-    "question_hi": "रात में expressway पर खराबी के कारण side strip में रुकते समय hazard light जलाकर वाहन के पीछे emergency reflector रखना चाहिए।",
+    "question_ina": "Saat berhenti di jalur tepi jalan tol pada malam hari karena kerusakan, Anda harus menyalakan lampu hazard dan meletakkan alat tanda berhenti darurat di belakang kendaraan.",
     "answer": true,
     "correct_explanation_ja": "高速道路で故障停止するときは、非常点滅表示灯をつけ、停止表示器材を後方に置いて後続車に知らせる。",
     "correct_explanation_en": "When stopped on an expressway due to a breakdown, turn on the hazard lights and place an emergency warning device behind the vehicle.",
-    "correct_explanation_ne": "एक्सप्रेसवेमा बिग्रिएर रोक्दा hazard light बालेर पछाडि emergency warning device राख्नुपर्छ।",
-    "correct_explanation_hi": "expressway पर खराबी से रुकने पर hazard lights जलाकर पीछे emergency warning device रखना चाहिए।"
+    "correct_explanation_ina": "Saat berhenti di jalan tol karena kerusakan, nyalakan lampu hazard dan letakkan alat peringatan darurat di belakang kendaraan untuk memberi tahu kendaraan di belakang."
   },
   {
     "id": 35,
     "image": "assets/signs/nopict.png",
     "question_ja": "原則として、車両は軌道敷内を通行してはならない。",
     "question_en": "In principle, vehicles must not drive on the streetcar tracks.",
-    "question_ne": "सिद्धान्ततः, सवारी साधनले ट्राम tracks मा चल्नु हुँदैन।",
-    "question_hi": "सिद्धांततः, वाहनों को streetcar tracks पर नहीं चलना चाहिए।",
+    "question_ina": "Pada prinsipnya, kendaraan tidak boleh berjalan di area rel trem.",
     "answer": true,
     "correct_explanation_ja": "車両は、右左折や危険防止などやむを得ない場合を除き、軌道敷内を通行してはならない。",
     "correct_explanation_en": "Vehicles must not drive on streetcar tracks except when unavoidable, such as for turning or avoiding danger.",
-    "correct_explanation_ne": "दायाँ/बायाँ मोड्ने वा खतरा避ける अपरिहार्य अवस्था बाहेक, सवारीले ट्राम tracks मा चल्नु हुँदैन।",
-    "correct_explanation_hi": "दाएँ/बाएँ मुड़ने या खतरे से बचने जैसी अपरिहार्य स्थिति को छोड़कर, वाहनों को streetcar tracks पर नहीं चलना चाहिए।"
+    "correct_explanation_ina": "Kendaraan tidak boleh berjalan di area rel trem kecuali dalam keadaan yang tidak dapat dihindari, seperti saat belok kanan/kiri atau mencegah bahaya."
   },
   {
     "id": 36,
     "image": "assets/signs/nopict.png",
     "question_ja": "少量の酒を飲んだが、酔っていなかったので注意して運転を続けた。",
     "question_en": "Though I had drunk a small amount of alcohol, I continued to drive carefully, because I was not intoxicated.",
-    "question_ne": "थोरै मदिरा पिएको भए पनि नशा नभएकाले सावधानीपूर्वक ड्राइभिङ जारी राखेँ।",
-    "question_hi": "थोड़ी शराब पी थी, लेकिन नशा नहीं था इसलिए सावधानी से ड्राइविंग जारी रखी।",
+    "question_ina": "Saya minum sedikit alkohol, tetapi karena tidak mabuk, saya tetap mengemudi dengan hati-hati.",
     "answer": false,
     "correct_explanation_ja": "少量でも酒を飲んだら運転してはならない。",
     "correct_explanation_en": "You must not drive after drinking alcohol, even a small amount.",
-    "correct_explanation_ne": "थोरै मात्रामा भए पनि मदिरा पिएपछि सवारी चलाउनु हुँदैन।",
-    "correct_explanation_hi": "थोड़ी मात्रा में भी शराब पीने के बाद वाहन नहीं चलाना चाहिए।"
+    "correct_explanation_ina": "Walaupun hanya sedikit, setelah minum alkohol tidak boleh mengemudi."
   },
   {
     "id": 37,
     "image": "assets/signs/nopict.png",
     "question_ja": "高速道路を走行するときは、スタンディングウェーブ現象を防ぐため、タイヤの空気圧をやや高めにする。",
     "question_en": "When driving on an expressway, air pressure of tires should be set slightly higher to prevent the standing wave phenomenon.",
-    "question_ne": "एक्सप्रेसवेमा चल्दा standing wave phenomenon रोक्न टायरको हावा दबाब अलि बढी राख्नुपर्छ।",
-    "question_hi": "expressway पर चलते समय standing wave phenomenon रोकने के लिए टायर का air pressure थोड़ा अधिक रखना चाहिए।",
+    "question_ina": "Saat berkendara di jalan tol, tekanan udara ban dibuat sedikit lebih tinggi untuk mencegah fenomena standing wave.",
     "answer": true,
     "correct_explanation_ja": "高速走行ではスタンディングウェーブ現象が起こりやすいため、タイヤの空気圧を規定よりやや高めにしておくとよい。",
     "correct_explanation_en": "At high speeds, standing wave phenomenon is more likely, so tire pressure should be set slightly higher than normal as appropriate.",
-    "correct_explanation_ne": "उच्च गतिमा standing wave phenomenon हुन सक्ने भएकाले टायरको हावा दबाब उपयुक्त रूपमा सामान्यभन्दा अलि बढी राख्नु राम्रो हुन्छ।",
-    "correct_explanation_hi": "उच्च गति पर standing wave phenomenon होने की संभावना होती है, इसलिए टायर का air pressure उचित रूप से सामान्य से थोड़ा अधिक रखना अच्छा है।"
+    "correct_explanation_ina": "Saat berkendara dengan kecepatan tinggi, fenomena standing wave lebih mudah terjadi, sehingga tekanan udara ban sebaiknya dibuat sedikit lebih tinggi dari standar secara tepat."
   },
   {
     "id": 38,
     "image": "assets/signs/nopict.png",
     "question_ja": "車両通行帯のある道路では、やむを得ない場合を除き、2つの車両通行帯にまたがって通行してはならない。",
     "question_en": "On a road with vehicle lanes, vehicles must not straddle two lanes except for unavoidable situations.",
-    "question_ne": "सवारी लेन भएको सडकमा अपरिहार्य अवस्था बाहेक दुई लेन ओगटेर चल्नु हुँदैन।",
-    "question_hi": "वाहन लेन वाली सड़क पर अपरिहार्य स्थिति को छोड़कर दो लेन पर फैलकर नहीं चलना चाहिए।",
+    "question_ina": "Di jalan yang memiliki lajur kendaraan, kecuali dalam keadaan yang tidak dapat dihindari, kendaraan tidak boleh berjalan dengan menempati dua lajur sekaligus.",
     "answer": true,
     "correct_explanation_ja": "車両通行帯のある道路では、原則として一つの車両通行帯を通行し、2つにまたがって通行してはならない。",
     "correct_explanation_en": "On a road with vehicle lanes, drivers should use one lane and must not straddle two lanes.",
-    "correct_explanation_ne": "लेन भएको सडकमा एउटा लेनमा चल्नुपर्छ र दुई लेन ओगटेर चल्नु हुँदैन।",
-    "correct_explanation_hi": "लेन वाली सड़क पर एक ही लेन में चलना चाहिए और दो लेन पर फैलकर नहीं चलना चाहिए।"
+    "correct_explanation_ina": "Di jalan yang memiliki lajur kendaraan, pada prinsipnya pengemudi harus menggunakan satu lajur dan tidak boleh berjalan dengan menempati dua lajur sekaligus."
   },
   {
     "id": 39,
     "image": "assets/signs/nopict.png",
     "question_ja": "故障車をロープでけん引するときは、0.3メートル四方以上の白い布をロープに付けなければならない。",
     "question_en": "When towing a broken down vehicle by rope, a red square cloth 0.3m×0.3m or larger must to be attached to the rope.",
-    "question_ne": "बिग्रिएको सवारीलाई डोरीले तान्दा, 0.3m×0.3m वा ठूलो रातो चौकोर कपडा डोरीमा लगाउनुपर्छ।",
-    "question_hi": "खराब वाहन को रस्सी से खींचते समय, 0.3m×0.3m या बड़ा लाल चौकोर कपड़ा रस्सी पर लगाना चाहिए।",
+    "question_ina": "Saat menarik kendaraan rusak dengan tali, kain putih berukuran 0,3 meter persegi atau lebih harus dipasang pada tali.",
     "answer": false,
     "correct_explanation_ja": "ロープでけん引するときは、0.3メートル四方以上の白い布をロープに付ける。赤い布ではない。",
     "correct_explanation_en": "When towing by rope, a white cloth at least 0.3 m square must be attached to the rope, not a red cloth.",
-    "correct_explanation_ne": "डोरीले तान्दा कम्तीमा 0.3m वर्गको सेतो कपडा डोरीमा लगाउनुपर्छ, रातो होइन।",
-    "correct_explanation_hi": "रस्सी से खींचते समय कम से कम 0.3m वर्ग का सफेद कपड़ा रस्सी पर लगाना चाहिए, लाल नहीं।"
+    "correct_explanation_ina": "Saat menarik dengan tali, kain putih berukuran setidaknya 0,3 meter persegi harus dipasang pada tali. Bukan kain merah."
   },
   {
     "id": 40,
     "image": "assets/signs/nopict.png",
     "question_ja": "トンネル内など昼間でも視界が50メートル以下の場所では、前照灯をつけなければならない。高速道路では200メートル以下の場合である。",
     "question_en": "When driving a vehicle and your visibility is less than 50m (200m on expressway), even during the daytime such as in tunnel, headlights must be turned on.",
-    "question_ne": "टनेल आदिमा दिउँसो पनि दृश्यता 50m भन्दा कम भएमा, र expressway मा 200m भन्दा कम भएमा, headlights बाल्नुपर्छ।",
-    "question_hi": "टनल आदि में दिन में भी दृश्यता 50m से कम हो, और expressway पर 200m से कम हो, तो headlights जलानी चाहिए।",
+    "question_ina": "Di tempat seperti terowongan pada siang hari pun, jika jarak pandang 50 meter atau kurang, lampu depan harus dinyalakan. Di jalan tol, jika jarak pandang 200 meter atau kurang.",
     "answer": true,
     "correct_explanation_ja": "昼間でもトンネル内や霧などで50メートル先が見えない場合、高速道路では200メートル先が見えない場合は、前照灯をつける。",
     "correct_explanation_en": "Even in daytime, headlights must be turned on when visibility is less than 50 m, or less than 200 m on expressways.",
-    "correct_explanation_ne": "दिउँसो पनि दृश्यता 50m भन्दा कम, वा expressway मा 200m भन्दा कम भएमा headlights बाल्नुपर्छ।",
-    "correct_explanation_hi": "दिन में भी दृश्यता 50m से कम, या expressway पर 200m से कम हो तो headlights जलानी चाहिए।"
+    "correct_explanation_ina": "Walaupun siang hari, jika tidak dapat melihat 50 meter ke depan karena terowongan, kabut, dan sebagainya, atau 200 meter ke depan di jalan tol, lampu depan harus dinyalakan."
   },
   {
     "id": 41,
     "image": "assets/signs/nopict.png",
     "question_ja": "夜間は交通量が少ないので、普段より速く走行したほうがよい。",
     "question_en": "As the number of traffics (vehicles) is less at night, you should drive faster than usual.",
-    "question_ne": "राति सवारी कम हुने भएकाले सामान्यभन्दा छिटो चलाउनु राम्रो हुन्छ।",
-    "question_hi": "रात में वाहन कम होते हैं, इसलिए सामान्य से तेज चलाना चाहिए।",
+    "question_ina": "Pada malam hari lalu lintas lebih sedikit, jadi sebaiknya berkendara lebih cepat dari biasanya.",
     "answer": false,
     "correct_explanation_ja": "夜間は視界が悪く危険の発見が遅れやすいため、速度を控えめにして安全に運転する。",
     "correct_explanation_en": "At night, visibility is poor and hazards are harder to notice, so drivers should drive at a safe, moderate speed.",
-    "correct_explanation_ne": "राति दृश्यता कमजोर हुने र खतरा देख्न ढिलो हुने भएकाले सुरक्षित मध्यम गतिमा चल्नुपर्छ।",
-    "correct_explanation_hi": "रात में दृश्यता कम होती है और खतरे देर से दिखते हैं, इसलिए सुरक्षित मध्यम गति से चलना चाहिए।"
+    "correct_explanation_ina": "Pada malam hari, jarak pandang buruk dan bahaya lebih sulit terlihat, sehingga pengemudi harus berkendara dengan kecepatan aman dan tidak terlalu cepat."
   },
   {
     "id": 42,
     "image": "assets/signs/nopict.png",
     "question_ja": "一方通行の道路で緊急自動車が近づいてきたとき、左に寄るとかえって妨げになるおそれがあったので、右に寄って進路を譲った。",
     "question_en": "When driving on one-way road and an emergency vehicle approached, I pulled over to the right to give way to it because there was a possibility that I obstruct it if I pull over to the left.",
-    "question_ne": "एकतर्फी सडकमा आपतकालीन सवारी आउँदा, बायाँतर्फ सर्दा बाधा हुन सक्ने भएकाले दायाँतर्फ सरेर बाटो दिएँ।",
-    "question_hi": "वन-वे सड़क पर आपातकालीन वाहन आने पर, बाईं ओर जाने से बाधा हो सकती थी इसलिए दाईं ओर जाकर रास्ता दिया।",
+    "question_ina": "Di jalan satu arah, ketika kendaraan darurat mendekat, saya menepi ke kanan untuk memberi jalan karena jika menepi ke kiri kemungkinan justru menghalangi.",
     "answer": true,
     "correct_explanation_ja": "一方通行の道路では、左に寄るとかえって緊急自動車の妨げになる場合、右側に寄って進路を譲ることができる。",
     "correct_explanation_en": "On a one-way road, if moving left would obstruct the emergency vehicle, the driver may move to the right and yield.",
-    "correct_explanation_ne": "एकतर्फी सडकमा बायाँ सर्दा आपतकालीन सवारीलाई बाधा हुने भए दायाँ सरेर बाटो दिन सकिन्छ।",
-    "correct_explanation_hi": "वन-वे सड़क पर यदि बाईं ओर जाना आपातकालीन वाहन को बाधा देता है, तो दाईं ओर जाकर रास्ता दिया जा सकता है।"
+    "correct_explanation_ina": "Di jalan satu arah, jika menepi ke kiri justru menghalangi kendaraan darurat, pengemudi boleh menepi ke kanan dan memberi jalan."
   },
   {
     "id": 43,
     "image": "assets/signs/nopict.png",
     "question_ja": "前方の信号が青でも、交通渋滞のため交差点内で立ち往生するおそれがあるときは、交差点に入ってはならない。",
     "question_en": "Even if the traffic light ahead is green, you must not enter the intersection if there is a possibility that you may be stuck at intersection because of the traffic jam.",
-    "question_ne": "अगाडिको बत्ती हरियो भए पनि, जामका कारण चोकमा अड्किने सम्भावना भए चोकमा प्रवेश गर्नु हुँदैन।",
-    "question_hi": "आगे की बत्ती हरी हो फिर भी, जाम के कारण चौराहे में फँसने की संभावना हो तो प्रवेश नहीं करना चाहिए।",
+    "question_ina": "Meskipun lampu di depan hijau, jika ada kemungkinan terjebak di dalam persimpangan karena kemacetan, Anda tidak boleh masuk ke persimpangan.",
     "answer": true,
     "correct_explanation_ja": "前方が混雑して交差点内で停止するおそれがあるときは、青信号でも交差点に入ってはならない。",
     "correct_explanation_en": "If congestion ahead may cause you to stop inside the intersection, you must not enter even when the light is green.",
-    "correct_explanation_ne": "अगाडिको जामले चोकभित्र रोकिने सम्भावना भए हरियो बत्ती भए पनि प्रवेश गर्नु हुँदैन।",
-    "correct_explanation_hi": "आगे जाम के कारण चौराहे में रुकने की संभावना हो तो हरी बत्ती पर भी प्रवेश नहीं करना चाहिए।"
+    "correct_explanation_ina": "Jika kemacetan di depan dapat menyebabkan Anda berhenti di dalam persimpangan, Anda tidak boleh masuk ke persimpangan meskipun lampunya hijau."
   },
   {
     "id": 44,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点で左折するときは、左に寄り、左後方の死角を直接目で見て自転車や一般原動機付自転車を確認しなければならない。",
     "question_en": "When making a left turn at intersection, you have to move over to the left and check for bicycles or general motorized bicycles by looking directly at the blind spot behind on your left.",
-    "question_ne": "चोकमा बायाँ मोड्दा, बायाँतर्फ सरी, बायाँ पछाडिको blind spot प्रत्यक्ष हेरेर साइकल वा सामान्य मोपेड確認 गर्नुपर्छ।",
-    "question_hi": "चौराहे पर बाएँ मुड़ते समय, बाईं ओर जाकर, बाएँ पीछे के blind spot को सीधे देखकर साइकिल या सामान्य मोपेड確認 करना चाहिए।",
+    "question_ina": "Saat belok kiri di persimpangan, Anda harus menepi ke kiri dan memastikan sepeda atau sepeda motor berpenggerak mesin umum dengan melihat langsung blind spot kiri belakang.",
     "answer": true,
     "correct_explanation_ja": "左折時は、あらかじめ左端に寄り、ミラーだけでなく直接目視して左後方の安全を確認する。",
     "correct_explanation_en": "When turning left, move close to the left edge in advance and check the left rear blind spot directly, not only with mirrors.",
-    "correct_explanation_ne": "बायाँ मोड्दा पहिले बायाँ किनारातर्फ सरी, मिरर मात्र नभई प्रत्यक्ष हेरेर बायाँ पछाडिको सुरक्षा確認 गर्नुपर्छ।",
-    "correct_explanation_hi": "बाएँ मुड़ते समय पहले बाएँ किनारे की ओर जाएँ और केवल mirror से नहीं, सीधे देखकर बाएँ पीछे की सुरक्षा確認 करें।"
+    "correct_explanation_ina": "Saat belok kiri, mendekatlah terlebih dahulu ke tepi kiri dan pastikan keselamatan kiri belakang dengan melihat langsung, bukan hanya menggunakan kaca spion."
   },
   {
     "id": 45,
     "image": "assets/signs/nopict.png",
     "question_ja": "高速道路では、故障車をロープやクレーンでけん引してはならない。",
     "question_en": "On national expressways, you must not tow a broken down vehicle by rope or crane.",
-    "question_ne": "राष्ट्रिय expressway मा बिग्रिएको सवारीलाई डोरी वा क्रेनले तान्नु हुँदैन।",
-    "question_hi": "राष्ट्रीय expressway पर खराब वाहन को रस्सी या क्रेन से नहीं खींचना चाहिए।",
+    "question_ina": "Di jalan tol, kendaraan rusak tidak boleh ditarik dengan tali atau derek.",
     "answer": true,
     "correct_explanation_ja": "高速道路では、ロープやクレーンで故障車をけん引して通行してはならない。",
     "correct_explanation_en": "On expressways, broken-down vehicles must not be towed by rope or crane.",
-    "correct_explanation_ne": "expressway मा बिग्रिएको सवारीलाई डोरी वा क्रेनले तानेर चलाउनु हुँदैन।",
-    "correct_explanation_hi": "expressway पर खराब वाहन को रस्सी या क्रेन से खींचकर नहीं चलना चाहिए।"
+    "correct_explanation_ina": "Di jalan tol, kendaraan rusak tidak boleh ditarik dan dijalankan dengan tali atau derek."
   },
   {
     "id": 46,
     "image": "assets/signs/nopict.png",
     "question_ja": "踏切内で車が動かなくなったときは、ギアをローに入れ、セルモーターを使って非常手段として車を移動させる。",
     "question_en": "When your vehicle has stalled on a railway crossing, shift the gear into low and move it using the cell motor as the emergency means.",
-    "question_ne": "रेलवे crossing मा गाडी बन्द भएमा, gear low मा राखेर starter motor प्रयोग गरी आपतकालीन उपायको रूपमा गाडी सार्नुपर्छ।",
-    "question_hi": "रेलवे crossing पर वाहन बंद हो जाए तो gear low में डालकर starter motor से emergency उपाय के रूप में वाहन हटाना चाहिए।",
+    "question_ina": "Ketika kendaraan tidak dapat bergerak di dalam perlintasan kereta, masukkan gigi rendah dan gunakan motor starter sebagai cara darurat untuk memindahkan kendaraan.",
     "answer": true,
     "correct_explanation_ja": "踏切内でエンストした場合は、ギアをローまたはセカンドに入れ、セルモーターで車を動かす方法もある。",
     "correct_explanation_en": "If a vehicle stalls on a railway crossing, one emergency method is to shift into low or second gear and move it using the starter motor.",
-    "correct_explanation_ne": "रेलवे crossing मा engine stall भएमा, low वा second gear मा राखेर starter motor प्रयोग गरी गाडी सार्ने उपाय पनि हुन्छ।",
-    "correct_explanation_hi": "रेलवे crossing पर engine stall हो जाए तो low या second gear में डालकर starter motor से वाहन हटाने का उपाय भी होता है।"
+    "correct_explanation_ina": "Jika mesin mati di dalam perlintasan kereta, salah satu cara darurat adalah memasukkan gigi rendah atau gigi dua, lalu menggerakkan kendaraan dengan motor starter."
   },
   {
     "id": 47,
     "image": "assets/signs/nopict.png",
     "question_ja": "オートマチック車でチェンジレバーをDからR、またはRからDに入れるときは、車を完全に停止させ、ブレーキをしっかり踏まなければならない。",
     "question_en": "When you change the gearshift from D to R or from R to D in Automatic car, the vehicle must be stopped completely and the brake must be pressed securely.",
-    "question_ne": "अटोमेटिक कारमा gearshift D बाट R वा R बाट D मा बदल्दा, गाडी पूर्ण रूपमा रोकिएको हुनुपर्छ र ब्रेक मजबुत रूपमा थिच्नुपर्छ।",
-    "question_hi": "ऑटोमैटिक कार में gearshift D से R या R से D करते समय वाहन पूरी तरह रुका होना चाहिए और ब्रेक मजबूती से दबाना चाहिए।",
+    "question_ina": "Pada mobil otomatis, saat memindahkan tuas transmisi dari D ke R atau dari R ke D, kendaraan harus berhenti sepenuhnya dan rem harus diinjak dengan kuat.",
     "answer": true,
     "correct_explanation_ja": "オートマチック車で前進と後退を切り替えるときは、完全に停止し、ブレーキを踏んでから操作する。",
     "correct_explanation_en": "When switching between forward and reverse in an automatic car, stop completely and press the brake before shifting.",
-    "correct_explanation_ne": "अटोमेटिक कारमा अगाडि र पछाडि gear बदल्दा पूर्ण रोकिएर ब्रेक थिचेपछि मात्र操作 गर्नुपर्छ।",
-    "correct_explanation_hi": "ऑटोमैटिक कार में forward और reverse बदलते समय पूरी तरह रुककर ब्रेक दबाने के बाद操作 करना चाहिए।"
+    "correct_explanation_ina": "Pada mobil otomatis, saat mengganti antara maju dan mundur, hentikan kendaraan sepenuhnya lalu operasikan tuas setelah menginjak rem."
   },
   {
     "id": 48,
     "image": "assets/signs/nopict.png",
     "question_ja": "乗車定員5人の普通自動車には、12歳未満の子どもを6人まで乗せることができる。",
     "question_en": "The regular vehicle with a seating capacity of 5 can accommodate up to 6 children below 12 years old.",
-    "question_ne": "५ जनाको सिट क्षमता भएको साधारण कारमा १२ वर्षभन्दा कमका ६ जना बच्चासम्म बस्न सक्छन्।",
-    "question_hi": "5 लोगों की सीट क्षमता वाली सामान्य कार में 12 वर्ष से कम उम्र के 6 बच्चे तक बैठ सकते हैं।",
+    "question_ina": "Mobil biasa dengan kapasitas 5 orang dapat membawa hingga 6 anak berusia di bawah 12 tahun.",
     "answer": true,
     "correct_explanation_ja": "12歳未満の子ども3人は大人2人として計算するため、子ども6人は大人4人分となり、乗車定員5人の車に乗せることができる。",
     "correct_explanation_en": "Three children under 12 are counted as two adults. Therefore, six children count as four adults and may fit within a seating capacity of five.",
-    "correct_explanation_ne": "१२ वर्षमुनिका ३ बच्चा = २ वयस्कको रूपमा गणना गरिन्छ। त्यसैले ६ बच्चा = ४ वयस्क बराबर हुन्छ र ५ जनाको क्षमताभित्र पर्छ।",
-    "correct_explanation_hi": "12 वर्ष से कम उम्र के 3 बच्चे = 2 वयस्क माने जाते हैं। इसलिए 6 बच्चे = 4 वयस्क के बराबर हैं और 5 लोगों की क्षमता में आ सकते हैं।"
+    "correct_explanation_ina": "Tiga anak di bawah usia 12 tahun dihitung sebagai dua orang dewasa, sehingga 6 anak dihitung sebagai 4 orang dewasa dan dapat dinaikkan ke mobil berkapasitas 5 orang."
   },
   {
     "id": 49,
     "image": "assets/signs/nopict.png",
     "question_ja": "坂の頂上付近では、「徐行」の標識がなければ徐行しなくてもよい。",
     "question_en": "Drivers don't need to slow down if there is no sign \"Slow down\" near the top of hill.",
-    "question_ne": "डाँडाको टुप्पो नजिक “Slow down” संकेत नभएमा बिस्तारै चल्नु आवश्यक छैन।",
-    "question_hi": "पहाड़ी की चोटी के पास “Slow down” संकेत न हो तो धीमा चलने की जरूरत नहीं है।",
+    "question_ina": "Di dekat puncak tanjakan, jika tidak ada rambu 'pelan-pelan', tidak perlu melambat.",
     "answer": false,
     "correct_explanation_ja": "坂の頂上付近では、徐行の標識がなくても徐行しなければならない。",
     "correct_explanation_en": "Near the top of a hill, drivers must slow down even if there is no Slow Down sign.",
-    "correct_explanation_ne": "डाँडाको टुप्पो नजिक Slow Down संकेत नभए पनि बिस्तारै चल्नुपर्छ।",
-    "correct_explanation_hi": "पहाड़ी की चोटी के पास Slow Down संकेत न होने पर भी धीमा चलना चाहिए।"
+    "correct_explanation_ina": "Di dekat puncak tanjakan, pengemudi harus melambat meskipun tidak ada rambu 'pelan-pelan'."
   },
   {
     "id": 50,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点の中では転回が禁止されている。",
     "question_en": "U-turn is prohibited inside an intersection.",
-    "question_ne": "चोकभित्र U-turn गर्न निषेध छ।",
-    "question_hi": "चौराहे के अंदर U-turn निषेध है।",
+    "question_ina": "U-turn dilarang di dalam persimpangan.",
     "answer": false,
     "correct_explanation_ja": "交差点内であっても、標識や標示で転回が禁止されておらず、他の交通を妨げるおそれがなければ転回できる場合がある。",
     "correct_explanation_en": "A U-turn inside an intersection is not always prohibited. It may be allowed if there is no sign or marking prohibiting it and it does not obstruct other traffic.",
-    "correct_explanation_ne": "चोकभित्र U-turn सधैं निषेध हुँदैन। निषेध संकेत/मार्किङ नभएको र अरू ट्राफिकलाई बाधा नपुग्ने अवस्थामा गर्न सकिन्छ।",
-    "correct_explanation_hi": "चौराहे के अंदर U-turn हमेशा निषेध नहीं है। यदि निषेध संकेत/marking न हो और अन्य यातायात को बाधा न हो तो किया जा सकता है।"
+    "correct_explanation_ina": "Bahkan di dalam persimpangan, U-turn dapat dilakukan jika tidak dilarang oleh rambu atau marka dan tidak berpotensi menghalangi lalu lintas lain."
   }
-]
+] 

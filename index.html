@@ -6,13 +6,8 @@
   <title>Japanese Traffic Test</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    .devanagari-font {
-      font-family: "Noto Sans Devanagari", sans-serif;
-    }
-
     .test-mode-btn {
       transition: all 0.2s ease;
     }
@@ -37,15 +32,18 @@
       <h1 class="text-2xl md:text-3xl font-bold text-center text-slate-800 mb-6">
         Japanese Traffic Test
       </h1>
+      <h1 class="text-2xl md:text-3xl font-bold text-center text-slate-800 mb-6">
+         (Indonesian Language Version)
+      </h1>
       
 
       <!-- Start Screen -->
       <section id="startScreen">
       <p class="text-center text-sm text-slate-500 mb-6">
-        Version 1.1.2
+        Version 1.0.0
       </p>
       <label class="block text-sm font-semibold text-slate-700 mb-2">
-        Enter your name
+        Masukkan Nama
       </label>
       <input
         id="userName"
@@ -56,7 +54,7 @@
 
       <div class="mb-4">
         <p class="block text-sm font-semibold text-slate-700 mb-2">
-          Choose test mode
+          Pilih Mode Pertanyaan
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -65,7 +63,7 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="random10"
           >
-            Random 10 Questions
+            10 Pertanyaan Acak
           </button>
 
           <button
@@ -73,7 +71,7 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="test1"
           >
-            50 Questions Test 1
+            Tes 1. 50 Pertanyaan.
           </button>
 
           <button
@@ -81,7 +79,7 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="test2"
           >
-            50 Questions Test 2
+            Tes 2. 50 Pertanyaan.
           </button>
 
           <button
@@ -89,7 +87,7 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="test3"
           >
-            50 Questions Test 3
+            Tes 3. 50 Pertanyaan.
           </button>
 
           <button
@@ -97,7 +95,7 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="test4"
           >
-            50 Questions Test 4
+            Tes 4. 50 Pertanyaan.
           </button>
 
           <button
@@ -105,7 +103,7 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="test5"
           >
-            50 Questions Test 5
+            Tes 5. 50 Pertanyaan.
           </button>
 
           <button
@@ -113,12 +111,12 @@
             class="test-mode-btn border border-slate-300 rounded-xl py-3 px-4 font-semibold bg-white hover:bg-slate-50 transition"
             data-mode="random50"
           >
-            Random 50 Questions
+            50 Pertanyaan Acak.
           </button>
         </div>
 
         <p id="testModeError" class="text-sm text-red-600 mt-2 hidden">
-          Please choose a test mode.
+          Pilih dulu mode tes nya.
         </p>
       </div>
 
@@ -126,7 +124,7 @@
         id="startBtn"
         class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
       >
-        Start Test
+        Mulai Tes
       </button>
 
     </section>
@@ -134,7 +132,7 @@
       <!-- Quiz Screen -->
       <section id="quizScreen" class="hidden">
         <div class="flex justify-between items-center mb-4">
-          <p id="progressText" class="text-sm font-medium text-slate-600">Question 1 / 30</p>
+          <p id="progressText" class="text-sm font-medium text-slate-600">Pertanyaan 1 / 30</p>
           <p id="userLabel" class="text-sm text-slate-500"></p>
         </div>
 
@@ -149,8 +147,7 @@
             <div class="mb-6 space-y-2">
               <p id="questionTextJa" class="text-xl font-bold text-slate-800 leading-relaxed"></p>
               <p id="questionTextEn" class="text-base text-slate-600 leading-relaxed"></p>
-              <p id="questionTextNe" class="text-base text-slate-700 leading-relaxed devanagari-font"></p>
-              <p id="questionTextHi" class="text-base text-slate-700 leading-relaxed devanagari-font"></p>
+              <p id="questionTextIna" class="text-base text-slate-700 leading-relaxed"></p>
             </div>
 
           <div class="grid grid-cols-2 gap-3">
@@ -172,7 +169,7 @@
 
       <!-- Result Screen -->
       <section id="resultScreen" class="hidden">
-        <h2 class="text-2xl font-bold text-center text-slate-800 mb-4">Test Result</h2>
+        <h2 class="text-2xl font-bold text-center text-slate-800 mb-4">Hasil Tes</h2>
         <p id="resultName" class="text-center text-slate-600 mb-2"></p>
         <p id="scoreText" class="text-center text-3xl font-bold text-blue-700 mb-6"></p>
         <p id="passStatus" class="text-center text-2xl font-bold mb-6"></p>
@@ -184,7 +181,7 @@
           id="restartBtn"
           class="w-full bg-slate-800 hover:bg-slate-900 text-white font-semibold py-3 rounded-xl"
         >
-          Restart Test
+          Ulangi Tes
         </button>
       </section>
 
