@@ -235,11 +235,11 @@
   "image": "assets/signs/nopict.png",
   "question_ja": "安全地帯のそばを通るときは、歩行者がいない場合でも徐行しなければならない。",
   "question_en": "When passing near a safety zone, vehicles must slow down even if there is no pedestrian.",
-  "question_ina": "Saat melewati dekat zona keselamatan, kendaraan harus berjalan pelan meskipun tidak ada pejalan kaki.",
+  "question_ina": "Saat melewati dekat zona aman, kendaraan harus berjalan pelan meskipun tidak ada pejalan kaki.",
   "answer": false,
   "correct_explanation_ja": "安全地帯のそばに歩行者がいるときは徐行しなければならない。しかし、歩行者がいない場合まで必ず徐行しなければならないわけではない。",
   "correct_explanation_en": "When there are pedestrians near a safety zone, vehicles must slow down. However, if there are no pedestrians, slowing down is not always mandatory.",
-  "correct_explanation_ina": "Jika ada pejalan kaki di dekat zona keselamatan, kendaraan harus berjalan pelan. Namun, jika tidak ada pejalan kaki, berjalan pelan tidak selalu wajib."
+  "correct_explanation_ina": "Jika ada pejalan kaki di dekat zona aman, kendaraan harus berjalan pelan. Namun, jika tidak ada pejalan kaki, berjalan pelan tidak selalu wajib."
 },
 {
   "id": 23,
@@ -422,11 +422,11 @@
   "image": "assets/signs/nopict.png",
   "question_ja": "安全地帯がある場所で、乗客の乗り降りのために停止している路面電車のそばを通るときは徐行する。",
   "question_en": "Slow down near streetcars stopped to pick up/drop off passengers when there is a safety zone.",
-  "question_ina": "Berjalan pelan saat melewati trem yang berhenti untuk menaikkan atau menurunkan penumpang jika ada zona keselamatan.",
+  "question_ina": "Berjalan pelan saat melewati trem yang berhenti untuk menaikkan atau menurunkan penumpang jika ada zona aman.",
   "answer": true,
   "correct_explanation_ja": "安全地帯がある場合、停止している路面電車のそばを通るときは徐行して通行する。",
   "correct_explanation_en": "When there is a safety zone, vehicles should slow down when passing a stopped streetcar.",
-  "correct_explanation_ina": "Jika ada zona keselamatan, kendaraan harus berjalan pelan saat melewati trem yang sedang berhenti."
+  "correct_explanation_ina": "Jika ada zona aman, kendaraan harus berjalan pelan saat melewati trem yang sedang berhenti."
 },
 {
   "id": 40,

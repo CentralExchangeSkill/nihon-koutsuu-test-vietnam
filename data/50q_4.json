@@ -422,11 +422,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "危険を避けるためやむを得ない場合を除き、車両は安全地帯に入ってはならない。",
     "question_en": "Vehicles cannot enter a safety zone except in unavoidable situations to avoid danger.",
-    "question_ina": "Kendaraan tidak dapat masuk ke area aman kecuali dalam keadaan tidak terhindarkan untuk menghindari bahaya.",
+    "question_ina": "Kendaraan tidak dapat masuk ke zona aman kecuali dalam keadaan tidak terhindarkan untuk menghindari bahaya.",
     "answer": false,
     "correct_explanation_ja": "安全地帯は、車両が通行してはならない場所である。ただし、危険を避けるためやむを得ない場合などは、一時的に入ることが認められることがある。そのため、「入ることができない」という表現は正しくない。",
     "correct_explanation_en": "A safety zone is an area where vehicles must not drive through. However, in unavoidable situations such as avoiding danger, a vehicle may temporarily enter it. Therefore, saying that vehicles cannot enter it is not correct.",
-    "correct_explanation_ina": "Area aman adalah tempat yang tidak boleh dilalui kendaraan. Namun, dalam keadaan tidak terhindarkan seperti untuk menghindari bahaya, kendaraan mungkin boleh masuk sementara. Karena itu, pernyataan bahwa kendaraan tidak dapat masuk sama sekali tidak tepat."
+    "correct_explanation_ina": "kendaraan tidak boleh masuk ke zona aman, bahkan alasan “untuk menghindari bahaya” tidak dianggap sebagai pengecualian."
   },
   {
     "id": 40,
