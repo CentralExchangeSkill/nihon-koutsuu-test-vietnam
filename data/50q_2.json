@@ -15,11 +15,11 @@
   "image": "assets/signs/50q_2/figure1.png",
   "question_ja": "図1の標識は、自動車、二輪車、一般原動機付自転車を含む車両の通行止めを示している。",
   "question_en": "The road sign shown in Figure No.1 refers that the road is closed to motor vehicles including motorcycles and general motorized bicycles.",
-  "question_ina": "Rambu pada Gambar No.1 menunjukkan bahwa jalan ditutup untuk kendaraan bermotor, termasuk sepeda motor dan sepeda motor berpenggerak umum.",
+  "question_ina": "Rambu pada Gambar No.1 menunjukkan bahwa jalan ditutup untuk kendaraan bermotor, termasuk sepeda motor dan sepeda motor kecil bermesin (moped).",
   "answer": true,
   "correct_explanation_ja": "この標識は、車両の通行が禁止されていることを示す。自動車、二輪車、一般原動機付自転車も通行できない。",
   "correct_explanation_en": "This sign means that vehicles are prohibited from passing. Motor vehicles, motorcycles, and general motorized bicycles may not enter.",
-  "correct_explanation_ina": "Rambu ini berarti kendaraan dilarang melintas. Kendaraan bermotor, sepeda motor, dan sepeda motor berpenggerak umum tidak boleh masuk."
+  "correct_explanation_ina": "Rambu ini berarti kendaraan dilarang melintas. Kendaraan bermotor, sepeda motor, dan sepeda motor kecil bermesin  tidak boleh masuk."
 },
 {
   "id": 3,
@@ -202,11 +202,11 @@
   "image": "assets/signs/nopict.png",
   "question_ja": "普通免許では、普通自動車のほか、小型特殊自動車と一般原動機付自転車を運転することができる。",
   "question_en": "The special light equipment and general motorized bicycle as well as regular motor vehicle can be driven with regular motor vehicle license.",
-  "question_ina": "Dengan SIM kendaraan biasa, selain kendaraan biasa, kendaraan khusus kecil dan sepeda motor berpenggerak umum juga dapat dikemudikan.",
+  "question_ina": "Dengan SIM kendaraan biasa, selain kendaraan biasa, kendaraan khusus kecil dan sepeda motor kecil bermesin (moped) juga dapat dikemudikan.",
   "answer": true,
   "correct_explanation_ja": "普通免許で運転できるのは、普通自動車、小型特殊自動車、一般原動機付自転車である。",
   "correct_explanation_en": "With an ordinary motor vehicle license, you may drive ordinary motor vehicles, small special vehicles, and general motorized bicycles.",
-  "correct_explanation_ina": "Dengan SIM kendaraan biasa, Anda boleh mengemudikan kendaraan biasa, kendaraan khusus kecil, dan sepeda motor berpenggerak umum."
+  "correct_explanation_ina": "Dengan SIM kendaraan biasa, Anda boleh mengemudikan kendaraan biasa, kendaraan khusus kecil, dan sepeda motor kecil bermesin (moped)."
 },
 {
   "id": 20,
@@ -455,11 +455,11 @@
   "image": "assets/signs/nopict.png",
   "question_ja": "前の車が一般原動機付自転車を追い越そうとしているとき、その車を追い越してもよい。",
   "question_en": "You may overtake a vehicle in front which is trying to overtake a general motorized bicycle.",
-  "question_ina": "Anda boleh mendahului kendaraan di depan yang sedang mencoba mendahului sepeda motor berpenggerak umum.",
+  "question_ina": "Anda boleh mendahului kendaraan di depan yang sedang mencoba mendahului sepeda motor kecil bermesin (moped).",
   "answer": true,
   "correct_explanation_ja": "二重追越しとして禁止されるのは、前の車が他の自動車またはトロリーバスを追い越そうとしている場合である。前の車が一般原動機付自転車を追い越そうとしている場合は、これに当たらない。ただし、安全確認は十分に行わなければならない。",
   "correct_explanation_en": "Double overtaking is prohibited when the vehicle in front is trying to overtake another motor vehicle or trolley bus. If the vehicle in front is trying to overtake a general motorized bicycle, this does not fall under that prohibited case. However, the driver must still check safety carefully.",
-  "correct_explanation_ina": "Mendahului ganda dilarang ketika kendaraan di depan sedang mencoba mendahului kendaraan bermotor lain atau bus troli. Jika kendaraan di depan sedang mencoba mendahului sepeda motor berpenggerak umum, itu tidak termasuk kasus yang dilarang. Namun, pengemudi tetap harus memastikan keselamatan dengan cermat."
+  "correct_explanation_ina": "Mendahului ganda dilarang ketika kendaraan di depan sedang mencoba mendahului kendaraan bermotor lain atau bus troli. Jika kendaraan di depan sedang mencoba mendahului sepeda motor kecil bermesin (moped), itu tidak termasuk kasus yang dilarang. Namun, pengemudi tetap harus memastikan keselamatan dengan cermat."
 },
 {
   "id": 43,

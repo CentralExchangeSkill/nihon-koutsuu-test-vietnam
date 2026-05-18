@@ -235,22 +235,22 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "普通自動二輪免許で、小型特殊自動車と一般原動機付自転車を運転できる。",
     "question_en": "Special light equipment and general motorized bicycle can be driven with a regular motorcycle license.",
-    "question_ina": "Dengan SIM sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor berpenggerak mesin umum.",
+    "question_ina": "Dengan SIM sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "普通自動二輪免許では、普通自動二輪車のほか、小型特殊自動車と一般原動機付自転車を運転できる。",
     "correct_explanation_en": "With a regular motorcycle license, you may drive regular motorcycles, small special vehicles, and general motorized bicycles.",
-    "correct_explanation_ina": "Dengan SIM sepeda motor biasa, selain sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor berpenggerak mesin umum."
+    "correct_explanation_ina": "Dengan SIM sepeda motor biasa, selain sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor kecil bermesin (moped)."
   },
   {
     "id": 23,
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の積載重量制限は30kg以下で、大型自動二輪車と普通自動二輪車は60kg以下である。",
     "question_en": "The load weight restriction of a moped is 30kg or less, and 60kg or less for a large and regular motorcycle.",
-    "question_ina": "Batas berat muatan untuk sepeda motor berpenggerak mesin umum adalah 30 kg atau kurang, sedangkan untuk sepeda motor besar dan biasa adalah 60 kg atau kurang.",
+    "question_ina": "Batas berat muatan untuk sepeda motor kecil bermesin (moped) adalah 30 kg atau kurang, sedangkan untuk sepeda motor besar dan biasa adalah 60 kg atau kurang.",
     "answer": true,
     "correct_explanation_ja": "一般原動機付自転車の積載制限は30kg以下、大型・普通自動二輪車は60kg以下である。",
     "correct_explanation_en": "The load limit is 30 kg or less for a general motorized bicycle and 60 kg or less for large and regular motorcycles.",
-    "correct_explanation_ina": "Batas muatan adalah 30 kg atau kurang untuk sepeda motor berpenggerak mesin umum, dan 60 kg atau kurang untuk sepeda motor besar serta sepeda motor biasa."
+    "correct_explanation_ina": "Batas muatan adalah 30 kg atau kurang untuk sepeda motor kecil bermesin (moped), dan 60 kg atau kurang untuk sepeda motor besar serta sepeda motor biasa."
   },
   {
     "id": 24,
@@ -477,7 +477,7 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点で左折するときは、左に寄り、左後方の死角を直接目で見て自転車や一般原動機付自転車を確認しなければならない。",
     "question_en": "When making a left turn at intersection, you have to move over to the left and check for bicycles or general motorized bicycles by looking directly at the blind spot behind on your left.",
-    "question_ina": "Saat belok kiri di persimpangan, Anda harus menepi ke kiri dan memastikan sepeda atau sepeda motor berpenggerak mesin umum dengan melihat langsung blind spot kiri belakang.",
+    "question_ina": "Saat belok kiri di persimpangan, Anda harus menepi ke kiri dan memastikan sepeda atau sepeda motor kecil bermesin (moped) dengan melihat langsung blind spot kiri belakang.",
     "answer": true,
     "correct_explanation_ja": "左折時は、あらかじめ左端に寄り、ミラーだけでなく直接目視して左後方の安全を確認する。",
     "correct_explanation_en": "When turning left, move close to the left edge in advance and check the left rear blind spot directly, not only with mirrors.",

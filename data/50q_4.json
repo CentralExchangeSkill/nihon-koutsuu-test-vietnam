@@ -180,11 +180,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の法定最高速度は30km/hである。",
     "question_en": "The legal maximum speed for general motorized bicycles is 30km/h.",
-    "question_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil umum adalah 30 km/jam.",
+    "question_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil bermesin (moped) adalah 30 km/jam.",
     "answer": true,
     "correct_explanation_ja": "一般原動機付自転車の法定最高速度は30km/hである。",
     "correct_explanation_en": "The legal maximum speed for a general motorized bicycle is 30 km/h.",
-    "correct_explanation_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil umum adalah 30 km/jam."
+    "correct_explanation_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil bermesin (moped) adalah 30 km/jam."
   },
   {
     "id": 18,
@@ -246,11 +246,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の運転者は、自動車損害賠償責任保険に加入する必要はない。",
     "question_en": "A general motorized bicycle driver is not required to purchase third party liability automobile insurance.",
-    "question_ina": "Pengendara sepeda motor kecil umum tidak perlu mengikuti asuransi tanggung jawab kerugian kendaraan bermotor.",
+    "question_ina": "Pengendara sepeda motor kecil bermesin (moped) tidak perlu mengikuti asuransi tanggung jawab kerugian kendaraan bermotor.",
     "answer": false,
     "correct_explanation_ja": "一般原動機付自転車も自賠責保険に加入しなければならない。",
     "correct_explanation_en": "General motorized bicycles must also be covered by compulsory automobile liability insurance.",
-    "correct_explanation_ina": "Sepeda motor kecil umum juga wajib memiliki asuransi wajib kendaraan bermotor."
+    "correct_explanation_ina": "Sepeda motor kecil bermesin (moped) juga wajib memiliki asuransi wajib kendaraan bermotor."
   },
   {
     "id": 24,
@@ -488,11 +488,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "乗車装置のない普通自動二輪車や一般原動機付自転車に、人を乗せて運転してはならない。",
     "question_en": "Carrying a passenger is prohibited on a regular motorcycle without a passenger seat or on a general motorized bicycle.",
-    "question_ina": "Tidak boleh membawa penumpang pada sepeda motor biasa yang tidak memiliki tempat duduk penumpang atau pada sepeda motor kecil umum.",
+    "question_ina": "Tidak boleh membawa penumpang pada sepeda motor biasa yang tidak memiliki tempat duduk penumpang atau pada sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "乗車装置がない二輪車や、二人乗りが認められていない一般原動機付自転車では、同乗者を乗せてはならない。",
     "correct_explanation_en": "A passenger must not be carried on a motorcycle without a passenger seat or on a general motorized bicycle where carrying passengers is not allowed.",
-    "correct_explanation_ina": "Penumpang tidak boleh dibawa pada sepeda motor yang tidak memiliki tempat duduk penumpang, atau pada sepeda motor kecil umum yang tidak diperbolehkan membawa penumpang."
+    "correct_explanation_ina": "Penumpang tidak boleh dibawa pada sepeda motor yang tidak memiliki tempat duduk penumpang, atau pada sepeda motor kecil bermesin (moped) yang tidak diperbolehkan membawa penumpang."
   },
   {
     "id": 46,
@@ -543,10 +543,10 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "普通免許では小型特殊自動車を運転できないが、125cc以下の普通自動二輪車や一般原動機付自転車は運転できる。",
     "question_en": "You cannot drive a special light equipment with regular vehicle license but can drive a regular motorcycle with less than 125cc or general motorized bicycle.",
-    "question_ina": "Dengan SIM biasa, Anda tidak dapat mengemudikan kendaraan khusus kecil, tetapi dapat mengemudikan sepeda motor biasa 125cc ke bawah atau sepeda motor kecil umum.",
+    "question_ina": "Dengan SIM biasa, Anda tidak dapat mengemudikan kendaraan khusus kecil, tetapi dapat mengemudikan sepeda motor biasa 125cc ke bawah atau sepeda motor kecil bermesin (moped).",
     "answer": false,
     "correct_explanation_ja": "普通免許では、普通自動車のほか、小型特殊自動車と一般原動機付自転車を運転できる。しかし、125cc以下の普通自動二輪車は運転できない。",
     "correct_explanation_en": "With an ordinary vehicle license, you may drive ordinary vehicles, small special vehicles, and general motorized bicycles. However, you may not drive a regular motorcycle of 125cc or less.",
-    "correct_explanation_ina": "Dengan SIM biasa, selain mobil biasa, Anda dapat mengemudikan kendaraan khusus kecil dan sepeda motor kecil umum. Namun, Anda tidak dapat mengemudikan sepeda motor biasa 125cc ke bawah."
+    "correct_explanation_ina": "Dengan SIM biasa, selain mobil biasa, Anda dapat mengemudikan kendaraan khusus kecil dan sepeda motor kecil bermesin (moped). Namun, Anda tidak dapat mengemudikan sepeda motor biasa 125cc ke bawah."
   }
 ]

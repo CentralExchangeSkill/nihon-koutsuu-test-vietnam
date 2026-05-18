@@ -147,11 +147,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しが禁止されている場所では、軽車両を追い越すことはできるが、一般原動機付自転車を追い越すことはできない。",
     "question_en": "Where overtaking is prohibited, you can overtake light vehicles but you cannot overtake general motorized bicycles.",
-    "question_ina": "Di tempat yang dilarang mendahului, kita boleh mendahului kendaraan ringan, tetapi tidak boleh mendahului sepeda motor bermesin umum.",
+    "question_ina": "Di tempat yang dilarang mendahului, kita boleh mendahului kendaraan ringan, tetapi tidak boleh mendahului sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "追い越し禁止場所でも、軽車両を追い越すことはできるが、一般原動機付自転車は軽車両ではないため追い越すことはできない。",
     "correct_explanation_en": "Even in a no-overtaking area, light vehicles may be overtaken. However, a general motorized bicycle is not a light vehicle.",
-    "correct_explanation_ina": "Meskipun di area dilarang mendahului, kendaraan ringan boleh didahului. Namun, sepeda motor bermesin umum bukan termasuk kendaraan ringan."
+    "correct_explanation_ina": "Meskipun di area dilarang mendahului, kendaraan ringan boleh didahului. Namun, sepeda motor kecil bermesin (moped) bukan termasuk kendaraan ringan."
   },
   {
     "id": 15,
@@ -279,7 +279,7 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しをするときは、合図をした後にも安全を確認しなければならない。",
     "question_en": "You should check safety after signaling when overtaking.",
-    "question_ina": "Saat mendahului, kita harus memastikan keselamatan setelah memberi tanda.",
+    "question_ina": "Saat mendahului, kita harus memastikan keselamatan setelah memberi tanda lampu.",
     "answer": false,
     "correct_explanation_ja": "追い越しをする際は、「安全確認（後ろ・前）をしてから、合図（ウインカー）を出す」のが正しい順序です。 ",
     "correct_explanation_en": "When overtaking, the correct order is: first check safety, behind and ahead, and then give a signal using the turn indicator.",
@@ -312,7 +312,7 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "過労などで疲れているときは、運転してはならない。",
     "question_en": "You must not drive when you are exhausted because of overtime work, etc.",
-    "question_ina": "Kita tidak boleh mengemudi ketika sangat lelah karena kerja lembur dan sebagainya.",
+    "question_ina": "Kita tidak boleh mengemudi ketika sangat lelah karena kerja lembur dan sejenisnya.",
     "answer": true,
     "correct_explanation_ja": "過労、病気、薬の影響などで正常な運転ができないおそれがあるときは、運転してはならない。",
     "correct_explanation_en": "You must not drive when fatigue, illness, or medicine may prevent safe driving.",
@@ -455,11 +455,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "自動車の右折方法は、一般原動機付自転車の二段階右折と同じである。",
     "question_en": "The method to turn right for the motor vehicle is the same as square right turn for general motorized bicycle.",
-    "question_ina": "Cara belok kanan untuk kendaraan bermotor sama dengan cara belok kanan dua tahap untuk sepeda motor bermesin umum.",
+    "question_ina": "Cara belok kanan untuk kendaraan bermotor sama dengan cara belok kanan dua tahap untuk sepeda motor kecil bermesin (moped).",
     "answer": false,
     "correct_explanation_ja": "自動車は交差点の中心の内側を徐行して右折する。一般原動機付自転車の二段階右折とは方法が異なる。",
     "correct_explanation_en": "Motor vehicles turn right by passing near the center of the intersection. This is different from the two-step right turn used by general motorized bicycles.",
-    "correct_explanation_ina": "Kendaraan bermotor belok kanan dengan melewati dekat pusat persimpangan. Cara ini berbeda dari belok kanan dua tahap yang digunakan oleh sepeda motor bermesin umum."
+    "correct_explanation_ina": "Kendaraan bermotor belok kanan dengan melewati dekat pusat persimpangan. Cara ini berbeda dari belok kanan dua tahap yang digunakan oleh sepeda motor kecil bermesin (moped)."
   },
   {
     "id": 43,
@@ -565,11 +565,11 @@
     "image": "assets/signs/50q_2/figure1.png",
     "question_ja": "図1の標識は、自動車、二輪車、一般原動機付自転車を含む車両の通行止めを示している。",
     "question_en": "The road sign shown in Figure No.1 refers that the road is closed to motor vehicles including motorcycles and general motorized bicycles.",
-    "question_ina": "Rambu pada Gambar No.1 menunjukkan bahwa jalan ditutup untuk kendaraan bermotor, termasuk sepeda motor dan sepeda motor berpenggerak umum.",
+    "question_ina": "Rambu pada Gambar No.1 menunjukkan bahwa jalan ditutup untuk kendaraan bermotor, termasuk sepeda motor dan sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "この標識は、車両の通行が禁止されていることを示す。自動車、二輪車、一般原動機付自転車も通行できない。",
     "correct_explanation_en": "This sign means that vehicles are prohibited from passing. Motor vehicles, motorcycles, and general motorized bicycles may not enter.",
-    "correct_explanation_ina": "Rambu ini berarti kendaraan dilarang melintas. Kendaraan bermotor, sepeda motor, dan sepeda motor berpenggerak umum tidak boleh masuk."
+    "correct_explanation_ina": "Rambu ini berarti kendaraan dilarang melintas. Kendaraan bermotor, sepeda motor, dan sepeda motor kecil bermesin  tidak boleh masuk."
   },
   {
     "id": 53,
@@ -752,11 +752,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "普通免許では、普通自動車のほか、小型特殊自動車と一般原動機付自転車を運転することができる。",
     "question_en": "The special light equipment and general motorized bicycle as well as regular motor vehicle can be driven with regular motor vehicle license.",
-    "question_ina": "Dengan SIM kendaraan biasa, selain kendaraan biasa, kendaraan khusus kecil dan sepeda motor berpenggerak umum juga dapat dikemudikan.",
+    "question_ina": "Dengan SIM kendaraan biasa, selain kendaraan biasa, kendaraan khusus kecil dan sepeda motor kecil bermesin (moped) juga dapat dikemudikan.",
     "answer": true,
     "correct_explanation_ja": "普通免許で運転できるのは、普通自動車、小型特殊自動車、一般原動機付自転車である。",
     "correct_explanation_en": "With an ordinary motor vehicle license, you may drive ordinary motor vehicles, small special vehicles, and general motorized bicycles.",
-    "correct_explanation_ina": "Dengan SIM kendaraan biasa, Anda boleh mengemudikan kendaraan biasa, kendaraan khusus kecil, dan sepeda motor berpenggerak umum."
+    "correct_explanation_ina": "Dengan SIM kendaraan biasa, Anda boleh mengemudikan kendaraan biasa, kendaraan khusus kecil, dan sepeda motor kecil bermesin (moped)."
   },
   {
     "id": 70,
@@ -1005,11 +1005,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "前の車が一般原動機付自転車を追い越そうとしているとき、その車を追い越してもよい。",
     "question_en": "You may overtake a vehicle in front which is trying to overtake a general motorized bicycle.",
-    "question_ina": "Anda boleh mendahului kendaraan di depan yang sedang mencoba mendahului sepeda motor berpenggerak umum.",
+    "question_ina": "Anda boleh mendahului kendaraan di depan yang sedang mencoba mendahului sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "二重追越しとして禁止されるのは、前の車が他の自動車またはトロリーバスを追い越そうとしている場合である。前の車が一般原動機付自転車を追い越そうとしている場合は、これに当たらない。ただし、安全確認は十分に行わなければならない。",
     "correct_explanation_en": "Double overtaking is prohibited when the vehicle in front is trying to overtake another motor vehicle or trolley bus. If the vehicle in front is trying to overtake a general motorized bicycle, this does not fall under that prohibited case. However, the driver must still check safety carefully.",
-    "correct_explanation_ina": "Mendahului ganda dilarang ketika kendaraan di depan sedang mencoba mendahului kendaraan bermotor lain atau bus troli. Jika kendaraan di depan sedang mencoba mendahului sepeda motor berpenggerak umum, itu tidak termasuk kasus yang dilarang. Namun, pengemudi tetap harus memastikan keselamatan dengan cermat."
+    "correct_explanation_ina": "Mendahului ganda dilarang ketika kendaraan di depan sedang mencoba mendahului kendaraan bermotor lain atau bus troli. Jika kendaraan di depan sedang mencoba mendahului sepeda motor kecil bermesin (moped), itu tidak termasuk kasus yang dilarang. Namun, pengemudi tetap harus memastikan keselamatan dengan cermat."
   },
   {
     "id": 93,
@@ -1137,11 +1137,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "交通整理の行われていない交差点で、同一方向に3つ以上の車両通行帯がある場合、一般原動機付自転車は二段階右折をしなければならない。",
     "question_en": "When turning right at an uncontrolled intersection with three or more vehicle lanes, general motorized bicycles must use square right turn method.",
-    "question_ina": "Saat belok kanan di persimpangan tanpa pengaturan lalu lintas yang memiliki tiga lajur kendaraan atau lebih, sepeda motor kecil umum harus menggunakan cara belok kanan dua tahap.",
+    "question_ina": "Saat belok kanan di persimpangan tanpa pengaturan lalu lintas yang memiliki tiga lajur kendaraan atau lebih, sepeda motor kecil bermesin (moped) harus menggunakan cara belok kanan dua tahap.",
     "answer": false,
     "correct_explanation_ja": "一般原動機付自転車が二段階右折をしなければならないのは、原則として信号機などにより交通整理が行われている交差点で、同じ方向に3つ以上の車両通行帯がある場合などである。交通整理の行われていない交差点で必ず二段階右折をしなければならないわけではない。",
     "correct_explanation_en": "General motorized bicycles must generally use the two-step right turn method at intersections where traffic is controlled by signals and there are three or more lanes in the same direction. At an uncontrolled intersection, they are not always required to use the two-step right turn method.",
-    "correct_explanation_ina": "Sepeda motor kecil umum pada prinsipnya harus menggunakan cara belok kanan dua tahap di persimpangan yang lalu lintasnya diatur oleh lampu lalu lintas dan memiliki tiga lajur atau lebih dalam arah yang sama. Di persimpangan tanpa pengaturan lalu lintas, tidak selalu wajib menggunakan cara belok kanan dua tahap."
+    "correct_explanation_ina": "Sepeda motor kecil bermesin (moped) pada prinsipnya harus menggunakan cara belok kanan dua tahap di persimpangan yang lalu lintasnya diatur oleh lampu lalu lintas dan memiliki tiga lajur atau lebih dalam arah yang sama. Di persimpangan tanpa pengaturan lalu lintas, tidak selalu wajib menggunakan cara belok kanan dua tahap."
   },
   {
     "id": 105,
@@ -1236,22 +1236,22 @@
     "image": "assets/signs/50q_3/figure1.png",
     "question_ja": "図1の標識がある交差点で右折するとき、一般原動機付自転車はあらかじめ道路の中央に寄らなければならない。",
     "question_en": "When making a right turn at the intersection with the road sign shown Figure No.1, general motorized bicycle must move to the center of the road in advance.",
-    "question_ina": "Saat belok kanan di persimpangan yang terdapat rambu pada Gambar No.1, sepeda motor kecil umum harus terlebih dahulu mendekat ke tengah jalan.",
+    "question_ina": "Saat belok kanan di persimpangan yang terdapat rambu pada Gambar No.1, sepeda motor kecil bermesin (moped) harus terlebih dahulu mendekat ke tengah jalan.",
     "answer": true,
     "correct_explanation_ja": "図1の標識は「一般原動機付自転車の右折方法（小回り）」を示している。この標識がある交差点では、一般原動機付自転車は二段階右折ではなく、あらかじめ道路の中央に寄って小回り右折をしなければならない。",
     "correct_explanation_en": "The sign in Figure 1 indicates the small-turn right turn method for general motorized bicycles. At an intersection with this sign, a general motorized bicycle must not use the two-step right turn method; it must move toward the center of the road in advance and make a small right turn.",
-    "correct_explanation_ina": "Rambu pada Gambar 1 menunjukkan cara belok kanan kecil untuk sepeda motor kecil umum. Di persimpangan dengan rambu ini, sepeda motor kecil umum tidak boleh menggunakan cara belok kanan dua tahap; kendaraan harus terlebih dahulu mendekat ke tengah jalan dan melakukan belok kanan kecil."
+    "correct_explanation_ina": "Rambu pada Gambar 1 menunjukkan cara belok kanan kecil untuk sepeda motor kecil bermesin (moped). Di persimpangan dengan rambu ini, sepeda motor kecil bermesin (moped) tidak boleh menggunakan cara belok kanan dua tahap; kendaraan harus terlebih dahulu mendekat ke tengah jalan dan melakukan belok kanan kecil."
   },
   {
     "id": 114,
     "image": "assets/signs/50q_3/figure2.png",
     "question_ja": "図2の標識がある道路では、一般原動機付自転車は50km/hで進行することができる。",
     "question_en": "General motorized bicycle is allowed to proceed at 50km/h when the road sign shown Figure No.2 is posted on a road.",
-    "question_ina": "Sepeda motor kecil umum boleh melaju dengan kecepatan 50 km/jam di jalan yang terdapat rambu pada Gambar No.2.",
+    "question_ina": "Sepeda motor kecil bermesin (moped) boleh melaju dengan kecepatan 50 km/jam di jalan yang terdapat rambu pada Gambar No.2.",
     "answer": false,
     "correct_explanation_ja": "一般原動機付自転車の法定最高速度は30km/hであり、50km/hでは走行できない。",
     "correct_explanation_en": "The legal maximum speed for a general motorized bicycle is 30 km/h, so it may not travel at 50 km/h.",
-    "correct_explanation_ina": "Kecepatan maksimum menurut hukum untuk sepeda motor kecil umum adalah 30 km/jam, sehingga tidak boleh melaju 50 km/jam."
+    "correct_explanation_ina": "Kecepatan maksimum menurut hukum untuk sepeda motor kecil bermesin (moped) adalah 30 km/jam, sehingga tidak boleh melaju 50 km/jam."
   },
   {
     "id": 115,
@@ -1302,11 +1302,11 @@
     "image": "assets/signs/50q_3/figure5.png",
     "question_ja": "図5の標識は、自動二輪車は通行止めだが、一般原動機付自転車は通行できることを示している。",
     "question_en": "The road sign shown in Figure 5 indicates closed to motorcycles but not to general motorized bicycles.",
-    "question_ina": "Rambu pada Gambar 5 menunjukkan bahwa sepeda motor dilarang melintas, tetapi sepeda motor kecil umum boleh melintas.",
+    "question_ina": "Rambu pada Gambar 5 menunjukkan bahwa sepeda motor dilarang melintas, tetapi sepeda motor kecil bermesin (moped) boleh melintas.",
     "answer": false,
     "correct_explanation_ja": "図5は自動二輪車と一般原動機付自転車の通行止めを示す標識である。",
     "correct_explanation_en": "Figure 5 indicates that motorcycles and general motorized bicycles are prohibited from passing.",
-    "correct_explanation_ina": "Gambar 5 menunjukkan bahwa sepeda motor dan sepeda motor kecil umum dilarang melintas."
+    "correct_explanation_ina": "Gambar 5 menunjukkan bahwa sepeda motor dan sepeda motor kecil bermesin (moped) dilarang melintas."
   },
   {
     "id": 120,
@@ -1324,22 +1324,22 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "小型特殊自動車、一般原動機付自転車、軽車両は、バス専用通行帯を通行することができる。",
     "question_en": "Special light equipment, moped and light vehicle can use the lane which is designated exclusive lane for buses.",
-    "question_ina": "Kendaraan khusus kecil, sepeda motor kecil, dan kendaraan ringan boleh menggunakan lajur khusus bus.",
+    "question_ina": "Kendaraan khusus kecil, sepeda motor kecil bermesin (moped), dan kendaraan ringan boleh menggunakan lajur khusus bus.",
     "answer": true,
     "correct_explanation_ja": "バス専用通行帯でも、小型特殊自動車、原動機付自転車、軽車両は通行できる。",
     "correct_explanation_en": "Small special vehicles, mopeds, and light vehicles may use a bus-only lane.",
-    "correct_explanation_ina": "Kendaraan khusus kecil, sepeda motor kecil, dan kendaraan ringan boleh menggunakan lajur khusus bus."
+    "correct_explanation_ina": "Kendaraan khusus kecil, sepeda motor kecil bermesin (moped), dan kendaraan ringan boleh menggunakan lajur khusus bus."
   },
   {
     "id": 122,
     "image": "assets/signs/nopict.png",
     "question_ja": "バス優先通行帯を走行している原動機付自転車は、路線バスが近づいてきたらその通行帯から出なければならない。",
     "question_en": "Mopeds using priority lane for buses must exit the priority lane when a route bus is approaching.",
-    "question_ina": "Sepeda motor kecil yang menggunakan lajur prioritas bus harus keluar dari lajur tersebut ketika bus rute mendekat.",
+    "question_ina": "Sepeda motor kecil bermesin (moped) yang menggunakan lajur prioritas bus harus keluar dari lajur tersebut ketika bus rute mendekat.",
     "answer": false,
     "correct_explanation_ja": "原動機付自転車などは、バス優先通行帯から出る義務の対象外である。",
     "correct_explanation_en": "Mopeds are generally exempt from the obligation to leave a bus priority lane when a route bus approaches.",
-    "correct_explanation_ina": "Sepeda motor kecil pada umumnya dikecualikan dari kewajiban keluar dari lajur prioritas bus ketika bus rute mendekat."
+    "correct_explanation_ina": "Sepeda motor kecil bermesin (moped) pada umumnya dikecualikan dari kewajiban keluar dari lajur prioritas bus ketika bus rute mendekat."
   },
   {
     "id": 123,
@@ -1445,11 +1445,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "普通免許があれば、一般原動機付自転車は運転できるが、小型特殊自動車は運転できない。",
     "question_en": "If you have a regular vehicle license, you are permitted to drive a general motorized bicycle but not a special light equipment.",
-    "question_ina": "Jika memiliki SIM mobil biasa, Anda boleh mengendarai sepeda motor kecil umum tetapi tidak boleh mengendarai kendaraan khusus kecil.",
+    "question_ina": "Jika memiliki SIM mobil biasa, Anda boleh mengendarai sepeda motor kecil bermesin (moped) tetapi tidak boleh mengendarai kendaraan khusus kecil.",
     "answer": false,
     "correct_explanation_ja": "普通免許では、普通自動車のほか、小型特殊自動車と一般原動機付自転車も運転できる。",
     "correct_explanation_en": "With an ordinary license, you may drive ordinary vehicles, small special vehicles, and general motorized bicycles.",
-    "correct_explanation_ina": "Dengan SIM biasa, Anda boleh mengendarai kendaraan biasa, kendaraan khusus kecil, dan sepeda motor kecil umum."
+    "correct_explanation_ina": "Dengan SIM biasa, Anda boleh mengendarai kendaraan biasa, kendaraan khusus kecil, dan sepeda motor kecil bermesin (moped)."
   },
   {
     "id": 133,
@@ -1566,11 +1566,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "右折の青矢印信号が出ているとき、一般原動機付自転車はどのような交差点でも右折できる。",
     "question_en": "When the green arrow light indicates a right turn, general motorized bicycles are permitted to turn right at any kind of intersection.",
-    "question_ina": "Saat lampu panah hijau menunjukkan belok kanan, sepeda motor kecil umum boleh belok kanan di persimpangan jenis apa pun.",
+    "question_ina": "Saat lampu panah hijau menunjukkan belok kanan, sepeda motor kecil bermesin (moped) boleh belok kanan di persimpangan jenis apa pun.",
     "answer": false,
     "correct_explanation_ja": "二段階右折をしなければならない一般原動機付自転車は、右折の青矢印信号で直接右折することはできない。",
     "correct_explanation_en": "General motorized bicycles that must use a two-step right turn may not turn right directly just because there is a green right-turn arrow.",
-    "correct_explanation_ina": "Sepeda motor kecil umum yang wajib menggunakan belok kanan dua tahap tidak boleh langsung belok kanan hanya karena ada panah hijau belok kanan."
+    "correct_explanation_ina": "Sepeda motor kecil bermesin (moped) yang wajib menggunakan belok kanan dua tahap tidak boleh langsung belok kanan hanya karena ada panah hijau belok kanan."
   },
   {
     "id": 144,
@@ -1610,11 +1610,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "前の車が一般原動機付自転車を追い越そうとしているとき、その前の車を追い越してもよい。",
     "question_en": "When the vehicle in front is overtaking the general motorized bicycle, you are allowed to overtake that vehicle in front.",
-    "question_ina": "Ketika kendaraan di depan sedang menyalip sepeda motor kecil umum, Anda diperbolehkan menyalip kendaraan di depan tersebut.",
+    "question_ina": "Ketika kendaraan di depan sedang menyalip sepeda motor kecil bermesin (moped), Anda diperbolehkan menyalip kendaraan di depan tersebut.",
     "answer": true,
     "correct_explanation_ja": "二重追越しとして禁止されるのは、前の車が他の自動車またはトロリーバスを追い越そうとしている場合である。前の車が一般原動機付自転車を追い越そうとしている場合は、これに当たらない。ただし、安全確認を十分に行わなければならない。",
     "correct_explanation_en": "Double overtaking is prohibited when the vehicle in front is trying to overtake another motor vehicle or trolley bus. If the vehicle in front is trying to overtake a general motorized bicycle, this does not fall under that prohibited case. However, the driver must still check safety carefully.",
-    "correct_explanation_ina": "Menyalip ganda dilarang ketika kendaraan di depan sedang mencoba menyalip kendaraan bermotor lain atau bus troli. Jika kendaraan di depan sedang mencoba menyalip sepeda motor kecil umum, hal itu tidak termasuk kasus larangan tersebut. Namun, pengemudi tetap harus memastikan keselamatan dengan cermat."
+    "correct_explanation_ina": "Menyalip ganda dilarang ketika kendaraan di depan sedang mencoba menyalip kendaraan bermotor lain atau bus troli. Jika kendaraan di depan sedang mencoba menyalip sepeda motor kecil bermesin (moped), hal itu tidak termasuk kasus larangan tersebut. Namun, pengemudi tetap harus memastikan keselamatan dengan cermat."
   },
   {
     "id": 148,
@@ -1830,11 +1830,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の法定最高速度は30km/hである。",
     "question_en": "The legal maximum speed for general motorized bicycles is 30km/h.",
-    "question_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil umum adalah 30 km/jam.",
+    "question_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil bermesin (moped) adalah 30 km/jam.",
     "answer": true,
     "correct_explanation_ja": "一般原動機付自転車の法定最高速度は30km/hである。",
     "correct_explanation_en": "The legal maximum speed for a general motorized bicycle is 30 km/h.",
-    "correct_explanation_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil umum adalah 30 km/jam."
+    "correct_explanation_ina": "Kecepatan maksimum resmi untuk sepeda motor kecil bermesin (moped) adalah 30 km/jam."
   },
   {
     "id": 168,
@@ -1896,11 +1896,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の運転者は、自動車損害賠償責任保険に加入する必要はない。",
     "question_en": "A general motorized bicycle driver is not required to purchase third party liability automobile insurance.",
-    "question_ina": "Pengendara sepeda motor kecil umum tidak perlu mengikuti asuransi tanggung jawab kerugian kendaraan bermotor.",
+    "question_ina": "Pengendara sepeda motor kecil bermesin (moped) tidak perlu mengikuti asuransi tanggung jawab kerugian kendaraan bermotor.",
     "answer": false,
     "correct_explanation_ja": "一般原動機付自転車も自賠責保険に加入しなければならない。",
     "correct_explanation_en": "General motorized bicycles must also be covered by compulsory automobile liability insurance.",
-    "correct_explanation_ina": "Sepeda motor kecil umum juga wajib memiliki asuransi wajib kendaraan bermotor."
+    "correct_explanation_ina": "Sepeda motor kecil bermesin (moped) juga wajib memiliki asuransi wajib kendaraan bermotor."
   },
   {
     "id": 174,
@@ -2138,11 +2138,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "乗車装置のない普通自動二輪車や一般原動機付自転車に、人を乗せて運転してはならない。",
     "question_en": "Carrying a passenger is prohibited on a regular motorcycle without a passenger seat or on a general motorized bicycle.",
-    "question_ina": "Tidak boleh membawa penumpang pada sepeda motor biasa yang tidak memiliki tempat duduk penumpang atau pada sepeda motor kecil umum.",
+    "question_ina": "Tidak boleh membawa penumpang pada sepeda motor biasa yang tidak memiliki tempat duduk penumpang atau pada sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "乗車装置がない二輪車や、二人乗りが認められていない一般原動機付自転車では、同乗者を乗せてはならない。",
     "correct_explanation_en": "A passenger must not be carried on a motorcycle without a passenger seat or on a general motorized bicycle where carrying passengers is not allowed.",
-    "correct_explanation_ina": "Penumpang tidak boleh dibawa pada sepeda motor yang tidak memiliki tempat duduk penumpang, atau pada sepeda motor kecil umum yang tidak diperbolehkan membawa penumpang."
+    "correct_explanation_ina": "Penumpang tidak boleh dibawa pada sepeda motor yang tidak memiliki tempat duduk penumpang, atau pada sepeda motor kecil bermesin (moped) yang tidak diperbolehkan membawa penumpang."
   },
   {
     "id": 196,
@@ -2193,11 +2193,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "普通免許では小型特殊自動車を運転できないが、125cc以下の普通自動二輪車や一般原動機付自転車は運転できる。",
     "question_en": "You cannot drive a special light equipment with regular vehicle license but can drive a regular motorcycle with less than 125cc or general motorized bicycle.",
-    "question_ina": "Dengan SIM biasa, Anda tidak dapat mengemudikan kendaraan khusus kecil, tetapi dapat mengemudikan sepeda motor biasa 125cc ke bawah atau sepeda motor kecil umum.",
+    "question_ina": "Dengan SIM biasa, Anda tidak dapat mengemudikan kendaraan khusus kecil, tetapi dapat mengemudikan sepeda motor biasa 125cc ke bawah atau sepeda motor kecil bermesin (moped).",
     "answer": false,
     "correct_explanation_ja": "普通免許では、普通自動車のほか、小型特殊自動車と一般原動機付自転車を運転できる。しかし、125cc以下の普通自動二輪車は運転できない。",
     "correct_explanation_en": "With an ordinary vehicle license, you may drive ordinary vehicles, small special vehicles, and general motorized bicycles. However, you may not drive a regular motorcycle of 125cc or less.",
-    "correct_explanation_ina": "Dengan SIM biasa, selain mobil biasa, Anda dapat mengemudikan kendaraan khusus kecil dan sepeda motor kecil umum. Namun, Anda tidak dapat mengemudikan sepeda motor biasa 125cc ke bawah."
+    "correct_explanation_ina": "Dengan SIM biasa, selain mobil biasa, Anda dapat mengemudikan kendaraan khusus kecil dan sepeda motor kecil bermesin (moped). Namun, Anda tidak dapat mengemudikan sepeda motor biasa 125cc ke bawah."
   },
   {
     "id": 201,
@@ -2435,22 +2435,22 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "普通自動二輪免許で、小型特殊自動車と一般原動機付自転車を運転できる。",
     "question_en": "Special light equipment and general motorized bicycle can be driven with a regular motorcycle license.",
-    "question_ina": "Dengan SIM sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor berpenggerak mesin umum.",
+    "question_ina": "Dengan SIM sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "普通自動二輪免許では、普通自動二輪車のほか、小型特殊自動車と一般原動機付自転車を運転できる。",
     "correct_explanation_en": "With a regular motorcycle license, you may drive regular motorcycles, small special vehicles, and general motorized bicycles.",
-    "correct_explanation_ina": "Dengan SIM sepeda motor biasa, selain sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor berpenggerak mesin umum."
+    "correct_explanation_ina": "Dengan SIM sepeda motor biasa, selain sepeda motor biasa, Anda dapat mengendarai kendaraan khusus kecil dan sepeda motor kecil bermesin (moped)."
   },
   {
     "id": 223,
     "image": "assets/signs/nopict.png",
     "question_ja": "一般原動機付自転車の積載重量制限は30kg以下で、大型自動二輪車と普通自動二輪車は60kg以下である。",
     "question_en": "The load weight restriction of a moped is 30kg or less, and 60kg or less for a large and regular motorcycle.",
-    "question_ina": "Batas berat muatan untuk sepeda motor berpenggerak mesin umum adalah 30 kg atau kurang, sedangkan untuk sepeda motor besar dan biasa adalah 60 kg atau kurang.",
+    "question_ina": "Batas berat muatan untuk sepeda motor kecil bermesin (moped) adalah 30 kg atau kurang, sedangkan untuk sepeda motor besar dan biasa adalah 60 kg atau kurang.",
     "answer": true,
     "correct_explanation_ja": "一般原動機付自転車の積載制限は30kg以下、大型・普通自動二輪車は60kg以下である。",
     "correct_explanation_en": "The load limit is 30 kg or less for a general motorized bicycle and 60 kg or less for large and regular motorcycles.",
-    "correct_explanation_ina": "Batas muatan adalah 30 kg atau kurang untuk sepeda motor berpenggerak mesin umum, dan 60 kg atau kurang untuk sepeda motor besar serta sepeda motor biasa."
+    "correct_explanation_ina": "Batas muatan adalah 30 kg atau kurang untuk sepeda motor kecil bermesin (moped), dan 60 kg atau kurang untuk sepeda motor besar serta sepeda motor biasa."
   },
   {
     "id": 224,
@@ -2677,7 +2677,7 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点で左折するときは、左に寄り、左後方の死角を直接目で見て自転車や一般原動機付自転車を確認しなければならない。",
     "question_en": "When making a left turn at intersection, you have to move over to the left and check for bicycles or general motorized bicycles by looking directly at the blind spot behind on your left.",
-    "question_ina": "Saat belok kiri di persimpangan, Anda harus menepi ke kiri dan memastikan sepeda atau sepeda motor berpenggerak mesin umum dengan melihat langsung blind spot kiri belakang.",
+    "question_ina": "Saat belok kiri di persimpangan, Anda harus menepi ke kiri dan memastikan sepeda atau sepeda motor kecil bermesin (moped) dengan melihat langsung blind spot kiri belakang.",
     "answer": true,
     "correct_explanation_ja": "左折時は、あらかじめ左端に寄り、ミラーだけでなく直接目視して左後方の安全を確認する。",
     "correct_explanation_en": "When turning left, move close to the left edge in advance and check the left rear blind spot directly, not only with mirrors.",

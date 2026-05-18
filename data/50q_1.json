@@ -147,11 +147,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しが禁止されている場所では、軽車両を追い越すことはできるが、一般原動機付自転車を追い越すことはできない。",
     "question_en": "Where overtaking is prohibited, you can overtake light vehicles but you cannot overtake general motorized bicycles.",
-    "question_ina": "Di tempat yang dilarang mendahului, kita boleh mendahului kendaraan ringan, tetapi tidak boleh mendahului sepeda motor bermesin umum.",
+    "question_ina": "Di tempat yang dilarang mendahului, kita boleh mendahului kendaraan ringan, tetapi tidak boleh mendahului sepeda motor kecil bermesin (moped).",
     "answer": true,
     "correct_explanation_ja": "追い越し禁止場所でも、軽車両を追い越すことはできるが、一般原動機付自転車は軽車両ではないため追い越すことはできない。",
     "correct_explanation_en": "Even in a no-overtaking area, light vehicles may be overtaken. However, a general motorized bicycle is not a light vehicle.",
-    "correct_explanation_ina": "Meskipun di area dilarang mendahului, kendaraan ringan boleh didahului. Namun, sepeda motor bermesin umum bukan termasuk kendaraan ringan."
+    "correct_explanation_ina": "Meskipun di area dilarang mendahului, kendaraan ringan boleh didahului. Namun, sepeda motor kecil bermesin (moped) bukan termasuk kendaraan ringan."
 },
   {
     "id": 15,
@@ -279,7 +279,7 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しをするときは、合図をした後にも安全を確認しなければならない。",
     "question_en": "You should check safety after signaling when overtaking.",
-    "question_ina": "Saat mendahului, kita harus memastikan keselamatan setelah memberi tanda.",
+    "question_ina": "Saat mendahului, kita harus memastikan keselamatan setelah memberi tanda lampu.",
     "answer": false,
     "correct_explanation_ja": "追い越しをする際は、「安全確認（後ろ・前）をしてから、合図（ウインカー）を出す」のが正しい順序です。 ",
     "correct_explanation_en": "When overtaking, the correct order is: first check safety, behind and ahead, and then give a signal using the turn indicator.",
@@ -312,7 +312,7 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "過労などで疲れているときは、運転してはならない。",
     "question_en": "You must not drive when you are exhausted because of overtime work, etc.",
-    "question_ina": "Kita tidak boleh mengemudi ketika sangat lelah karena kerja lembur dan sebagainya.",
+    "question_ina": "Kita tidak boleh mengemudi ketika sangat lelah karena kerja lembur dan sejenisnya.",
     "answer": true,
     "correct_explanation_ja": "過労、病気、薬の影響などで正常な運転ができないおそれがあるときは、運転してはならない。",
     "correct_explanation_en": "You must not drive when fatigue, illness, or medicine may prevent safe driving.",
@@ -455,11 +455,11 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "自動車の右折方法は、一般原動機付自転車の二段階右折と同じである。",
     "question_en": "The method to turn right for the motor vehicle is the same as square right turn for general motorized bicycle.",
-    "question_ina": "Cara belok kanan untuk kendaraan bermotor sama dengan cara belok kanan dua tahap untuk sepeda motor bermesin umum.",
+    "question_ina": "Cara belok kanan untuk kendaraan bermotor sama dengan cara belok kanan dua tahap untuk sepeda motor kecil bermesin (moped).",
     "answer": false,
     "correct_explanation_ja": "自動車は交差点の中心の内側を徐行して右折する。一般原動機付自転車の二段階右折とは方法が異なる。",
     "correct_explanation_en": "Motor vehicles turn right by passing near the center of the intersection. This is different from the two-step right turn used by general motorized bicycles.",
-    "correct_explanation_ina": "Kendaraan bermotor belok kanan dengan melewati dekat pusat persimpangan. Cara ini berbeda dari belok kanan dua tahap yang digunakan oleh sepeda motor bermesin umum."
+    "correct_explanation_ina": "Kendaraan bermotor belok kanan dengan melewati dekat pusat persimpangan. Cara ini berbeda dari belok kanan dua tahap yang digunakan oleh sepeda motor kecil bermesin (moped)."
 },
   {
     "id": 43,
