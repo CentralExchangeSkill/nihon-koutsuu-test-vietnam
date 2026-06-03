@@ -204,6 +204,7 @@ async function sendResultToGoogleSheet() {
   const wrongAnswersOnlyJa = userAnswers
     .filter(item => !item.isCorrect)
     .map(item => ({
+      questionId: item.questionId,
       questionJa: item.questionJa || "",
       correctAnswer: item.correctAnswer,
       userAnswer: item.userAnswer,
@@ -211,18 +212,29 @@ async function sendResultToGoogleSheet() {
     }));
 
   const currentConfig = getTestConfig(selectedTestMode);
+  const passingScore = currentConfig ? currentConfig.passingScore : 0;
 
   const payload = {
     name: userName,
     testMode: currentConfig ? currentConfig.label : selectedTestMode,
-    score: score,
-    total: selectedQuestions.length,
-    answers: wrongAnswersOnlyJa
+
+    // Saat ini belum ada soal extra
+    regularPoints: score,
+    extraPoints: 0,
+    totalPoints: score,
+
+    passOrFailure: score >= passingScore
+      ? "合格 (Lulus)"
+      : "不合格 (Gagal)",
+
+    wrongAnswers: wrongAnswersOnlyJa,
+    extraAnswers: []
   };
 
   try {
     submitStatus.textContent = "Sedang menyimpan...";
-    submitStatus.className = "text-center text-sm mb-4 text-slate-500";
+    submitStatus.className =
+      "text-center text-sm mb-4 text-slate-500";
 
     const response = await fetch(SCRIPT_URL, {
       method: "POST",
@@ -236,15 +248,21 @@ async function sendResultToGoogleSheet() {
 
     if (result.success) {
       submitStatus.textContent = "Berhasil disimpan.";
-      submitStatus.className = "text-center text-sm mb-4 text-green-600";
+      submitStatus.className =
+        "text-center text-sm mb-4 text-green-600";
     } else {
-      submitStatus.textContent = "Gagal disimpan: " + result.message;
-      submitStatus.className = "text-center text-sm mb-4 text-red-600";
+      submitStatus.textContent =
+        "Gagal disimpan: " + result.message;
+
+      submitStatus.className =
+        "text-center text-sm mb-4 text-red-600";
     }
   } catch (error) {
     submitStatus.textContent = "Terdapat error.";
-    submitStatus.className = "text-center text-sm mb-4 text-red-600";
-    console.error(error);
+    submitStatus.className =
+      "text-center text-sm mb-4 text-red-600";
+
+    console.error("Gagal mengirim hasil:", error);
   }
 }
 
