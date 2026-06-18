@@ -1,4 +1,4 @@
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxMrrYcHl1g3qUoK8_0FDMhnjDbeuHc4NZZ-PgTzSSzp4bVgibjEzsVt8PP1QwspUVv/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzBjn31bKaxUuXTSIAaP0DFsXH_gP64E186ulPZBAXquLrK35FiVtL9hShZ8CicXvVFEQ/exec";
 
 const startScreen = document.getElementById("startScreen");
 const quizScreen = document.getElementById("quizScreen");
@@ -50,49 +50,49 @@ function getTestConfig(mode) {
       questionCount: 10,
       passingScore: 9,
       random: true,
-      label: "10 Pertanyaan Acak"
+      label: "10 câu hỏi ngẫu nhiên"
     },
     random50: {
       file: "./data/allquestion.json",
       questionCount: 50,
       passingScore: 45,
       random: true,
-      label: "50 Pertanyaan Acak"
+      label: "50 câu hỏi ngẫu nhiên"
     },
     test1: {
       file: "./data/50q_1.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "Tes 1. 50 Pertanyaan."
+      label: "Bài kiểm tra 1. 50 câu hỏi."
     },
     test2: {
       file: "./data/50q_2.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "Tes 2. 50 Pertanyaan."
+      label: "Bài kiểm tra 2. 50 câu hỏi."
     },
     test3: {
       file: "./data/50q_3.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "Tes 3. 50 Pertanyaan."
+      label: "Bài kiểm tra 3. 50 câu hỏi."
     },
     test4: {
       file: "./data/50q_4.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "Tes 4. 50 Pertanyaan."
+      label: "Bài kiểm tra 4. 50 câu hỏi."
     },
     test5: {
       file: "./data/50q_5.json",
       questionCount: 50,
       passingScore: 45,
       random: false,
-      label: "Tes 5. 50 Pertanyaan."
+      label: "Bài kiểm tra 5. 50 câu hỏi."
     }
   };
 
@@ -112,7 +112,7 @@ async function startQuiz() {
   userName = userNameInput.value.trim();
 
   if (!userName) {
-    alert("Isi dulu nama anda.");
+    alert("Vui lòng nhập tên của bạn trước.");
     return;
   }
 
@@ -125,7 +125,7 @@ async function startQuiz() {
     const config = getTestConfig(selectedTestMode);
 
     if (!config) {
-      alert("Terdapat kesalahan saat pilih mode.");
+      alert("Đã xảy ra lỗi khi chọn chế độ.");
       return;
     }
 
@@ -148,7 +148,7 @@ async function startQuiz() {
 
     renderQuestion();
   } catch (error) {
-    alert("Gagal mengambil data.");
+    alert("Không thể lấy dữ liệu.");
     console.error(error);
   }
 }
@@ -157,7 +157,7 @@ function renderQuestion() {
   const q = selectedQuestions[currentIndex];
 
   progressText.textContent = `Pertanyaan ${currentIndex + 1} / ${selectedQuestions.length}`;
-  userLabel.textContent = `Nama: ${userName}`;
+  userLabel.textContent = `Tên: ${userName}`;
 
   if (q.image && q.image !== "assets/signs/nopict.png") {
     questionImage.src = q.image;
@@ -224,15 +224,15 @@ async function sendResultToGoogleSheet() {
     totalPoints: score,
 
     passOrFailure: score >= passingScore
-      ? "合格 (Lulus)"
-      : "不合格 (Gagal)",
+      ? "合格 (Đạt)"
+      : "不合格 (Không đạt)",
 
     wrongAnswers: wrongAnswersOnlyJa,
     extraAnswers: []
   };
 
   try {
-    submitStatus.textContent = "Sedang menyimpan...";
+    submitStatus.textContent = "Đang lưu...";
     submitStatus.className =
       "text-center text-sm mb-4 text-slate-500";
 
@@ -247,12 +247,12 @@ async function sendResultToGoogleSheet() {
     const result = await response.json();
 
     if (result.success) {
-      submitStatus.textContent = "Berhasil disimpan.";
+      submitStatus.textContent = "Đã lưu thành công.";
       submitStatus.className =
         "text-center text-sm mb-4 text-green-600";
     } else {
       submitStatus.textContent =
-        "Gagal disimpan: " + result.message;
+        "Lưu thất bại: " + result.message;
 
       submitStatus.className =
         "text-center text-sm mb-4 text-red-600";
@@ -262,7 +262,7 @@ async function sendResultToGoogleSheet() {
     submitStatus.className =
       "text-center text-sm mb-4 text-red-600";
 
-    console.error("Gagal mengirim hasil:", error);
+    console.error("Gửi kết quả thất bại:", error);
   }
 }
 
@@ -270,17 +270,17 @@ function showResult() {
   quizScreen.classList.add("hidden");
   resultScreen.classList.remove("hidden");
 
-  resultName.textContent = `Nama: ${userName}`;
+  resultName.textContent = `Tên: ${userName}`;
   scoreText.textContent = `${score} / ${selectedQuestions.length}`;
 
   const passingScore = getPassingScoreByMode(selectedTestMode);
   const currentConfig = getTestConfig(selectedTestMode);
 
   if (score >= passingScore) {
-    passStatus.textContent = `合格 (Lulus) || Skor Minimal: ${passingScore}/${selectedQuestions.length}`;
+    passStatus.textContent = `合格 (Đạt) || Điểm tối thiểu: ${passingScore}/${selectedQuestions.length}`;
     passStatus.className = "text-center text-2xl font-bold mb-6 text-green-600";
   } else {
-    passStatus.textContent = `不合格 (Gagal) || Skor Minimal: ${passingScore}/${selectedQuestions.length}`;
+    passStatus.textContent = `不合格 (Không đạt) || Điểm tối thiểu: ${passingScore}/${selectedQuestions.length}`;
     passStatus.className = "text-center text-2xl font-bold mb-6 text-red-600";
   }
 
@@ -304,11 +304,11 @@ function showResult() {
       </div>
 
       <p class="${item.isCorrect ? 'text-green-600' : 'text-red-600'} font-medium mb-1">
-        Jawaban Anda: ${item.userAnswer ? "True" : "False"}
+        Câu trả lời của bạn: ${item.userAnswer ? "Đúng" : "Sai"}
       </p>
 
       <p class="text-slate-700 font-medium mb-3">
-        Jawaban Benar: ${item.correctAnswer ? "True" : "False"}
+        Đáp án đúng: ${item.correctAnswer ? "Đúng" : "Sai"}
       </p>
 
       <div class="bg-white border border-slate-200 rounded-xl p-3 space-y-2">

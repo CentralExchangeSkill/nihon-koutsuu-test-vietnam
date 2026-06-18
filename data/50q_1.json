@@ -4,549 +4,549 @@
     "image": "assets/signs/nopict.png",
     "question_ja": "横断歩道に近づいたとき、横断している歩行者や横断しようとしている歩行者がいるかどうか明らかでない場合は、その手前で停止できるように速度を落とす。",
     "question_en": "When approaching a pedestrian crossing, I slow down so that I can stop in front of it. Because it is not clear that there are pedestrians or not crossing there.",
-    "question_ina": "Ketika mendekati tempat penyeberangan pejalan kaki, saya memperlambat kendaraan agar dapat berhenti sebelum tempat penyeberangan tersebut, karena belum jelas apakah ada pejalan kaki yang sedang menyeberang atau akan menyeberang.",
+    "question_ina": "Khi đến gần vạch sang đường dành cho người đi bộ, tôi giảm tốc độ để có thể dừng lại trước vạch sang đường, vì không rõ có người đi bộ đang băng qua hoặc sắp băng qua hay không.",
     "answer": true,
     "correct_explanation_ja": "横断歩道付近で歩行者の有無が明らかでない場合は、横断歩道の手前で停止できるように速度を落とさなければならない。",
     "correct_explanation_en": "If it is not clear whether pedestrians are crossing or about to cross, the driver must slow down so that they can stop before the pedestrian crossing.",
-    "correct_explanation_ina": "Jika belum jelas apakah ada pejalan kaki yang sedang menyeberang atau akan menyeberang, pengemudi harus memperlambat kendaraan agar dapat berhenti sebelum tempat penyeberangan pejalan kaki."
-},
+    "correct_explanation_ina": "Nếu không rõ có người đi bộ đang băng qua hoặc sắp băng qua hay không, người lái xe phải giảm tốc độ để có thể dừng lại trước vạch sang đường dành cho người đi bộ."
+  },
   {
     "id": 2,
     "image": "assets/signs/nopict.png",
     "question_ja": "空走距離とは、ブレーキが効き始めてから車が停止するまでの距離をいう。",
     "question_en": "The reaction distance refers to the distance from when the brake begins to work to when the vehicle stops.",
-    "question_ina": "Jarak reaksi adalah jarak sejak rem mulai bekerja sampai kendaraan berhenti.",
+    "question_ina": "Quãng đường phản ứng là quãng đường từ khi phanh bắt đầu có tác dụng cho đến khi xe dừng lại.",
     "answer": false,
     "correct_explanation_ja": "空走距離とは、危険を感じてからブレーキが効き始めるまでに車が進む距離である。ブレーキが効き始めてから停止するまでの距離は制動距離という。",
     "correct_explanation_en": "Reaction distance is the distance traveled from noticing danger until the brake begins to work. The distance from when the brake begins to work until the vehicle stops is called braking distance.",
-    "correct_explanation_ina": "Jarak reaksi adalah jarak yang ditempuh sejak menyadari bahaya sampai rem mulai bekerja. Jarak sejak rem mulai bekerja sampai kendaraan berhenti disebut jarak pengereman."
-},
+    "correct_explanation_ina": "Quãng đường phản ứng là quãng đường xe đi được từ lúc nhận ra nguy hiểm cho đến khi phanh bắt đầu có tác dụng. Quãng đường từ khi phanh bắt đầu có tác dụng cho đến khi xe dừng lại được gọi là quãng đường phanh."
+  },
   {
     "id": 3,
     "image": "assets/signs/nopict.png",
     "question_ja": "車両通行帯が黄色の線で区画されていても、右折や左折をするためであれば、その黄色の線を越えて進路を変えることができる。",
     "question_en": "Even though the vehicle lane is marked with a yellow line, you are allowed to move over the yellow line to make a right turn or left turn.",
-    "question_ina": "Meskipun lajur kendaraan dibatasi dengan garis kuning, kita boleh berpindah melewati garis kuning tersebut untuk belok kanan atau belok kiri.",
+    "question_ina": "Mặc dù làn xe được đánh dấu bằng vạch vàng, bạn vẫn được phép vượt qua vạch vàng để rẽ phải hoặc rẽ trái.",
     "answer": false,
     "correct_explanation_ja": "黄色の線で区画された車両通行帯では、原則として進路変更をしてはいけません。右折や左折をする場合でも、黄色の線を越えて進路変更することはできません。右左折に備えて、黄色の線が始まる前にあらかじめ必要な車線に移っておく必要があります。",
     "correct_explanation_en": "When a vehicle lane is marked with a yellow line, changing lanes is generally prohibited. Even when making a right or left turn, you are not allowed to cross the yellow line to change lanes. You must move into the necessary lane before the yellow line begins.",
-    "correct_explanation_ina": "Jika lajur kendaraan ditandai dengan garis kuning, pada prinsipnya berpindah lajur dilarang. Bahkan saat belok kanan atau kiri, tidak boleh melintasi garis kuning untuk berpindah lajur. Kita harus pindah ke lajur yang diperlukan sebelum garis kuning dimulai."
-},
+    "correct_explanation_ina": "Khi làn xe được đánh dấu bằng vạch vàng, về nguyên tắc việc chuyển làn bị cấm. Ngay cả khi rẽ phải hoặc rẽ trái, bạn cũng không được vượt qua vạch vàng để chuyển làn. Bạn phải chuyển sang làn cần thiết trước khi vạch vàng bắt đầu."
+  },
   {
     "id": 4,
     "image": "assets/signs/nopict.png",
     "question_ja": "転回の合図を出す時期は、その行為をしようとする地点の30メートル手前である。",
     "question_en": "The timing of a signal to make a U-turn is 30 meters before the action.",
-    "question_ina": "Waktu memberi tanda untuk putar balik adalah 30 meter sebelum melakukan putar balik.",
+    "question_ina": "Thời điểm bật tín hiệu để quay đầu xe là trước vị trí quay đầu 30 mét.",
     "answer": true,
     "correct_explanation_ja": "転回の合図は、転回しようとする地点の30メートル手前で出す。",
     "correct_explanation_en": "A U-turn signal should be given 30 meters before the place where the U-turn will be made.",
-    "correct_explanation_ina": "Tanda untuk putar balik harus diberikan 30 meter sebelum tempat putar balik dilakukan."
-},
+    "correct_explanation_ina": "Tín hiệu quay đầu xe phải được bật trước vị trí quay đầu 30 mét."
+  },
   {
     "id": 5,
     "image": "assets/signs/nopict.png",
     "question_ja": "バス停の前後30メートル以内では追い越しが禁止されている。",
     "question_en": "Overtaking is prohibited within 30m before and after the bus stop.",
-    "question_ina": "Mendahului dilarang dalam jarak 30 meter sebelum dan sesudah halte bus.",
+    "question_ina": "Việc vượt xe bị cấm trong phạm vi 30 mét trước và sau điểm dừng xe buýt.",
     "answer": false,
     "correct_explanation_ja": "追い越しが禁止されている場所には、交差点や横断歩道などがある。バス停の前後30メートル以内という規定ではない。",
     "correct_explanation_en": "Overtaking is prohibited near places such as intersections and pedestrian crossings, but not simply within 30 meters before and after a bus stop.",
-    "correct_explanation_ina": "Mendahului dilarang di dekat tempat seperti persimpangan dan penyeberangan pejalan kaki, tetapi bukan semata-mata dalam jarak 30 meter sebelum dan sesudah halte bus."
-},
+    "correct_explanation_ina": "Việc vượt xe bị cấm gần những nơi như giao lộ và vạch sang đường dành cho người đi bộ, nhưng không phải chỉ đơn giản là trong phạm vi 30 mét trước và sau điểm dừng xe buýt."
+  },
   {
     "id": 6,
     "image": "assets/signs/nopict.png",
     "question_ja": "一般道路における大型自動二輪車の法定最高速度は60km/hである。",
     "question_en": "The legal maximum speed for large motorcycle on a general road is 60km/h.",
-    "question_ina": "Kecepatan maksimum menurut hukum untuk sepeda motor besar di jalan umum adalah 60 km/jam.",
+    "question_ina": "Tốc độ tối đa theo luật đối với xe mô tô phân khối lớn trên đường thông thường là 60 km/h.",
     "answer": true,
     "correct_explanation_ja": "一般道路での大型自動二輪車の法定最高速度は60km/hである。",
     "correct_explanation_en": "The legal maximum speed for a large motorcycle on a general road is 60 km/h.",
-    "correct_explanation_ina": "Kecepatan maksimum menurut hukum untuk sepeda motor besar di jalan umum adalah 60 km/jam."
-},
+    "correct_explanation_ina": "Tốc độ tối đa theo luật đối với xe mô tô phân khối lớn trên đường thông thường là 60 km/h."
+  },
   {
     "id": 7,
     "image": "assets/signs/nopict.png",
     "question_ja": "運転免許は、第一種免許、第二種免許、原付免許に区分されている。",
     "question_en": "Driver's license is classified into class one, class two and a moped license.",
-    "question_ina": "Surat izin mengemudi diklasifikasikan menjadi SIM kelas satu, SIM kelas dua, dan SIM moped.",
+    "question_ina": "Giấy phép lái xe được phân loại thành giấy phép hạng 1, giấy phép hạng 2 và giấy phép xe gắn máy.",
     "answer": false,
     "correct_explanation_ja": "運転免許は、第一種免許、第二種免許、仮免許に区分される。原付免許は第一種免許の一つである。",
     "correct_explanation_en": "Driver's licenses are classified into Class 1 licenses, Class 2 licenses, and learner's permits. A moped license is one type of Class 1 license.",
-    "correct_explanation_ina": "Surat izin mengemudi diklasifikasikan menjadi SIM kelas 1, SIM kelas 2, dan SIM sementara. SIM moped adalah salah satu jenis SIM kelas 1."
-},
+    "correct_explanation_ina": "Giấy phép lái xe được phân loại thành giấy phép hạng 1, giấy phép hạng 2 và giấy phép lái xe tạm thời. Giấy phép xe gắn máy là một loại của giấy phép hạng 1."
+  },
   {
     "id": 8,
     "image": "assets/signs/50q_1/figure1.png",
     "question_ja": "図1の標識は「車両進入禁止」を示している。",
     "question_en": "The road sign shown in Figure No.1 indicates \"No entry for vehicle\".",
-    "question_ina": "Rambu lalu lintas pada Gambar No.1 menunjukkan “Dilarang masuk bagi kendaraan”.",
+    "question_ina": "Biển báo đường bộ trong Hình số 1 chỉ “Cấm xe đi vào”.",
     "answer": true,
     "correct_explanation_ja": "図1は車両進入禁止の標識である。この標識のある方向から車両は進入できない。",
     "correct_explanation_en": "Figure 1 is the No Entry for Vehicles sign. Vehicles may not enter from the direction where this sign is posted.",
-    "correct_explanation_ina": "Gambar 1 adalah rambu Dilarang Masuk bagi Kendaraan. Kendaraan tidak boleh masuk dari arah tempat rambu ini dipasang."
-},
+    "correct_explanation_ina": "Hình 1 là biển báo Cấm xe đi vào. Xe không được đi vào từ hướng có đặt biển báo này."
+  },
   {
     "id": 9,
     "image": "assets/signs/nopict.png",
     "question_ja": "黄色の矢印信号が表示されているとき、自動車は矢印の方向に進むことができるが、原動機付自転車は進むことができない。",
     "question_en": "When the amber arrow light is shown in front, motor vehicles may proceed in the directions of the arrow but not moped.",
-    "question_ina": "Ketika lampu panah kuning menyala di depan, kendaraan bermotor boleh berjalan mengikuti arah panah, tetapi moped tidak boleh.",
+    "question_ina": "Khi đèn mũi tên màu vàng hiển thị phía trước, xe cơ giới có thể đi theo hướng mũi tên nhưng xe gắn máy thì không được đi.",
     "answer": false,
     "correct_explanation_ja": "黄色の矢印信号は路面電車に対する信号であり、自動車や原動機付自転車が進めることを示すものではない。",
     "correct_explanation_en": "An amber arrow signal applies to streetcars, not to ordinary motor vehicles or mopeds.",
-    "correct_explanation_ina": "Lampu panah kuning berlaku untuk trem, bukan untuk kendaraan bermotor biasa atau moped."
-},
+    "correct_explanation_ina": "Tín hiệu mũi tên màu vàng áp dụng cho tàu điện mặt đất, không áp dụng cho xe cơ giới thông thường hoặc xe gắn máy."
+  },
   {
     "id": 10,
     "image": "assets/signs/nopict.png",
     "question_ja": "同じ方向に車両通行帯が2つあるときは、交通量の少ない車線であればどちらの車線を通行してもよい。",
     "question_en": "When there are two lanes in each directions, you may drive in either lane where the traffic is less.",
-    "question_ina": "Ketika ada dua lajur untuk arah yang sama, kita boleh berjalan di lajur mana saja yang lalu lintasnya lebih sedikit.",
+    "question_ina": "Khi có hai làn xe cùng chiều, bạn có thể đi ở bất kỳ làn nào có ít xe hơn.",
     "answer": false,
     "correct_explanation_ja": "同じ方向に2つの車両通行帯がある場合は、原則として左側の車両通行帯を通行する。",
     "correct_explanation_en": "When there are two lanes in the same direction, vehicles should generally use the left lane.",
-    "correct_explanation_ina": "Ketika ada dua lajur dalam arah yang sama, kendaraan pada umumnya harus menggunakan lajur kiri."
-},
+    "correct_explanation_ina": "Khi có hai làn xe cùng chiều, về nguyên tắc xe phải đi ở làn bên trái."
+  },
   {
     "id": 11,
     "image": "assets/signs/nopict.png",
     "question_ja": "乗合バスが発進の合図をしたとき、後方の車両はそのバスを追い越さずに必ず停止しなければならない。",
     "question_en": "When a bus signals to pull out after it picks up or drops off passengers, vehicles behind the bus must stop without passing it.",
-    "question_ina": "Ketika bus memberi tanda akan mulai jalan setelah menaikkan atau menurunkan penumpang, kendaraan di belakang bus harus berhenti tanpa melewatinya.",
+    "question_ina": "Khi xe buýt ra tín hiệu bắt đầu chạy sau khi đón hoặc trả khách, các xe phía sau phải dừng lại và không được vượt qua xe buýt.",
     "answer": false,
     "correct_explanation_ja": "乗合バスが発進の合図をしたときは、その発進を妨げてはならない。ただし、常に停止しなければならないわけではない。",
     "correct_explanation_en": "When a bus signals to pull out, you must not obstruct it, but you are not always required to stop.",
-    "correct_explanation_ina": "Ketika bus memberi tanda akan mulai jalan, kita tidak boleh menghalangi bus tersebut, tetapi tidak selalu wajib berhenti."
-},
+    "correct_explanation_ina": "Khi xe buýt ra tín hiệu bắt đầu chạy, bạn không được cản trở xe buýt đó, nhưng không phải lúc nào cũng bắt buộc phải dừng lại."
+  },
   {
     "id": 12,
     "image": "assets/signs/nopict.png",
     "question_ja": "空走距離とは、運転者が危険を感じてブレーキをかけてから、実際にブレーキが効き始めるまでの距離をいう。",
     "question_en": "Reaction distance refers to the distance from when a driver feels danger and applies the brake to when the brake actually begins to work.",
-    "question_ina": "Jarak reaksi adalah jarak sejak pengemudi merasakan bahaya dan menginjak rem sampai rem benar-benar mulai bekerja.",
+    "question_ina": "Quãng đường phản ứng là quãng đường từ lúc người lái cảm thấy nguy hiểm và đạp phanh cho đến khi phanh thực sự bắt đầu có tác dụng.",
     "answer": true,
     "correct_explanation_ja": "空走距離は、危険を感じてからブレーキが効き始めるまでに車が進む距離である。",
     "correct_explanation_en": "Reaction distance is the distance traveled from noticing danger until the brake actually begins to work.",
-    "correct_explanation_ina": "Jarak reaksi adalah jarak yang ditempuh sejak menyadari bahaya sampai rem benar-benar mulai bekerja."
-},
+    "correct_explanation_ina": "Quãng đường phản ứng là quãng đường xe đi được từ lúc nhận ra nguy hiểm cho đến khi phanh thực sự bắt đầu có tác dụng."
+  },
   {
     "id": 13,
     "image": "assets/signs/nopict.png",
     "question_ja": "児童や幼児を乗り降りさせるために停止している通学・通園バスのそばを通るときは、必ず停止して安全を確認しなければならない。",
     "question_en": "When passing a school bus stopping to pick-up or drop-off infants or pupils, you must stop and check safety.",
-    "question_ina": "Ketika melewati bus sekolah yang berhenti untuk menaikkan atau menurunkan anak-anak atau murid, kita harus berhenti dan memastikan keselamatan.",
+    "question_ina": "Khi đi ngang qua xe buýt trường học đang dừng để đón hoặc trả trẻ nhỏ hay học sinh, bạn phải dừng lại và kiểm tra an toàn.",
     "answer": false,
     "correct_explanation_ja": "通学・通園バスのそばを通るときは、徐行して安全を確認しなければならない。必ず停止しなければならないわけではない。",
     "correct_explanation_en": "When passing a school bus stopped for children, you must slow down and check safety. You are not always required to stop.",
-    "correct_explanation_ina": "Ketika melewati bus sekolah yang berhenti untuk anak-anak, kita harus memperlambat kendaraan dan memastikan keselamatan. Tidak selalu wajib berhenti."
-},
+    "correct_explanation_ina": "Khi đi ngang qua xe buýt trường học đang dừng vì trẻ em, bạn phải giảm tốc độ và kiểm tra an toàn. Không phải lúc nào cũng bắt buộc phải dừng lại."
+  },
   {
     "id": 14,
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しが禁止されている場所では、軽車両を追い越すことはできるが、一般原動機付自転車を追い越すことはできない。",
     "question_en": "Where overtaking is prohibited, you can overtake light vehicles but you cannot overtake general motorized bicycles.",
-    "question_ina": "Di tempat yang dilarang mendahului, kita boleh mendahului kendaraan ringan, tetapi tidak boleh mendahului sepeda motor kecil bermesin (moped).",
+    "question_ina": "Ở nơi cấm vượt, bạn có thể vượt xe thô sơ nhưng không thể vượt xe gắn máy thông thường.",
     "answer": true,
     "correct_explanation_ja": "追い越し禁止場所でも、軽車両を追い越すことはできるが、一般原動機付自転車は軽車両ではないため追い越すことはできない。",
     "correct_explanation_en": "Even in a no-overtaking area, light vehicles may be overtaken. However, a general motorized bicycle is not a light vehicle.",
-    "correct_explanation_ina": "Meskipun di area dilarang mendahului, kendaraan ringan boleh didahului. Namun, sepeda motor kecil bermesin (moped) bukan termasuk kendaraan ringan."
-},
+    "correct_explanation_ina": "Ngay cả ở khu vực cấm vượt, xe thô sơ vẫn có thể được vượt. Tuy nhiên, xe gắn máy thông thường không phải là xe thô sơ."
+  },
   {
     "id": 15,
     "image": "assets/signs/nopict.png",
     "question_ja": "規制標識は、特定の交通規制や交通上の場所を示す標識である。",
     "question_en": "Regulatory signs indicate specific traffic regulations and designated locations for road traffic.",
-    "question_ina": "Rambu larangan/peraturan menunjukkan peraturan lalu lintas tertentu dan tempat-tempat yang ditentukan dalam lalu lintas jalan.",
+    "question_ina": "Biển báo quy định chỉ các quy định giao thông cụ thể và các địa điểm được chỉ định trong giao thông đường bộ.",
     "answer": false,
     "correct_explanation_ja": "規制標識は交通規制を示す標識である。交通上の場所などを示すものは指示標識である。",
     "correct_explanation_en": "Regulatory signs indicate traffic regulations. Signs that indicate designated places are indication signs.",
-    "correct_explanation_ina": "Rambu larangan/peraturan menunjukkan peraturan lalu lintas. Rambu yang menunjukkan tempat tertentu adalah rambu petunjuk."
-},
+    "correct_explanation_ina": "Biển báo quy định chỉ các quy định giao thông. Biển báo chỉ các địa điểm được chỉ định là biển chỉ dẫn."
+  },
   {
     "id": 16,
     "image": "assets/signs/nopict.png",
     "question_ja": "車両通行帯のあるトンネル内では追い越しをすることができる。",
     "question_en": "Overtaking is permitted in a tunnel with vehicle lanes.",
-    "question_ina": "Mendahului diperbolehkan di dalam terowongan yang memiliki lajur kendaraan.",
+    "question_ina": "Việc vượt xe được phép trong đường hầm có làn xe.",
     "answer": true,
     "correct_explanation_ja": "トンネル内は原則として追い越し禁止だが、車両通行帯がある場合は追い越しをすることができる。",
     "correct_explanation_en": "Overtaking is generally prohibited in tunnels, but it is permitted if the tunnel has vehicle lanes.",
-    "correct_explanation_ina": "Di dalam terowongan pada prinsipnya dilarang mendahului, tetapi jika terowongan memiliki lajur kendaraan, mendahului diperbolehkan."
-},
+    "correct_explanation_ina": "Trong đường hầm, về nguyên tắc việc vượt xe bị cấm, nhưng nếu đường hầm có làn xe thì được phép vượt."
+  },
   {
     "id": 17,
     "image": "assets/signs/50q_1/figure2.png",
     "question_ja": "図2の道路標示は「停止禁止部分」を示している。",
     "question_en": "The road marking in Figure 2 indicates \"No stopping zone\".",
-    "question_ina": "Marka jalan pada Gambar 2 menunjukkan “bagian dilarang berhenti”.",
+    "question_ina": "Vạch kẻ đường trong Hình 2 chỉ “khu vực cấm dừng”.",
     "answer": true,
     "correct_explanation_ja": "図2は停止禁止部分の道路標示であり、その部分で停止してはならない。",
     "correct_explanation_en": "Figure 2 shows a no-stopping zone marking. Vehicles must not stop in that marked area.",
-    "correct_explanation_ina": "Gambar 2 menunjukkan marka bagian dilarang berhenti. Kendaraan tidak boleh berhenti di area yang diberi marka tersebut."
-},
+    "correct_explanation_ina": "Hình 2 là vạch kẻ khu vực cấm dừng. Xe không được dừng trong khu vực được đánh dấu đó."
+  },
   {
     "id": 18,
     "image": "assets/signs/nopict.png",
     "question_ja": "警察官が腕を垂直に上げているとき、警察官の身体の正面に向かって進行する交通に対しては黄色信号と同じ意味である。",
     "question_en": "When a police officer raises his/her arms vertically, this means an amber light for the traffic facing the police officer's body.",
-    "question_ina": "Ketika polisi mengangkat tangan secara vertikal, bagi lalu lintas yang menghadap bagian depan tubuh polisi, artinya sama dengan lampu kuning.",
+    "question_ina": "Khi cảnh sát giơ tay thẳng đứng, điều này có nghĩa là đèn vàng đối với dòng xe đang đối diện với cơ thể cảnh sát.",
     "answer": false,
     "correct_explanation_ja": "警察官が腕を垂直に上げているとき、警察官の身体の正面に対面する交通に対しては赤信号と同じ意味である。",
     "correct_explanation_en": "When a police officer raises an arm vertically, traffic facing the officer's body must treat it as a red light, not an amber light.",
-    "correct_explanation_ina": "Ketika polisi mengangkat tangan secara vertikal, lalu lintas yang menghadap tubuh polisi harus menganggapnya sebagai lampu merah, bukan lampu kuning."
-},
+    "correct_explanation_ina": "Khi cảnh sát giơ tay thẳng đứng, dòng xe đang đối diện với cơ thể cảnh sát phải coi đó là đèn đỏ, không phải đèn vàng."
+  },
   {
     "id": 19,
     "image": "assets/signs/nopict.png",
     "question_ja": "赤色の点滅信号では、歩行者は周囲の交通に注意して進むことができる。",
     "question_en": "During a flashing red light, pedestrians can proceed while paying attention to the surrounding traffic.",
-    "question_ina": "Pada lampu merah berkedip, pejalan kaki boleh berjalan dengan memperhatikan lalu lintas di sekitarnya.",
+    "question_ina": "Khi đèn đỏ nhấp nháy, người đi bộ có thể đi tiếp trong khi chú ý đến giao thông xung quanh.",
     "answer": true,
     "correct_explanation_ja": "赤色の点滅信号で、歩行者は他の交通に注意して進むことができる。",
     "correct_explanation_en": "At a flashing red light, pedestrians may proceed while paying attention to other traffic.",
-    "correct_explanation_ina": "Pada lampu merah berkedip, pejalan kaki boleh berjalan dengan memperhatikan lalu lintas lainnya."
-},
+    "correct_explanation_ina": "Ở đèn đỏ nhấp nháy, người đi bộ có thể đi tiếp trong khi chú ý đến các phương tiện khác."
+  },
   {
     "id": 20,
     "image": "assets/signs/nopict.png",
     "question_ja": "路線バス等優先通行帯を走行しているとき、通学・通園バスが近づいてきた場合は、すみやかにその通行帯から出なければならない。",
     "question_en": "When you are driving on a bus priority lane and a school bus approaches, you must exit the priority lane immediately.",
-    "question_ina": "Ketika sedang melaju di lajur prioritas bus dan bus sekolah mendekat, kita harus segera keluar dari lajur prioritas tersebut.",
+    "question_ina": "Khi bạn đang chạy trên làn ưu tiên xe buýt và xe buýt trường học đến gần, bạn phải rời khỏi làn ưu tiên đó ngay lập tức.",
     "answer": true,
     "correct_explanation_ja": "路線バス等優先通行帯では、対象となるバスが近づいてきたときはすみやかに通行帯から出なければならない。",
     "correct_explanation_en": "In a bus priority lane, when a designated bus approaches, you must leave the lane promptly.",
-    "correct_explanation_ina": "Di lajur prioritas bus, ketika bus yang termasuk prioritas mendekat, kita harus segera meninggalkan lajur tersebut."
-},
+    "correct_explanation_ina": "Trong làn ưu tiên xe buýt, khi xe buýt thuộc đối tượng ưu tiên đến gần, bạn phải nhanh chóng rời khỏi làn đó."
+  },
   {
     "id": 21,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点内を走行中に緊急自動車が近づいてきたときは、交差点を出てから道路の左側に寄って一時停止する。",
     "question_en": "When an emergency vehicle is approaching while I am driving in the intersection, I exit the intersection and pull over on the left hand side of the road.",
-    "question_ina": "Ketika kendaraan darurat mendekat saat saya sedang berada di dalam persimpangan, saya keluar dari persimpangan lalu menepi ke sisi kiri jalan.",
+    "question_ina": "Khi xe ưu tiên đang đến gần trong lúc tôi đang chạy trong giao lộ, tôi ra khỏi giao lộ rồi tấp vào bên trái đường.",
     "answer": true,
     "correct_explanation_ja": "交差点内では停止せず、交差点を出てから道路の左側に寄って一時停止する。",
     "correct_explanation_en": "Do not stop inside the intersection. Exit the intersection first, then pull over to the left and stop.",
-    "correct_explanation_ina": "Jangan berhenti di dalam persimpangan. Keluar dahulu dari persimpangan, lalu menepi ke kiri dan berhenti."
-},
+    "correct_explanation_ina": "Không dừng lại trong giao lộ. Hãy ra khỏi giao lộ trước, sau đó tấp vào bên trái và dừng lại."
+  },
   {
     "id": 22,
     "image": "assets/signs/nopict.png",
     "question_ja": "同じ方向に2つの車両通行帯があるときは、車両は原則として左側の車両通行帯を通行しなければならない。",
     "question_en": "When there are 2 lanes in each directions, vehicles must drive in the left hand lane.",
-    "question_ina": "Ketika ada dua lajur untuk arah yang sama, kendaraan pada prinsipnya harus berjalan di lajur sebelah kiri.",
+    "question_ina": "Khi có hai làn xe cùng chiều, về nguyên tắc xe phải đi ở làn bên trái.",
     "answer": true,
     "correct_explanation_ja": "同じ方向に2つの車両通行帯があるときは、原則として左側の車両通行帯を通行する。",
     "correct_explanation_en": "When there are two lanes in the same direction, vehicles should generally use the left lane.",
-    "correct_explanation_ina": "Ketika ada dua lajur dalam arah yang sama, kendaraan pada umumnya harus menggunakan lajur kiri."
-},
+    "correct_explanation_ina": "Khi có hai làn xe cùng chiều, xe thường phải sử dụng làn bên trái."
+  },
   {
     "id": 23,
     "image": "assets/signs/nopict.png",
     "question_ja": "坂の頂上付近や勾配の急な下り坂では追い越しが禁止されている。",
     "question_en": "Over taking is prohibited near the crest of a hill or steep downgrade.",
-    "question_ina": "Mendahului dilarang di dekat puncak tanjakan atau pada jalan menurun yang curam.",
+    "question_ina": "Việc vượt xe bị cấm gần đỉnh dốc hoặc trên đoạn đường xuống dốc gấp.",
     "answer": true,
     "correct_explanation_ja": "坂の頂上付近や勾配の急な下り坂は追い越し禁止場所である。",
     "correct_explanation_en": "Overtaking is prohibited near the crest of a hill and on steep downhill roads.",
-    "correct_explanation_ina": "Mendahului dilarang di dekat puncak tanjakan dan pada jalan menurun yang curam."
-},
+    "correct_explanation_ina": "Việc vượt xe bị cấm gần đỉnh dốc và trên các đoạn đường xuống dốc gấp."
+  },
   {
     "id": 24,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点以外で横断歩道、自転車横断帯、踏切がない場所で警察官が手信号をしている場合、停止位置は警察官の3メートル手前である。",
     "question_en": "When a police officer is giving hand signals at a location other than an intersection where there is no pedestrian crossing or bicycle crossing or railway crossing, the stopping position is 3m in front of him/her.",
-    "question_ina": "Ketika polisi memberi isyarat tangan di tempat selain persimpangan yang tidak memiliki penyeberangan pejalan kaki, penyeberangan sepeda, atau perlintasan kereta, posisi berhenti adalah 3 meter sebelum polisi.",
+    "question_ina": "Khi cảnh sát ra hiệu bằng tay tại nơi không phải giao lộ và không có vạch sang đường cho người đi bộ, đường sang đường cho xe đạp hoặc đường ngang đường sắt, vị trí dừng là trước cảnh sát 3 mét.",
     "answer": false,
     "correct_explanation_ja": "この場合の停止位置は、警察官の1メートル手前である。",
     "correct_explanation_en": "In this case, the stopping position is 1 meter before the police officer, not 3 meters.",
-    "correct_explanation_ina": "Dalam kasus ini, posisi berhenti adalah 1 meter sebelum polisi, bukan 3 meter."
-},
+    "correct_explanation_ina": "Trong trường hợp này, vị trí dừng là trước cảnh sát 1 mét, không phải 3 mét."
+  },
   {
     "id": 25,
     "image": "assets/signs/nopict.png",
     "question_ja": "後方から緊急自動車が近づいてきたとき、進路を譲るためであれば、指定通行区分に従わなくてもよい。",
     "question_en": "When the emergency vehicle is approaching from behind, you are not required to follow the lane designations in order to yield to the emergency vehicle.",
-    "question_ina": "Ketika kendaraan darurat mendekat dari belakang, untuk memberi jalan kepada kendaraan darurat kita tidak wajib mengikuti pembagian lajur yang ditentukan.",
+    "question_ina": "Khi xe ưu tiên đang đến gần từ phía sau, bạn không cần phải tuân theo phần đường được chỉ định nếu cần nhường đường cho xe ưu tiên.",
     "answer": true,
     "correct_explanation_ja": "緊急自動車に進路を譲るためにやむを得ない場合は、指定通行区分に従わないことが認められる。",
     "correct_explanation_en": "If necessary to yield to an emergency vehicle, you may temporarily disregard lane designations.",
-    "correct_explanation_ina": "Jika diperlukan untuk memberi jalan kepada kendaraan darurat, kita boleh untuk sementara tidak mengikuti pembagian lajur yang ditentukan."
-},
+    "correct_explanation_ina": "Nếu cần thiết để nhường đường cho xe ưu tiên, bạn có thể tạm thời không tuân theo phần làn đường được chỉ định."
+  },
   {
     "id": 26,
     "image": "assets/signs/nopict.png",
     "question_ja": "追い越しをするときは、合図をした後にも安全を確認しなければならない。",
     "question_en": "You should check safety after signaling when overtaking.",
-    "question_ina": "Saat mendahului, kita harus memastikan keselamatan setelah memberi tanda lampu.",
+    "question_ina": "Khi vượt xe, bạn nên kiểm tra an toàn sau khi bật tín hiệu.",
     "answer": false,
     "correct_explanation_ja": "追い越しをする際は、「安全確認（後ろ・前）をしてから、合図（ウインカー）を出す」のが正しい順序です。 ",
     "correct_explanation_en": "When overtaking, the correct order is: first check safety, behind and ahead, and then give a signal using the turn indicator.",
-    "correct_explanation_ina": "Saat mendahului, urutan yang benar adalah: pertama memastikan keselamatan di belakang dan di depan, kemudian memberi tanda menggunakan lampu sein."
-},
+    "correct_explanation_ina": "Khi vượt xe, thứ tự đúng là: trước tiên kiểm tra an toàn phía sau và phía trước, sau đó bật tín hiệu bằng đèn xi nhan."
+  },
   {
     "id": 27,
     "image": "assets/signs/nopict.png",
     "question_ja": "黄色の点滅信号に対面する車両は、停止して安全確認をしなければならない。",
     "question_en": "Vehicle must stop and check safety when you are facing the flashing amber light.",
-    "question_ina": "Kendaraan harus berhenti dan memastikan keselamatan ketika menghadapi lampu kuning berkedip.",
+    "question_ina": "Xe phải dừng lại và kiểm tra an toàn khi gặp đèn vàng nhấp nháy.",
     "answer": false,
     "correct_explanation_ja": "黄色の点滅信号では、他の交通に注意して進むことができる。停止義務はない。",
     "correct_explanation_en": "At a flashing amber light, vehicles may proceed while paying attention to other traffic. Stopping is not mandatory.",
-    "correct_explanation_ina": "Pada lampu kuning berkedip, kendaraan boleh berjalan dengan memperhatikan lalu lintas lainnya. Berhenti tidak wajib."
-},
+    "correct_explanation_ina": "Ở đèn vàng nhấp nháy, xe có thể đi tiếp trong khi chú ý đến các phương tiện khác. Không bắt buộc phải dừng lại."
+  },
   {
     "id": 28,
     "image": "assets/signs/50q_1/figure3.png",
     "question_ja": "図3の道路標示は「前方に交差点あり」を示している。",
     "question_en": "The road marking shown in Figure No.3 indicates \"Intersection ahead\".",
-    "question_ina": "Marka jalan pada Gambar No.3 menunjukkan “ada persimpangan di depan”.",
+    "question_ina": "Vạch kẻ đường trong Hình số 3 chỉ “có giao lộ phía trước”.",
     "answer": false,
     "correct_explanation_ja": "図3のひし形の道路標示は、前方に横断歩道または自転車横断帯があることを示している。",
     "correct_explanation_en": "The diamond-shaped road marking indicates that there is a pedestrian crossing or bicycle crossing ahead, not an intersection.",
-    "correct_explanation_ina": "Marka jalan berbentuk belah ketupat menunjukkan bahwa ada penyeberangan pejalan kaki atau penyeberangan sepeda di depan, bukan persimpangan."
-},
+    "correct_explanation_ina": "Vạch kẻ đường hình thoi cho biết phía trước có vạch sang đường dành cho người đi bộ hoặc đường sang đường dành cho xe đạp, không phải giao lộ."
+  },
   {
     "id": 29,
     "image": "assets/signs/nopict.png",
     "question_ja": "過労などで疲れているときは、運転してはならない。",
     "question_en": "You must not drive when you are exhausted because of overtime work, etc.",
-    "question_ina": "Kita tidak boleh mengemudi ketika sangat lelah karena kerja lembur dan sejenisnya.",
+    "question_ina": "Bạn không được lái xe khi kiệt sức do làm thêm giờ hoặc các lý do tương tự.",
     "answer": true,
     "correct_explanation_ja": "過労、病気、薬の影響などで正常な運転ができないおそれがあるときは、運転してはならない。",
     "correct_explanation_en": "You must not drive when fatigue, illness, or medicine may prevent safe driving.",
-    "correct_explanation_ina": "Kita tidak boleh mengemudi ketika kelelahan, sakit, atau pengaruh obat dapat mengganggu keselamatan mengemudi."
-},
+    "correct_explanation_ina": "Bạn không được lái xe khi mệt mỏi, bệnh tật hoặc thuốc men có thể cản trở việc lái xe an toàn."
+  },
   {
     "id": 30,
     "image": "assets/signs/nopict.png",
     "question_ja": "路面がぬれていてタイヤがすり減っているときの制動距離は、路面が乾いていてタイヤの状態がよいときの約2倍になることがある。",
     "question_en": "The braking distance when the road surface is wet and tires are worn could become double as long as when the road surface is dry and tires are in good condition.",
-    "question_ina": "Jarak pengereman saat permukaan jalan basah dan ban aus dapat menjadi sekitar dua kali lebih panjang dibandingkan saat permukaan jalan kering dan kondisi ban baik.",
+    "question_ina": "Quãng đường phanh khi mặt đường ướt và lốp xe bị mòn có thể dài gấp đôi so với khi mặt đường khô và lốp xe ở tình trạng tốt.",
     "answer": true,
     "correct_explanation_ja": "ぬれた路面やすり減ったタイヤでは制動距離が長くなり、乾いた路面でタイヤの状態がよい場合の約2倍になることがある。",
     "correct_explanation_en": "Wet roads and worn tires increase braking distance, sometimes to about twice that of dry roads with good tires.",
-    "correct_explanation_ina": "Jalan basah dan ban aus memperpanjang jarak pengereman, terkadang hingga sekitar dua kali lipat dibandingkan jalan kering dengan ban dalam kondisi baik."
-},
+    "correct_explanation_ina": "Đường ướt và lốp xe bị mòn làm tăng quãng đường phanh, đôi khi dài khoảng gấp đôi so với đường khô và lốp xe tốt."
+  },
   {
     "id": 31,
     "image": "assets/signs/nopict.png",
     "question_ja": "警察署長の許可を受けて歩行者用道路を通行するとき、歩行者がいない場合は徐行しなくてもよい。",
     "question_en": "When driving on a pedestrian-only road with permission by police chief, the driver is not required to slow down if pedestrians are not present.",
-    "question_ina": "Ketika mengemudi di jalan khusus pejalan kaki dengan izin kepala kepolisian, pengemudi tidak perlu memperlambat kendaraan jika tidak ada pejalan kaki.",
+    "question_ina": "Khi lái xe trên đường dành riêng cho người đi bộ với sự cho phép của trưởng đồn cảnh sát, người lái không cần giảm tốc độ nếu không có người đi bộ.",
     "answer": false,
     "correct_explanation_ja": "歩行者用道路を許可を受けて通行する場合でも、必ず徐行しなければならない。",
     "correct_explanation_en": "Even with permission to drive on a pedestrian-only road, the driver must always proceed slowly.",
-    "correct_explanation_ina": "Meskipun memiliki izin untuk mengemudi di jalan khusus pejalan kaki, pengemudi harus selalu berjalan perlahan."
-},
+    "correct_explanation_ina": "Ngay cả khi được phép lái xe trên đường dành riêng cho người đi bộ, người lái xe vẫn phải luôn đi chậm."
+  },
   {
     "id": 32,
     "image": "assets/signs/nopict.png",
     "question_ja": "高齢運転者標識を付けている自動車を追い越してはならない。",
     "question_en": "You must not overtake a motor vehicle with a \"senior driver's sign\".",
-    "question_ina": "Kita tidak boleh mendahului kendaraan bermotor yang memasang “tanda pengemudi lanjut usia”.",
+    "question_ina": "Bạn không được vượt xe ô tô có gắn “biển người lái xe cao tuổi”.",
     "answer": false,
     "correct_explanation_ja": "高齢運転者標識を付けている車に対して禁止されているのは、危険な幅寄せや割り込みであり、追い越しそのものが禁止されているわけではない。",
     "correct_explanation_en": "You must not cut in or move dangerously close to a vehicle with a senior driver's sign, but overtaking itself is not completely prohibited.",
-    "correct_explanation_ina": "Kita tidak boleh memotong jalan atau mendekat secara berbahaya ke kendaraan yang memasang tanda pengemudi lanjut usia, tetapi mendahului itu sendiri tidak sepenuhnya dilarang."
-},
+    "correct_explanation_ina": "Bạn không được chen vào hoặc áp sát nguy hiểm với xe có gắn biển người lái xe cao tuổi, nhưng bản thân việc vượt xe không hoàn toàn bị cấm."
+  },
   {
     "id": 33,
     "image": "assets/signs/nopict.png",
     "question_ja": "免許停止中であっても、免許の取消しではないので自動車を運転することができる。",
     "question_en": "You can drive your car when your driver's license is suspended, as suspension does not represent the cancellation of your license.",
-    "question_ina": "Kita boleh mengemudikan mobil saat SIM sedang ditangguhkan, karena penangguhan bukan berarti SIM dicabut.",
+    "question_ina": "Bạn có thể lái xe khi giấy phép lái xe đang bị đình chỉ, vì đình chỉ không phải là hủy giấy phép.",
     "answer": false,
     "correct_explanation_ja": "免許停止中は自動車を運転することはできない。運転すると無免許運転となる。",
     "correct_explanation_en": "You may not drive while your license is suspended. Driving during suspension is treated as driving without a license.",
-    "correct_explanation_ina": "Kita tidak boleh mengemudi saat SIM sedang ditangguhkan. Mengemudi saat penangguhan diperlakukan sebagai mengemudi tanpa SIM."
-},
+    "correct_explanation_ina": "Bạn không được lái xe khi giấy phép đang bị đình chỉ. Lái xe trong thời gian bị đình chỉ được xem là lái xe không có giấy phép."
+  },
   {
     "id": 34,
     "image": "assets/signs/nopict.png",
     "question_ja": "道路の左側部分の幅が6メートル未満で見通しがよい場合、道路の右側部分にはみ出して追い越すことができる。",
     "question_en": "On a road where the left hand side is less than 6 meters and visibility is good, a driver can overtake by entering the right hand side of the road.",
-    "question_ina": "Di jalan yang lebar bagian kirinya kurang dari 6 meter dan pandangannya baik, pengemudi dapat mendahului dengan masuk ke bagian kanan jalan.",
+    "question_ina": "Trên con đường mà phần bên trái rộng dưới 6 mét và tầm nhìn tốt, người lái xe có thể vượt bằng cách đi sang phần bên phải của đường.",
     "answer": true,
     "correct_explanation_ja": "左側部分の幅が6メートル未満で見通しがよく、安全であれば、右側部分にはみ出して追い越すことができる場合がある。",
     "correct_explanation_en": "If the left side of the road is less than 6 meters wide and visibility is good, overtaking by entering the right side may be permitted when safe.",
-    "correct_explanation_ina": "Jika lebar bagian kiri jalan kurang dari 6 meter dan pandangan baik, mendahului dengan masuk ke bagian kanan jalan dapat diperbolehkan jika aman."
-},
+    "correct_explanation_ina": "Nếu phần bên trái của đường rộng dưới 6 mét và tầm nhìn tốt, việc vượt bằng cách đi sang phần bên phải có thể được phép khi an toàn."
+  },
   {
     "id": 35,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点に「左折可」の標示板があるときは、前方の信号が赤や黄であっても、横断中の歩行者より先に左折することができる。",
     "question_en": "When the road sign that indicates \"Left turn permitted\" is posted at an intersection, you are permitted to turn left prior to a pedestrian who is crossing even if the traffic ahead is red or amber.",
-    "question_ina": "Ketika ada papan tanda “boleh belok kiri” di persimpangan, kita boleh belok kiri lebih dulu daripada pejalan kaki yang sedang menyeberang meskipun lampu lalu lintas di depan merah atau kuning.",
+    "question_ina": "Khi có biển “được phép rẽ trái” tại giao lộ, bạn được phép rẽ trái trước người đi bộ đang băng qua, ngay cả khi đèn phía trước là đỏ hoặc vàng.",
     "answer": false,
     "correct_explanation_ja": "左折可の標示板があっても、横断中の歩行者の通行を妨げてはならない。",
     "correct_explanation_en": "Even when left turn is permitted, you must not obstruct pedestrians who are crossing.",
-    "correct_explanation_ina": "Meskipun belok kiri diperbolehkan, kita tidak boleh menghalangi pejalan kaki yang sedang menyeberang."
-},
+    "correct_explanation_ina": "Ngay cả khi được phép rẽ trái, bạn không được cản trở người đi bộ đang băng qua đường."
+  },
   {
     "id": 36,
     "image": "assets/signs/nopict.png",
     "question_ja": "曲がり角付近では徐行しなければならないが、見通しがよい場合はその必要はない。",
     "question_en": "You must slow down near a corner. However it is not necessary if visibility is fine.",
-    "question_ina": "Kita harus memperlambat kendaraan di dekat tikungan. Namun, hal itu tidak perlu jika pandangan baik.",
+    "question_ina": "Bạn phải giảm tốc độ gần góc cua. Tuy nhiên, điều đó không cần thiết nếu tầm nhìn tốt.",
     "answer": false,
     "correct_explanation_ja": "道路の曲がり角付近では、見通しの良し悪しにかかわらず徐行しなければならない。",
     "correct_explanation_en": "Near a road corner, you must slow down regardless of whether visibility is good or poor.",
-    "correct_explanation_ina": "Di dekat tikungan jalan, kita harus memperlambat kendaraan tanpa memandang apakah pandangan baik atau buruk."
-},
+    "correct_explanation_ina": "Gần góc cua trên đường, bạn phải giảm tốc độ bất kể tầm nhìn tốt hay xấu."
+  },
   {
     "id": 37,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点に入る前に前方の信号が黄色に変わったが、安全に停止できなかったのでそのまま進行した。",
     "question_en": "I proceeded through the intersection because I could not stop safely when the traffic signal ahead changed to amber before entering the intersection.",
-    "question_ina": "Saya tetap melaju melewati persimpangan karena tidak dapat berhenti dengan aman ketika lampu lalu lintas di depan berubah menjadi kuning sebelum memasuki persimpangan.",
+    "question_ina": "Tôi tiếp tục đi qua giao lộ vì không thể dừng lại an toàn khi đèn tín hiệu phía trước chuyển sang màu vàng trước khi vào giao lộ.",
     "answer": true,
     "correct_explanation_ja": "黄色信号では原則停止するが、安全に停止できない場合はそのまま進むことができる。",
     "correct_explanation_en": "At an amber light, you should stop in principle, but you may proceed if stopping safely is not possible.",
-    "correct_explanation_ina": "Pada lampu kuning, pada prinsipnya kita harus berhenti, tetapi boleh melanjutkan jalan jika tidak mungkin berhenti dengan aman."
-},
+    "correct_explanation_ina": "Khi đèn vàng, về nguyên tắc bạn nên dừng lại, nhưng có thể tiếp tục đi nếu không thể dừng lại một cách an toàn."
+  },
   {
     "id": 38,
     "image": "assets/signs/nopict.png",
     "question_ja": "車両はいかなる場合でも道路の右側部分を通行してはならない。",
     "question_en": "Vehicle must not drive on the right hand side of the road at any situation.",
-    "question_ina": "Kendaraan tidak boleh berjalan di bagian kanan jalan dalam keadaan apa pun.",
+    "question_ina": "Xe không được đi ở phần bên phải của đường trong bất kỳ tình huống nào.",
     "answer": false,
     "correct_explanation_ja": "原則は左側通行だが、追い越しや障害物を避ける場合など、一定の場合には右側部分を通行できることがある。",
     "correct_explanation_en": "Vehicles generally keep left, but in certain cases such as overtaking or avoiding obstacles, driving on the right side may be permitted.",
-    "correct_explanation_ina": "Kendaraan pada umumnya harus berjalan di sebelah kiri, tetapi dalam kondisi tertentu seperti mendahului atau menghindari rintangan, berjalan di sisi kanan dapat diperbolehkan."
-},
+    "correct_explanation_ina": "Xe thường phải đi bên trái, nhưng trong một số trường hợp như vượt xe hoặc tránh chướng ngại vật, việc đi sang phần bên phải có thể được phép."
+  },
   {
     "id": 39,
     "image": "assets/signs/nopict.png",
     "question_ja": "一方通行の道路であっても、車両は道路の右側部分を通行してはならない。",
     "question_en": "Vehicle must not drive on the right hand side of the road even on the one way road.",
-    "question_ina": "Kendaraan tidak boleh berjalan di bagian kanan jalan meskipun di jalan satu arah.",
+    "question_ina": "Xe không được đi ở phần bên phải của đường ngay cả trên đường một chiều.",
     "answer": false,
     "correct_explanation_ja": "一方通行の道路では、右側部分を通行することができる場合がある。",
     "correct_explanation_en": "On a one-way road, driving on the right side may be allowed depending on the situation.",
-    "correct_explanation_ina": "Di jalan satu arah, berjalan di sisi kanan dapat diperbolehkan tergantung situasinya."
-},
+    "correct_explanation_ina": "Trên đường một chiều, việc đi ở phía bên phải có thể được phép tùy theo tình huống."
+  },
   {
     "id": 40,
     "image": "assets/signs/nopict.png",
     "question_ja": "一般道路における普通自動車の法定最高速度は50km/hである。",
     "question_en": "The maximum legal speed of a regular motor vehicle on a general road is 50km/h.",
-    "question_ina": "Kecepatan maksimum menurut hukum untuk mobil biasa di jalan umum adalah 50 km/jam.",
+    "question_ina": "Tốc độ tối đa theo luật của xe ô tô thông thường trên đường thông thường là 50 km/h.",
     "answer": false,
     "correct_explanation_ja": "一般道路における普通自動車の法定最高速度は60km/hである。",
     "correct_explanation_en": "The legal maximum speed for a regular motor vehicle on a general road is 60 km/h.",
-    "correct_explanation_ina": "Kecepatan maksimum menurut hukum untuk mobil biasa di jalan umum adalah 60 km/jam."
-},
+    "correct_explanation_ina": "Tốc độ tối đa theo luật đối với xe ô tô thông thường trên đường thông thường là 60 km/h."
+  },
   {
     "id": 41,
     "image": "assets/signs/nopict.png",
     "question_ja": "交通整理の行われていない交差点で、交差する道路が優先道路であるときは、徐行し、その道路を通行する車両の進行を妨げてはならない。",
     "question_en": "Vehicle must slow down and must not obstruct the vehicle proceeding on the crossing road which is the right of way at the uncontrolled intersection.",
-    "question_ina": "Di persimpangan tanpa pengaturan lalu lintas, jika jalan yang berpotongan adalah jalan prioritas, kendaraan harus memperlambat dan tidak boleh menghalangi kendaraan yang berjalan di jalan prioritas tersebut.",
+    "question_ina": "Tại giao lộ không có điều khiển giao thông, xe phải giảm tốc độ và không được cản trở xe đang đi trên đường giao cắt có quyền ưu tiên.",
     "answer": true,
     "correct_explanation_ja": "優先道路に入るときは徐行し、優先道路を通行する車両の進行を妨げてはならない。",
     "correct_explanation_en": "When entering or crossing a priority road, you must slow down and must not obstruct vehicles on that priority road.",
-    "correct_explanation_ina": "Ketika memasuki atau melintasi jalan prioritas, kita harus memperlambat dan tidak boleh menghalangi kendaraan di jalan prioritas tersebut."
-},
+    "correct_explanation_ina": "Khi đi vào hoặc băng qua đường ưu tiên, bạn phải giảm tốc độ và không được cản trở các xe đang đi trên đường ưu tiên đó."
+  },
   {
     "id": 42,
     "image": "assets/signs/nopict.png",
     "question_ja": "自動車の右折方法は、一般原動機付自転車の二段階右折と同じである。",
     "question_en": "The method to turn right for the motor vehicle is the same as square right turn for general motorized bicycle.",
-    "question_ina": "Cara belok kanan untuk kendaraan bermotor sama dengan cara belok kanan dua tahap untuk sepeda motor kecil bermesin (moped).",
+    "question_ina": "Cách rẽ phải của xe cơ giới giống với cách rẽ phải hai bước của xe gắn máy thông thường.",
     "answer": false,
     "correct_explanation_ja": "自動車は交差点の中心の内側を徐行して右折する。一般原動機付自転車の二段階右折とは方法が異なる。",
     "correct_explanation_en": "Motor vehicles turn right by passing near the center of the intersection. This is different from the two-step right turn used by general motorized bicycles.",
-    "correct_explanation_ina": "Kendaraan bermotor belok kanan dengan melewati dekat pusat persimpangan. Cara ini berbeda dari belok kanan dua tahap yang digunakan oleh sepeda motor kecil bermesin (moped)."
-},
+    "correct_explanation_ina": "Xe cơ giới rẽ phải bằng cách đi gần trung tâm giao lộ. Cách này khác với rẽ phải hai bước được sử dụng bởi xe gắn máy thông thường."
+  },
   {
     "id": 43,
     "image": "assets/signs/nopict.png",
     "question_ja": "仮運転免許では、練習や試験の場合を除き、自動車を運転してはならない。",
     "question_en": "You must not drive on the road with learner's permit except for practice or the test.",
-    "question_ina": "Dengan SIM sementara, kita tidak boleh mengemudi di jalan kecuali untuk latihan atau ujian.",
+    "question_ina": "Bạn không được lái xe trên đường với giấy phép lái xe tạm thời, trừ khi để luyện tập hoặc thi.",
     "answer": true,
     "correct_explanation_ja": "仮運転免許で運転できるのは、練習や試験など法令で認められた場合に限られる。",
     "correct_explanation_en": "Driving with a learner's permit is allowed only for permitted purposes such as practice or a test.",
-    "correct_explanation_ina": "Mengemudi dengan SIM sementara hanya diperbolehkan untuk tujuan yang diizinkan, seperti latihan atau ujian."
-},
+    "correct_explanation_ina": "Lái xe với giấy phép lái xe tạm thời chỉ được phép cho các mục đích được công nhận như luyện tập hoặc thi."
+  },
   {
     "id": 44,
     "image": "assets/signs/nopict.png",
     "question_ja": "見通しの悪い坂の頂上付近を通行するときは、「警音器鳴らせ」の標識がなくても警音器を鳴らさなければならない。",
     "question_en": "When driving at the crest of a hill with poor visibility, driver must use their horn even when there is no \"Sound Horn\" sign.",
-    "question_ina": "Ketika mengemudi di dekat puncak tanjakan dengan pandangan buruk, pengemudi harus membunyikan klakson meskipun tidak ada rambu “bunyikan klakson”.",
+    "question_ina": "Khi lái xe gần đỉnh dốc có tầm nhìn kém, người lái phải bấm còi ngay cả khi không có biển “Bấm còi”.",
     "answer": false,
     "correct_explanation_ja": "見通しの悪い坂の頂上付近でも、警音器を鳴らさなければならないのは「警音器鳴らせ」の標識がある場合などである。",
     "correct_explanation_en": "You are required to sound the horn in such places only when there is a Sound Horn sign or another required situation.",
-    "correct_explanation_ina": "Kita wajib membunyikan klakson di tempat seperti itu hanya jika ada rambu “Bunyikan Klakson” atau kondisi lain yang mewajibkannya."
-},
+    "correct_explanation_ina": "Bạn chỉ bắt buộc phải bấm còi ở những nơi như vậy khi có biển “Bấm còi” hoặc trong tình huống khác bắt buộc phải bấm còi."
+  },
   {
     "id": 45,
     "image": "assets/signs/nopict.png",
     "question_ja": "シートベルトは、交通事故の被害を軽減し、正しい運転姿勢を保つことができ、運転疲労の軽減にも効果がある。",
     "question_en": "Seat belts can reduce damage in case of a traffic accident and also enable you to maintain the correct posture, and are effective in reducing driving fatigue.",
-    "question_ina": "Sabuk pengaman dapat mengurangi dampak kecelakaan lalu lintas, membantu menjaga postur mengemudi yang benar, dan juga efektif mengurangi kelelahan saat mengemudi.",
+    "question_ina": "Dây an toàn có thể giảm thiệt hại khi xảy ra tai nạn giao thông, giúp bạn giữ tư thế lái xe đúng và cũng có hiệu quả trong việc giảm mệt mỏi khi lái xe.",
     "answer": true,
     "correct_explanation_ja": "シートベルトは事故時の被害軽減だけでなく、正しい姿勢の保持や運転疲労の軽減にも役立つ。",
     "correct_explanation_en": "Seat belts help reduce injury in accidents, maintain proper posture, and reduce driving fatigue.",
-    "correct_explanation_ina": "Sabuk pengaman membantu mengurangi cedera dalam kecelakaan, menjaga postur yang benar, dan mengurangi kelelahan saat mengemudi."
-},
+    "correct_explanation_ina": "Dây an toàn giúp giảm thương tích khi xảy ra tai nạn, duy trì tư thế đúng và giảm mệt mỏi khi lái xe."
+  },
   {
     "id": 46,
     "image": "assets/signs/nopict.png",
     "question_ja": "運転者が交通違反をしたり交通事故を起こしたりした場合、刑事上、行政上、民事上の責任を負わなければならない。",
     "question_en": "If driver violates a traffic regulation or cause a traffic accident, the driver must take criminal, administrative and civil responsibilities.",
-    "question_ina": "Jika pengemudi melanggar peraturan lalu lintas atau menyebabkan kecelakaan lalu lintas, pengemudi harus menanggung tanggung jawab pidana, administratif, dan perdata.",
+    "question_ina": "Nếu người lái xe vi phạm quy định giao thông hoặc gây tai nạn giao thông, người lái phải chịu trách nhiệm hình sự, hành chính và dân sự.",
     "answer": true,
     "correct_explanation_ja": "交通違反や交通事故では、刑事上・行政上・民事上の責任が生じることがある。",
     "correct_explanation_en": "Traffic violations or accidents may result in criminal, administrative, and civil responsibility.",
-    "correct_explanation_ina": "Pelanggaran lalu lintas atau kecelakaan dapat menimbulkan tanggung jawab pidana, administratif, dan perdata."
-},
+    "correct_explanation_ina": "Vi phạm giao thông hoặc tai nạn giao thông có thể dẫn đến trách nhiệm hình sự, hành chính và dân sự."
+  },
   {
     "id": 47,
     "image": "assets/signs/50q_1/figure4.png",
     "question_ja": "図4の標識は「追越し禁止」を示している。",
     "question_en": "The road sign shown in Figure No.4 indicates \"No overtaking\".",
-    "question_ina": "Rambu lalu lintas pada Gambar No.4 menunjukkan “Dilarang mendahului”.",
+    "question_ina": "Biển báo đường bộ trong Hình số 4 chỉ “Cấm vượt”.",
     "answer": false,
     "correct_explanation_ja": "図4は追越し禁止の標識ではない。追越し禁止は別の標識で示される。",
     "correct_explanation_en": "Figure 4 is not the No Overtaking sign. No overtaking is indicated by a different traffic sign.",
-    "correct_explanation_ina": "Gambar 4 bukan rambu Dilarang Mendahului. Larangan mendahului ditunjukkan oleh rambu lalu lintas yang berbeda."
-},
+    "correct_explanation_ina": "Hình 4 không phải là biển báo Cấm vượt. Cấm vượt được thể hiện bằng một biển báo giao thông khác."
+  },
   {
     "id": 48,
     "image": "assets/signs/50q_1/figure5.png",
     "question_ja": "図5の道路標示より先ではUターンしてはいけない。",
     "question_en": "U-turn is not allowed after the road marking shown in Figure No.5.",
-    "question_ina": "Putar balik tidak diperbolehkan setelah marka jalan yang ditunjukkan pada Gambar No.5.",
+    "question_ina": "Không được quay đầu xe sau vạch kẻ đường được thể hiện trong Hình số 5.",
     "answer": false,
     "correct_explanation_ja": "これは標示の意味と合っているので、普通は ○  に見えますが、問題文の “after” がポイントです。日本の 転回禁止の道路標示 は、一般的に その標示のある場所・区間で転回禁止 を示します。もし問題の意図が「標示を過ぎた後もずっとUターン禁止」という意味なら、それは不正確なので × になります。",
     "correct_explanation_en": "This matches the meaning of the road marking, so normally it looks like True . However, the key point is the word “after” in the question. In Japan, the No U-turn road marking generally means that U-turns are prohibited at that place or within that marked section. If the question means “U-turns are prohibited forever after passing the marking,” then that is inaccurate, so the answer becomes False.",
-    "correct_explanation_ina": "Ini sesuai dengan arti marka jalan, sehingga biasanya terlihat seperti Benar . Namun, poin pentingnya adalah kata “setelah” dalam pertanyaan. Di Jepang, marka jalan Dilarang Putar Balik pada umumnya berarti putar balik dilarang di tempat tersebut atau di area yang diberi marka. Jika maksud pertanyaannya adalah “putar balik dilarang selamanya setelah melewati marka”, maka itu tidak tepat, sehingga jawabannya menjadi Salah."
-},
+    "correct_explanation_ina": "Điều này phù hợp với ý nghĩa của vạch kẻ đường, nên thông thường có vẻ là Đúng. Tuy nhiên, điểm quan trọng là từ “sau” trong câu hỏi. Ở Nhật Bản, vạch kẻ đường Cấm quay đầu thường có nghĩa là cấm quay đầu tại vị trí đó hoặc trong đoạn đường được đánh dấu đó. Nếu câu hỏi có nghĩa là “sau khi đi qua vạch này thì mãi mãi không được quay đầu”, thì điều đó không chính xác, nên đáp án là Sai."
+  },
   {
     "id": 49,
     "image": "assets/signs/50q_1/figure6.png",
     "question_ja": "図6の標識は「一方通行」を示している。",
     "question_en": "The road sign shown in Figure No.6 indicates \"one-way\".",
-    "question_ina": "Rambu lalu lintas pada Gambar No.6 menunjukkan “jalan satu arah”.",
+    "question_ina": "Biển báo đường bộ trong Hình số 6 chỉ “đường một chiều”.",
     "answer": false,
     "correct_explanation_ja": "図6は「指定方向外進行禁止」を示す標識であり、この場合は直進のみできる。一方通行の標識ではない。",
     "correct_explanation_en": "Figure 6 is a sign that prohibits proceeding in directions other than the indicated direction. In this case, you may go straight only. It is not a one-way sign.",
-    "correct_explanation_ina": "Gambar 6 adalah rambu yang melarang berjalan ke arah selain arah yang ditunjukkan. Dalam kasus ini, hanya boleh berjalan lurus. Ini bukan rambu jalan satu arah."
-},
+    "correct_explanation_ina": "Hình 6 là biển báo cấm đi theo các hướng khác ngoài hướng được chỉ định. Trong trường hợp này, bạn chỉ được đi thẳng. Đây không phải là biển báo đường một chiều."
+  },
   {
     "id": 50,
     "image": "assets/signs/nopict.png",
     "question_ja": "交差点で右折する車両は、先に交差点に入っていても、直進車や左折車の進行を妨げてはならない。",
     "question_en": "Vehicles turning right at the intersection must not obstruct vehicles coming straight or turning left even if vehicle enter the intersection first.",
-    "question_ina": "Kendaraan yang belok kanan di persimpangan tidak boleh menghalangi kendaraan yang berjalan lurus atau belok kiri, meskipun kendaraan tersebut masuk ke persimpangan terlebih dahulu.",
+    "question_ina": "Xe rẽ phải tại giao lộ không được cản trở xe đi thẳng hoặc rẽ trái, ngay cả khi xe đó vào giao lộ trước.",
     "answer": true,
     "correct_explanation_ja": "右折車は、先に交差点に入っていても、直進車や左折車の進行を妨げてはならない。",
     "correct_explanation_en": "A vehicle turning right must not obstruct vehicles going straight or turning left, even if it entered the intersection first.",
-    "correct_explanation_ina": "Kendaraan yang belok kanan tidak boleh menghalangi kendaraan yang berjalan lurus atau belok kiri, meskipun kendaraan tersebut masuk ke persimpangan terlebih dahulu."
-}
+    "correct_explanation_ina": "Xe rẽ phải không được cản trở xe đi thẳng hoặc rẽ trái, ngay cả khi đã vào giao lộ trước."
+  }
 ]
