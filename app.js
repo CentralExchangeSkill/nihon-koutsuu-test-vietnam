@@ -1,4 +1,4 @@
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzBjn31bKaxUuXTSIAaP0DFsXH_gP64E186ulPZBAXquLrK35FiVtL9hShZ8CicXvVFEQ/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxO0SGU012y01I8hYVhedKiXTfNM7mjS4YOYv4ZIyTe5M4HD4-dgmjuPtbxzg7FxBtaXQ/exec";
 
 const startScreen = document.getElementById("startScreen");
 const quizScreen = document.getElementById("quizScreen");
@@ -156,7 +156,7 @@ async function startQuiz() {
 function renderQuestion() {
   const q = selectedQuestions[currentIndex];
 
-  progressText.textContent = `Pertanyaan ${currentIndex + 1} / ${selectedQuestions.length}`;
+  progressText.textContent = `Câu hỏi ${currentIndex + 1} / ${selectedQuestions.length}`;
   userLabel.textContent = `Tên: ${userName}`;
 
   if (q.image && q.image !== "assets/signs/nopict.png") {
@@ -287,7 +287,7 @@ function showResult() {
   resultDetail.innerHTML = userAnswers.map((item, index) => {
   return `
     <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
-      <p class="font-semibold text-slate-800 mb-3">Pertanyaan ${index + 1}</p>
+      <p class="font-semibold text-slate-800 mb-3">Câu hỏi ${index + 1}</p>
 
       ${item.image && item.image !== "assets/signs/nopict.png" ? `
         <img
